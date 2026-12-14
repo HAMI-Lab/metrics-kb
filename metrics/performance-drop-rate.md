@@ -3,7 +3,7 @@ id: performance-drop-rate
 title: "Performance Drop Rate (PDR)"
 aliases: [PDR, robustness gap, relative performance drop]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [llm-evaluation, machine-learning, nlp]
 
 status: ai-draft
@@ -41,10 +41,6 @@ cost:
 related:
   - {metric: accuracy, kind: operational, note: "Usually computed from accuracy on original and changed inputs."}
   - {metric: attack-success-rate, kind: conceptual, note: "Attacks target safety rules rather than task performance."}
-
-objectives:
-  sustained-use: {direction: negative, evidence: theoretical, note: "Systems that break on small input changes frustrate users."}
-  improved-usability: {direction: negative, evidence: theoretical, note: "Users rarely phrase inputs the way benchmarks do."}
 
 sources: [zhu2023, chang2024, liang2022, ribeiro2020, cronbach1970]
 ---
@@ -133,10 +129,7 @@ Computed from [Accuracy](accuracy.md) or another score on two versions of the in
 ### 5.3 Empirical co-movements
 None recorded.
 
-## 6. Links to business objectives
-**Sustained use** and **improved usability:** negative, theoretical: fragile systems frustrate users whose inputs differ from the benchmark's.
-
-## 7. Sources
+## 6. Sources
 - [zhu2023]: PDR under adversarial prompts.
 - [chang2024]: PDR in LLM evaluation.
 - [liang2022]: robustness to perturbations.

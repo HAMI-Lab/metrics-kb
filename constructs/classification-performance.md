@@ -3,7 +3,7 @@ id: classification-performance
 title: Classification performance
 aliases: [classifier performance]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [machine-learning]
 
 broader: [component-performance]
@@ -38,13 +38,10 @@ Metrics attach to narrower constructs.
 _No metric page yet._
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Indirect.
-
-## 6. How it is identified
+## 5. How it is identified
 Added on 2026-10-26: classification is a component or system functionality, like retrieval.
 
-## 7. Sources
+## 6. Sources
 - [manning2008]
 
 ## Open questions and review notes

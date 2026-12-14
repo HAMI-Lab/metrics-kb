@@ -3,7 +3,7 @@ id: demographic-parity-difference
 title: "Demographic Parity Difference (DPD)"
 aliases: [DPD, statistical parity difference, disparate impact ratio, demographic parity ratio]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [machine-learning, fairness]
 
 status: ai-draft
@@ -39,10 +39,6 @@ cost:
 
 related:
   - {metric: accuracy, kind: conceptual, note: "Equalized odds compares error rates instead of decision rates."}
-
-objectives:
-  sustained-use: {direction: unknown, evidence: none, note: ""}
-  improved-usability: {direction: unknown, evidence: none, note: ""}
 
 sources: [fairlearn2024, hardt2016, barocas2021, chang2024, jacobs2021]
 ---
@@ -132,10 +128,7 @@ The ratio variant is on this page. Equalized odds difference applies the same su
 ### 5.3 Empirical co-movements
 Hypothesis: reducing DPD through post-processing tends to lower overall accuracy when base rates differ between groups. Why it could be true: equalizing selection rates then requires accepting more cases the model scores low in one group or rejecting high-scoring cases in another (further reference needed).
 
-## 6. Links to business objectives
-**Sustained use** and **improved usability:** unknown. The links run mainly through trust, reputation and regulation, not usability.
-
-## 7. Sources
+## 6. Sources
 - [fairlearn2024]: definitions and the ratio variant.
 - [hardt2016]: equal opportunity and conflicting criteria.
 - [barocas2021]: disaggregated evaluation.

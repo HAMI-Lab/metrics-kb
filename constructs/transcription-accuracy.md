@@ -3,7 +3,7 @@ id: transcription-accuracy
 title: "Transcription performance: accuracy"
 aliases: [recognition accuracy]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [speech-processing]
 
 broader: [transcription-performance]
@@ -36,13 +36,10 @@ Word error rate is the standard metric.
 - [Word Error Rate (WER)](../metrics/word-error-rate.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical: fewer errors mean less correction by users.
-
-## 6. How it is identified
+## 5. How it is identified
 Speech recognition evaluation [jurafsky2025].
 
-## 7. Sources
+## 6. Sources
 - [jurafsky2025]: word error rate.
 
 ## Open questions and review notes

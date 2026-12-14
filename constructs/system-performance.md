@@ -3,7 +3,7 @@ id: system-performance
 title: System performance
 aliases: [system quality]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [information-retrieval, machine-learning, software-engineering]
 
 broader: [system-characteristics]
@@ -42,13 +42,10 @@ Metrics attach to narrower constructs.
 _No metric page yet._
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Indirect: through task characteristics.
-
-## 6. How it is identified
+## 5. How it is identified
 Added on 2026-10-26 to make the system side symmetric with task characteristics → task performance.
 
-## 7. Sources
+## 6. Sources
 - None yet.
 
 ## Open questions and review notes

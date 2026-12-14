@@ -4,6 +4,17 @@ A record of decisions about the wiki's structure, why they were made, and what w
 
 ---
 
+## 2026-12-14 (business objectives belong to the app)
+
+### D35. Business objectives are set per app; the two defaults become constructs (metric template 0.4, construct template 0.2)
+- **Decision.** The wiki no longer has an `objectives/` folder or fixed business objectives. Business objectives belong to a specific app: the team states them in the metric-chat interview, and the app's metric plan links its constructs and metrics to them. The two former objectives become constructs under [task characteristics](../constructs/task-characteristics.md):
+  - "Sustained use over time" is a new construct, [Sustained use](../constructs/sustained-use.md).
+  - "Improved usability" is not a separate construct: it is a change over time in the existing [Usability](../constructs/usability.md) construct, so it was merged there (as an alias).
+- **Pages.** Metric pages lose the `objectives` front matter and section 6 ("Links to business objectives"); Sources becomes section 6. Construct pages lose section 5 ("Links to business objectives"); How it is identified and Sources become sections 5 and 6. The evidence that was in the objective tables, with the citations from the metric pages' section 6, moved to hand-maintained tables ("Evidence linking metrics to ...") on the two construct pages. The `evidence_strength` vocabulary is kept for those tables and for app metric plans.
+- **Why.** Which outcomes matter differs between apps: a mandated workplace tool may care little about voluntary return visits, and an annotation tool may care most about throughput. Fixing two objectives in the wiki made every page argue toward them. Sustained use and usability stay in the wiki because they are general constructs, and the metric-chat skill suggests them as default objectives for a team to confirm, change, or replace.
+- **Considered.** Keeping the per-page links, retargeted at the two constructs (rejected: the links are app-dependent and repeated thin "theoretical" notes on every page); a new root for outcome constructs (rejected: both are properties of a user pursuing a goal with the system, which is what task characteristics are).
+- **Supersedes.** The parts of D22 that place evidence in "section 6 of metric pages" and "the objective tables".
+
 ## 2026-11-02 (after the Every Eval Ever stress test)
 
 The decisions below follow a stress test: 50 metrics sampled from the Every Eval Ever metric registry [batzner2026] were mapped onto the wiki. The mapping and counts are in [`docs/stress-test-eee.md`](../docs/stress-test-eee.md).

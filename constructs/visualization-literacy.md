@@ -3,7 +3,7 @@ id: visualization-literacy
 title: "Literacy: visualization literacy"
 aliases: [chart literacy, graph literacy]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [visualization]
 
 broader: [literacy]
@@ -36,13 +36,10 @@ Standardized tests with right answers, such as VLAT [lee2017], some built and sc
 - [Visualization Literacy Score (ability test)](../metrics/visualization-literacy-score.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Indirect, as a moderator of how well visual analytics systems serve users.
-
-## 6. How it is identified
+## 5. How it is identified
 Visualization research on literacy assessment [boy2014; lee2017].
 
-## 7. Sources
+## 6. Sources
 - [boy2014]
 - [lee2017]
 

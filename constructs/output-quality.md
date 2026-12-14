@@ -3,7 +3,7 @@ id: output-quality
 title: Output quality
 aliases: [result quality]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [machine-learning, llm-evaluation, data-annotation]
 
 broader: [system-performance]
@@ -40,13 +40,10 @@ Narrower constructs are qualities of end-to-end output. Trustworthiness, safety 
 - [Win Rate (pairwise comparison)](../metrics/win-rate.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical links to both objectives.
-
-## 6. How it is identified
+## 5. How it is identified
 Added as a shared parent so that constructs like trustworthiness can be reused across fields.
 
-## 7. Sources
+## 6. Sources
 - None yet.
 
 ## Open questions and review notes

@@ -3,7 +3,7 @@ id: numeracy
 title: "Literacy: numeracy"
 aliases: [statistical numeracy, risk literacy]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [psychology, health]
 
 broader: [literacy]
@@ -35,13 +35,10 @@ _None yet._
 - [Numeracy Score (ability test)](../metrics/numeracy-score.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Not linked to objectives directly; used to describe users.
-
-## 6. How it is identified
+## 5. How it is identified
 Risk literacy research [cokely2012].
 
-## 7. Sources
+## 6. Sources
 - [cokely2012]: Berlin Numeracy Test.
 
 ## Open questions and review notes

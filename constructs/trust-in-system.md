@@ -3,7 +3,7 @@ id: trust-in-system
 title: Trust in the system
 aliases: [trust in automation, trust in AI]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [hci, human-factors, xai]
 
 broader: [task-characteristics]
@@ -35,13 +35,10 @@ _None yet._
 - [Trust Score (questionnaire)](../metrics/trust-score.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical: trust affects whether people keep using a system, ideally in line with how trustworthy it is.
-
-## 6. How it is identified
+## 5. How it is identified
 Human factors research on automation [lee2004; jian2000].
 
-## 7. Sources
+## 6. Sources
 - [lee2004]: trust and appropriate reliance.
 - [jian2000]: a trust scale.
 

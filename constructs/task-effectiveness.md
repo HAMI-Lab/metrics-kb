@@ -3,7 +3,7 @@ id: task-effectiveness
 title: Task effectiveness
 aliases: [task effectiveness]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [hci]
 
 broader: [task-performance, usability]
@@ -38,13 +38,10 @@ Gap: there is no general task-success-rate page yet, although task success is th
 - [Task Success Rate (user on task)](../metrics/task-success-rate-user.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Positive for [Improved Usability](../objectives/improved-usability.md) by definition. Link to [Sustained Use](../objectives/sustained-use.md): theoretical.
-
-## 6. How it is identified
+## 5. How it is identified
 Standard definition [iso9241-11].
 
-## 7. Sources
+## 6. Sources
 - [iso9241-11]
 
 ## Open questions and review notes

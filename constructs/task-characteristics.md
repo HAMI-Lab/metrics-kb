@@ -3,7 +3,7 @@ id: task-characteristics
 title: Task characteristics
 aliases: [user-system-goal setting]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [hci]
 
 broader: []
@@ -30,6 +30,7 @@ Unlike [system characteristics](system-characteristics.md) and [user characteris
 <!-- generated:narrower:start -->
 - [Explanation understanding](explanation-understanding.md)
 - [Reliance on AI](reliance.md)
+- [Sustained use](sustained-use.md)
 - [Task performance](task-performance.md)
 - [Trust in the system](trust-in-system.md)
 - [Usability](usability.md)
@@ -42,13 +43,10 @@ Metrics attach to narrower constructs.
 _No metric page yet._
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Both business objectives are task-level: [Improved Usability](../objectives/improved-usability.md) directly, [Sustained Use](../objectives/sustained-use.md) through users deciding the task is worth doing with this system again.
-
-## 6. How it is identified
+## 5. How it is identified
 Top-level split decided by the team on 2026-10-26 (see `schema/DECISIONS.md`).
 
-## 7. Sources
+## 6. Sources
 - [iso9241-11]
 
 ## Open questions and review notes

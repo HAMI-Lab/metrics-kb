@@ -196,6 +196,10 @@ appropriate-reliance:
   title: "Reliance on AI: appropriateness"
   broader: [reliance]
 
+sustained-use:
+  title: Sustained use
+  broader: [task-characteristics]
+
 task-performance:
   title: Task performance
   broader: [task-characteristics]

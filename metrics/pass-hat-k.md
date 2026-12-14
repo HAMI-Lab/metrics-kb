@@ -3,7 +3,7 @@ id: pass-hat-k
 title: pass^k
 aliases: [pass hat k, consistency over k trials, reliability over repeated trials]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [llm-evaluation, agents]
 
 status: ai-draft
@@ -41,10 +41,6 @@ cost:
 related:
   - {metric: task-success-rate-benchmark, kind: operational, note: "pass^1 equals the task success rate."}
   - {metric: pass-at-k, kind: conceptual, note: "Same repeated samples, opposite question: any success vs all successes."}
-
-objectives:
-  sustained-use: {direction: positive, evidence: theoretical, note: "Users stop relying on systems whose success they cannot predict."}
-  improved-usability: {direction: positive, evidence: theoretical, note: "Consistent behaviour is easier to learn."}
 
 sources: [yao2024, mohammadi2025, chen2021]
 ---
@@ -130,10 +126,7 @@ pass^1 equals [Task Success Rate (agent benchmark)](task-success-rate-benchmark.
 ### 5.3 Empirical co-movements
 By definition pass^k ≤ pass^1 ≤ pass@k for k > 1; the gap grows with inconsistency.
 
-## 6. Links to business objectives
-**Sustained use** and **improved usability:** positive, theoretical.
-
-## 7. Sources
+## 6. Sources
 - [yao2024]: pass^k in tau-bench.
 - [mohammadi2025]: reliability in agent evaluation.
 - [chen2021]: pass@k.

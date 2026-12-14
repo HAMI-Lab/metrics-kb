@@ -3,7 +3,7 @@ id: task-success-rate-benchmark
 title: "Task Success Rate (agent benchmark)"
 aliases: [task success rate, success rate, resolution rate, "pass@k", goal completion rate]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [llm-evaluation, agents]
 
 status: ai-draft
@@ -45,10 +45,6 @@ related:
   - {metric: task-success-rate-user, kind: operational, note: "Same computation at the task level: a person uses the system for their own goal."}
   - {metric: tool-call-accuracy, kind: conceptual, note: "Correct tool calls are a step toward success, not success itself."}
   - {metric: cost-per-task, kind: empirical, note: "Higher success often costs more per task."}
-
-objectives:
-  sustained-use: {direction: positive, evidence: theoretical, note: "Agents that complete tasks save users work."}
-  improved-usability: {direction: positive, evidence: theoretical, note: "Untested with users here."}
 
 sources: [mohammadi2025, jimenez2023, mialon2023, chen2021, kapoor2025, yao2024]
 ---
@@ -145,10 +141,7 @@ pass@k and resolution rate are variants on this page. [pass^k](pass-hat-k.md) ex
 ### 5.3 Empirical co-movements
 Success and cost trade off: agent leaderboards plot accuracy against dollar cost, and the most accurate agents are not always worth their cost [kapoor2025] (check against the paper).
 
-## 6. Links to business objectives
-**Sustained use** and **improved usability:** positive, theoretical; untested with users here.
-
-## 7. Sources
+## 6. Sources
 - [mohammadi2025]: success rate in agent evaluation.
 - [jimenez2023]: SWE-bench resolution rate.
 - [mialon2023]: GAIA.

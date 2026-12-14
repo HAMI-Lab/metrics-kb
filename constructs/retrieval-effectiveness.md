@@ -3,7 +3,7 @@ id: retrieval-effectiveness
 title: Retrieval effectiveness
 aliases: [search effectiveness]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [information-retrieval]
 
 broader: [retrieval-performance]
@@ -36,13 +36,10 @@ It concerns the system's results, measured without a particular user pursuing a 
 _No metric page yet._
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical links to both objectives through users finding what they need.
-
-## 6. How it is identified
+## 5. How it is identified
 IR literature [manning2008; saracevic2007].
 
-## 7. Sources
+## 6. Sources
 - [manning2008]
 - [saracevic2007]
 

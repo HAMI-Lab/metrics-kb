@@ -3,7 +3,7 @@ id: grounding-accuracy
 title: "Grounding performance: localization accuracy"
 aliases: [click accuracy, localization accuracy]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [agents, human-ai-interaction]
 
 broader: [grounding-performance]
@@ -36,13 +36,10 @@ Grounding accuracy is the share of hits.
 - [Grounding Accuracy](../metrics/grounding-accuracy.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical.
-
-## 6. How it is identified
+## 5. How it is identified
 GUI agent benchmarks [cheng2024].
 
-## 7. Sources
+## 6. Sources
 - [cheng2024]: ScreenSpot.
 
 ## Open questions and review notes

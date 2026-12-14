@@ -3,7 +3,7 @@ id: emotional-response
 title: "User experience: emotional response"
 aliases: [affect]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [hci, psychology]
 
 broader: [user-experience]
@@ -35,13 +35,10 @@ _None yet._
 - [Emotional Response Score (questionnaire)](../metrics/emotional-response-score.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical.
-
-## 6. How it is identified
+## 5. How it is identified
 Emotion psychology [bradley1994].
 
-## 7. Sources
+## 6. Sources
 - [bradley1994]: SAM.
 
 ## Open questions and review notes

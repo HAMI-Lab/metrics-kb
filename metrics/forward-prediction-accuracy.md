@@ -3,7 +3,7 @@ id: forward-prediction-accuracy
 title: Forward-Prediction Accuracy
 aliases: [simulatability, forward simulation accuracy, explanation comprehension accuracy]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [xai, human-ai-interaction]
 
 status: ai-draft
@@ -40,10 +40,6 @@ cost:
 related:
   - {metric: aopc, kind: conceptual, note: "Faithfulness of explanations judged without people."}
   - {metric: over-reliance-rate, kind: empirical, note: "Understanding the model is expected to support appropriate reliance."}
-
-objectives:
-  sustained-use: {direction: unknown, evidence: none, note: ""}
-  improved-usability: {direction: positive, evidence: theoretical, note: "Understanding supports appropriate use of the system."}
 
 sources: [doshivelez2017, hase2020, kim2024]
 ---
@@ -130,10 +126,7 @@ The gain from explanations is a variant on this page.
 ### 5.3 Empirical co-movements
 Hypothesis: higher forward-prediction accuracy goes with lower over-reliance. Why it could be true: people who can anticipate the model can also anticipate its errors (further reference needed).
 
-## 6. Links to business objectives
-**Improved usability:** positive, theoretical. **Sustained use:** unknown.
-
-## 7. Sources
+## 6. Sources
 - [doshivelez2017]: forward simulation.
 - [hase2020]: simulatability tests.
 - [kim2024]: human-centered XAI evaluation.

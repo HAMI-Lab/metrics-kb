@@ -3,7 +3,7 @@ id: ai-literacy
 title: "Literacy: AI literacy"
 aliases: [AI competence]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [human-ai-interaction]
 
 broader: [literacy]
@@ -36,13 +36,10 @@ Gap: no metric page yet. Candidates: AI literacy questionnaires and knowledge te
 _No metric page yet._
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Indirect: AI literacy may shape whether users rely on AI outputs appropriately.
-
-## 6. How it is identified
+## 5. How it is identified
 Human-AI interaction research [long2020].
 
-## 7. Sources
+## 6. Sources
 - [long2020]
 
 ## Open questions and review notes

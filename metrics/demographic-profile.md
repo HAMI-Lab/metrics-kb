@@ -3,7 +3,7 @@ id: demographic-profile
 title: Demographic Profile (questionnaire)
 aliases: [demographics, demographic questions, participant demographics]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [hci, human-ai-interaction, visualization]
 
 status: ai-draft
@@ -39,10 +39,6 @@ cost:
 
 related:
   - {metric: educational-attainment, kind: conceptual, note: "The other background attribute recorded alongside demographics."}
-
-objectives:
-  sustained-use: {direction: unknown, evidence: none, note: "Describes users; used to explain or control for differences in outcomes, not as a target."}
-  improved-usability: {direction: unknown, evidence: none, note: "Describes users; used to explain or control for differences in outcomes, not as a target."}
 
 sources: []
 ---
@@ -126,10 +122,7 @@ None.
 ### 5.3 Empirical co-movements
 None recorded.
 
-## 6. Links to business objectives
-Not linked to the objectives directly: user characteristics describe users and explain differences in outcomes.
-
-## 7. Sources
+## 6. Sources
 None yet.
 
 ## Open questions and review notes

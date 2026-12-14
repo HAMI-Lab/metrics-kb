@@ -3,7 +3,7 @@ id: instruction-following
 title: "Generation performance: instruction following"
 aliases: [instruction adherence, constraint following]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [llm-evaluation]
 
 broader: [generation-performance]
@@ -36,13 +36,10 @@ Checkable instructions are scored automatically; instructions that need judgment
 - [Instruction-Following Accuracy](../metrics/instruction-following-accuracy.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical: outputs that follow instructions need less rework from users.
-
-## 6. How it is identified
+## 5. How it is identified
 LLM evaluation, where following user instructions is a core expected behaviour [zhou2023].
 
-## 7. Sources
+## 6. Sources
 - [zhou2023]: IFEval and verifiable instructions.
 
 ## Open questions and review notes

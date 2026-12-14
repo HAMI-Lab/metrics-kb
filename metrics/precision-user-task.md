@@ -3,7 +3,7 @@ id: precision-user-task
 title: Precision (user on task)
 aliases: [precision, user-judged precision, interactive precision, click precision]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [information-retrieval, recommender-systems, hci]
 
 status: ai-draft
@@ -42,10 +42,6 @@ related:
   - {metric: precision-benchmark, kind: empirical, note: "Higher benchmark precision does not reliably give higher precision for users on their own tasks."}
   - {metric: task-completion-time, kind: conceptual, note: "Effectiveness and efficiency of the same task."}
   - {metric: perceived-usability-score, kind: empirical, note: "Result quality is expected to feed perceived usability; not measured here."}
-
-objectives:
-  improved-usability: {direction: positive, evidence: theoretical, note: "Part of effectiveness for the user's own task."}
-  sustained-use: {direction: positive, evidence: theoretical, note: "Results that help with real tasks make the system worth returning to."}
 
 sources: [saracevic2007, barry1998, hersh2000, turpin2006, kelly2009, hofmann2016, chuklin2015, webb1966]
 ---
@@ -135,12 +131,7 @@ Treating clicks as judgments rewards attractive snippets rather than useful item
 ### 5.3 Empirical co-movements
 The benchmark version is cheap and repeatable, so builders optimize it; users experience this one. In controlled studies, large differences in benchmark precision produced small or no differences in what users achieved [hersh2000; turpin2006]. A builder optimizing the first should check the second before claiming a user benefit.
 
-## 6. Links to business objectives
-**Improved usability:** positive, theoretical: it is part of effectiveness for the user's task.
-
-**Sustained use:** positive, theoretical: results that help with real tasks make the system worth returning to.
-
-## 7. Sources
+## 6. Sources
 - [saracevic2007], [barry1998]: situational relevance and users' relevance criteria.
 - [kelly2009]: interactive IR studies with users.
 - [hersh2000], [turpin2006]: benchmark gains vs user outcomes.

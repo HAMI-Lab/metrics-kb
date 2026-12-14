@@ -8,7 +8,6 @@ Every page in the wiki, linked from one place. The [README](../README.md) explai
 
 ```mermaid
 graph LR
-  O["Objectives<br/>(why it matters)"]
   C(["Constructs<br/>(what we want to know)"])
   M["Metrics<br/>(the number)"]
   R["Routes<br/>(how data becomes a number)"]
@@ -20,10 +19,9 @@ graph LR
   M -- uses --> D
   I -- instantiates --> M
   R -- typically fed by --> D
-  M -. evidence .-> O
 ```
 
-Counts: 71 constructs, 51 metrics, 8 routes, 7 methods, 65 instrument entries.
+Counts: 72 constructs, 51 metrics, 8 routes, 7 methods, 65 instrument entries.
 
 ## 1. Constructs and their metrics, by root
 
@@ -91,6 +89,7 @@ The construct DAG with the metrics attached to each construct. A construct with 
   - [Explanation understanding](../constructs/explanation-understanding.md) — [Forward-Prediction Accuracy](../metrics/forward-prediction-accuracy.md)
   - [Reliance on AI](../constructs/reliance.md)
     - [Reliance on AI: appropriateness](../constructs/appropriate-reliance.md) — [Over-reliance Rate](../metrics/over-reliance-rate.md), [Under-reliance Rate](../metrics/under-reliance-rate.md)
+  - [Sustained use](../constructs/sustained-use.md)
   - [Task performance](../constructs/task-performance.md)
     - [Task effectiveness](../constructs/task-effectiveness.md) — [Task Success Rate (user on task)](../metrics/task-success-rate-user.md)
       - [Task effectiveness: decision correctness](../constructs/decision-correctness.md) — [Decision Accuracy with AI Assistance](../metrics/decision-accuracy-with-ai.md)
@@ -304,12 +303,7 @@ Kinds (D30): **content** fixes what is measured on, **scorer** fixes how outputs
 | Visualization Literacy Assessment Test (VLAT) | content | [Visualization Literacy Score (ability test)](../metrics/visualization-literacy-score.md) | reading well-made charts | share correct, 0-1 |
 | XSum | content | [Recall-Oriented Understudy for Gisting Evaluation (ROUGE)](../metrics/rouge.md) | summarizing news articles in one sentence | ROUGE-1/2/L, 0-1 |
 
-## 5. Objectives
-
-- [Improved usability](../objectives/improved-usability.md)
-- [Sustained use](../objectives/sustained-use.md)
-
-## 6. Schema
+## 5. Schema
 
 - [Page guide](../schema/page-guide.md): every section of every page type and the question it answers.
 - Templates: [metric](../schema/metric-template.md), [construct](../schema/construct-template.md), [strategy](../schema/strategy-template.md).

@@ -3,7 +3,7 @@ id: timeliness
 title: "Retrieval effectiveness: timeliness"
 aliases: [currency, recency, freshness]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [information-retrieval]
 
 broader: [relevance]
@@ -36,13 +36,10 @@ Gap: no metric page yet. Candidates include the age of returned items and freshn
 _No metric page yet._
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical.
-
-## 6. How it is identified
+## 5. How it is identified
 Studies of users' relevance criteria [barry1998].
 
-## 7. Sources
+## 6. Sources
 - [barry1998]
 
 ## Open questions and review notes

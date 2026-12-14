@@ -4,7 +4,7 @@ id: construct-id                 # lowercase-hyphenated; must equal the file nam
 title: Construct Name            # may carry a field prefix, e.g. "Retrieval effectiveness: topical relevance"
 aliases: []                      # "concept" is a plain-language synonym for construct
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: []
 
 # ---- Place in the construct DAG ----
@@ -43,15 +43,11 @@ sources: []
 <!-- generated:metrics:start -->
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-<!-- Theoretical paths from this construct to sustained use and improved usability (e.g. perceived
-     usefulness -> intention to use). Measured evidence belongs on metric pages. -->
-
-## 6. How it is identified
+## 5. How it is identified
 <!-- Where does this construct come from: theory, prior literature, or qualitative work such as
      interviews, diary studies, and observation that showed it matters to users? -->
 
-## 7. Sources
+## 6. Sources
 <!-- Rendered list of the keys in front matter `sources`, with what each one supports. -->
 
 ## Open questions and review notes

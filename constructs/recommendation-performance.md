@@ -3,7 +3,7 @@ id: recommendation-performance
 title: Recommendation performance
 aliases: [recommender performance, numeric prediction performance]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [recommender-systems]
 
 broader: [component-performance]
@@ -36,13 +36,10 @@ Metrics attach to narrower constructs.
 _No metric page yet._
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Indirect, through the recommendations people see.
-
-## 6. How it is identified
+## 5. How it is identified
 Recommender-systems research, including the Netflix Prize [koren2009].
 
-## 7. Sources
+## 6. Sources
 - [koren2009]: rating prediction.
 - [cremonesi2010]: rating prediction vs top-N ranking.
 

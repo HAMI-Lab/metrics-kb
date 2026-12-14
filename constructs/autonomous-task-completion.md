@@ -3,7 +3,7 @@ id: autonomous-task-completion
 title: Autonomous task completion
 aliases: [agent task success]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [llm-evaluation, agents]
 
 broader: [system-performance]
@@ -35,13 +35,10 @@ _None yet._
 - [Task Success Rate (agent benchmark)](../metrics/task-success-rate-benchmark.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical: agents that complete tasks are expected to save users work, but this needs checking with users.
-
-## 6. How it is identified
+## 5. How it is identified
 Agent benchmarks such as SWE-bench and GAIA [jimenez2023; mialon2023].
 
-## 7. Sources
+## 6. Sources
 - [mohammadi2025]: agent evaluation.
 - [jimenez2023]: SWE-bench.
 - [mialon2023]: GAIA.

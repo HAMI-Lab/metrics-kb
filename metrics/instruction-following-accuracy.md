@@ -3,7 +3,7 @@ id: instruction-following-accuracy
 title: Instruction-Following Accuracy
 aliases: [IFEval accuracy, prompt-level accuracy, instruction-level accuracy, prompt_level_strict_acc, prompt_level_loose_acc]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [llm-evaluation]
 
 status: ai-draft
@@ -41,10 +41,6 @@ cost:
 related:
   - {metric: accuracy, kind: operational, note: "Same share-correct computation, but correctness is checked against the instructions, not against an answer key."}
   - {metric: judge-rating, kind: conceptual, note: "Instructions that need judgment are usually scored by a model judge."}
-
-objectives:
-  sustained-use: {direction: positive, evidence: theoretical, note: "Outputs that follow instructions need less rework."}
-  improved-usability: {direction: positive, evidence: theoretical, note: "Fewer retries and corrections; not measured with users."}
 
 sources: [zhou2023]
 ---
@@ -133,10 +129,7 @@ Tuning on the instruction categories in the test raises the score without improv
 ### 5.3 Empirical co-movements
 None recorded.
 
-## 6. Links to business objectives
-**Sustained use** and **improved usability:** positive, theoretical: outputs that follow instructions need fewer retries. Not measured with users.
-
-## 7. Sources
+## 6. Sources
 - [zhou2023]: IFEval.
 
 ## Open questions and review notes

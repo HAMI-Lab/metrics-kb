@@ -3,7 +3,7 @@ id: saliency-map-similarity
 title: "Saliency Map Similarity (SIM)"
 aliases: [SIM, histogram intersection, saliency similarity, CC, NSS]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [visualization, computer-vision]
 
 status: ai-draft
@@ -40,10 +40,6 @@ cost:
 
 related:
   []
-
-objectives:
-  sustained-use: {direction: unknown, evidence: none, note: "Too far from what users experience to say."}
-  improved-usability: {direction: unknown, evidence: none, note: "Predicting attention can help designers, but the link to usability is not measured."}
 
 sources: [bylinskii2019, borkin2016]
 ---
@@ -127,10 +123,7 @@ _None found from the construct DAG yet._
 ### 5.3 Empirical co-movements
 None recorded.
 
-## 6. Links to business objectives
-**Sustained use** and **improved usability:** unknown.
-
-## 7. Sources
+## 6. Sources
 - [bylinskii2019]: saliency metrics.
 - [borkin2016]: MASSVIS eye tracking.
 

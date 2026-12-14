@@ -3,7 +3,7 @@ id: perceived-usability-score
 title: Perceived Usability Score (questionnaire)
 aliases: [SUS, System Usability Scale, UMUX, Usability Metric for User Experience, UMUX-LITE, PSSUQ, perceived usability questionnaire]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [hci, human-ai-interaction, visualization, information-retrieval]
 
 status: ai-draft
@@ -45,10 +45,6 @@ related:
   - {metric: user-experience-score, kind: conceptual, note: "Adds hedonic qualities to usability."}
   - {metric: task-completion-time, kind: conceptual, note: "Objective efficiency vs. perceived usability; correlations are modest."}
   - {metric: response-latency, kind: empirical, note: "Slow responses plausibly lower perceived usability; not quantified for SUS specifically."}
-
-objectives:
-  sustained-use: {direction: positive, evidence: theoretical, note: "Via perceived ease of use -> intention to use (TAM), and satisfaction -> continuance (expectation-confirmation model). Links to logged retention are not established here."}
-  improved-usability: {direction: positive, evidence: correlational, note: "Perceived usability by construction; its correlation with objective usability measures is moderate."}
 
 sources: [brooke1996, bangor2008, bangor2009, lewis2009, sauro2011positive, lewis2018, sauro2009, hornbaek2007, davis1989, bhattacherjee2001, iso9241-11, sauro2016, strathern1997, kim2024, rong2022, finstad2010, lewis2013]
 ---
@@ -148,12 +144,7 @@ The SUS "usable" and "learnable" subscores (1.2) are computed from subsets of th
 ### 5.3 Empirical co-movements
 Across studies, perceived-satisfaction measures correlate only modestly with efficiency and effectiveness measures [hornbaek2007], with somewhat stronger correlations when measured at the task level [sauro2009]. So improving task time will not reliably raise SUS, and vice versa. Slower response times plausibly lower SUS; see [Response Latency](response-latency.md).
 
-## 6. Links to business objectives
-**Improved usability:** positive, correlational. The score measures perceived usability by definition, and it tracks objective usability only moderately.
-
-**Sustained use:** positive, theoretical. The Technology Acceptance Model links perceived ease of use to intention to use [davis1989], and the expectation-confirmation model links satisfaction to continued use [bhattacherjee2001]. Reviews of human-centered XAI note that most studies stop at intention rather than logged continued use [kim2024]. Whether the score predicts retention in a given product should be checked against logs.
-
-## 7. Sources
+## 6. Sources
 - [brooke1996]: SUS and its scoring.
 - [finstad2010]: UMUX. [lewis2013]: UMUX-LITE.
 - [bangor2008], [bangor2009], [lewis2009], [lewis2018], [sauro2011positive]: psychometrics, norms, variants.

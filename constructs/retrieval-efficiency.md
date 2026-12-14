@@ -3,7 +3,7 @@ id: retrieval-efficiency
 title: Retrieval efficiency
 aliases: [search efficiency, retrieval cost]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [information-retrieval]
 
 broader: [retrieval-performance]
@@ -37,13 +37,10 @@ Gap: no metric page yet. Candidates: query latency, queries per second, index si
 _No metric page yet._
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Indirect: through responsiveness and operating cost.
-
-## 6. How it is identified
+## 5. How it is identified
 Added on 2026-10-26 as the sibling of retrieval effectiveness.
 
-## 7. Sources
+## 6. Sources
 - [manning2008]
 
 ## Open questions and review notes

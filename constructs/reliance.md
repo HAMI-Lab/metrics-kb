@@ -3,7 +3,7 @@ id: reliance
 title: Reliance on AI
 aliases: [dependence on AI]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [hci, xai]
 
 broader: [task-characteristics]
@@ -35,13 +35,10 @@ Differs from [trust in the system](trust-in-system.md), an attitude. Reliance is
 _No metric page yet._
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical.
-
-## 6. How it is identified
+## 5. How it is identified
 Human-AI decision research [schemmer2023].
 
-## 7. Sources
+## 6. Sources
 - [lee2004]: trust and reliance.
 - [schemmer2023]: reliance on AI advice.
 

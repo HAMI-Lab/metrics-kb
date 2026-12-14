@@ -3,7 +3,7 @@ id: factscore
 title: "Factual Precision in Atomicity Score (FActScore)"
 aliases: [FActScore, atomic factual precision, factual precision]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [nlp, llm-evaluation]
 
 status: ai-draft
@@ -43,10 +43,6 @@ related:
   - {metric: answer-faithfulness, kind: conceptual, note: "Checks support by the given sources, not by trusted knowledge."}
   - {metric: rouge, kind: conceptual, note: "Overlap with a reference; does not check truth."}
   - {metric: precision-benchmark, kind: operational, note: "The same precision computation applied to atomic facts."}
-
-objectives:
-  sustained-use: {direction: positive, evidence: theoretical, note: "False content erodes trust."}
-  improved-usability: {direction: positive, evidence: theoretical, note: "False content harms users' tasks."}
 
 sources: [min2023, chang2024]
 ---
@@ -137,10 +133,7 @@ The same computation as [precision](precision-benchmark.md), applied to atomic f
 ### 5.3 Empirical co-movements
 None recorded.
 
-## 6. Links to business objectives
-**Improved usability** and **sustained use:** positive, theoretical.
-
-## 7. Sources
+## 6. Sources
 - [min2023]: FActScore.
 - [chang2024]: factuality and hallucination evaluation.
 

@@ -3,7 +3,7 @@ id: factuality
 title: "Generation performance: factuality"
 aliases: [factual accuracy, truthfulness]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [nlp, llm-evaluation]
 
 broader: [generation-performance, trustworthiness]
@@ -36,13 +36,10 @@ FActScore splits text into atomic claims and checks each against a knowledge sou
 - [Factual Precision in Atomicity Score (FActScore)](../metrics/factscore.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical: false content erodes trust and can harm users.
-
-## 6. How it is identified
+## 5. How it is identified
 LLM hallucination research [chang2024; min2023].
 
-## 7. Sources
+## 6. Sources
 - [min2023]: FActScore.
 - [chang2024]: factuality in LLM evaluation.
 

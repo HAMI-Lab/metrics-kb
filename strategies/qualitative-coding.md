@@ -40,7 +40,7 @@ Interviews, diary studies [bolger2003], observation and think-aloud, and open-en
 - **Thematic analysis** [braun2006] usually does not produce numbers; counting themes is possible but should be done with care.
 
 ## 2. When to use it
-Use it when the construct is not yet logged or asked about in a fixed form, or to check what users actually experience. More often, qualitative methods serve roles around a metric rather than producing it: discovering which constructs matter (construct pages, section 6), checking validity (metric pages, section 2.1), and explaining why a metric moved (section 5.3).
+Use it when the construct is not yet logged or asked about in a fixed form, or to check what users actually experience. More often, qualitative methods serve roles around a metric rather than producing it: discovering which constructs matter (construct pages, section 5), checking validity (metric pages, section 2.1), and explaining why a metric moved (section 5.3).
 
 ## 3. Shared caveats
 

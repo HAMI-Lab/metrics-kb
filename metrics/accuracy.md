@@ -3,7 +3,7 @@ id: accuracy
 title: Accuracy
 aliases: [classification accuracy, exact match, EM, quasi-exact match]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [machine-learning, llm-evaluation, nlp]
 
 status: ai-draft
@@ -48,10 +48,6 @@ related:
   - {metric: precision-benchmark, kind: conceptual, note: "Looks only at predicted positives."}
   - {metric: roc-auc, kind: conceptual, note: "Judges ranking across all thresholds instead of one decision."}
   - {metric: expected-calibration-error, kind: conceptual, note: "Whether confidence matches accuracy."}
-
-objectives:
-  sustained-use: {direction: positive, evidence: theoretical, note: "Long causal chain through output quality."}
-  improved-usability: {direction: positive, evidence: theoretical, note: "Correct components are a precondition for effective tasks; the link to user outcomes is not measured."}
 
 sources: [liang2022, rajpurkar2016, chang2024, nastoska2025, guo2017, hendrycks2021, gema2024, cobbe2021, zhang2024, zellers2019, lin2022, batzner2026]
 ---
@@ -162,10 +158,7 @@ Exact match and balanced accuracy are variants on this page. [F1](f1-score.md) i
 ### 5.3 Empirical co-movements
 Accuracy and calibration can move apart: more accurate models are not necessarily better calibrated (check against [guo2017]).
 
-## 6. Links to business objectives
-**Improved usability** and **sustained use:** positive, theoretical, through output quality. No direct evidence recorded here.
-
-## 7. Sources
+## 6. Sources
 - [liang2022]: exact match and accuracy in LLM benchmarks.
 - [rajpurkar2016]: exact match for question answering.
 - [chang2024]: accuracy in LLM evaluation.

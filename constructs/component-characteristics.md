@@ -3,7 +3,7 @@ id: component-characteristics
 title: Component characteristics
 aliases: [module properties, system functionality]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [information-retrieval, machine-learning, hci, software-engineering]
 
 broader: []
@@ -38,13 +38,10 @@ Metrics attach to narrower constructs. Component metrics are usually the cheapes
 _No metric page yet._
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Indirect: through system and task characteristics.
-
-## 6. How it is identified
+## 5. How it is identified
 Fourth top-level group, decided by the team on 2026-10-26. Matches the component level of evaluation in the metric-chat interview guide.
 
-## 7. Sources
+## 6. Sources
 - [hersh2000]
 - [turpin2006]
 

@@ -3,7 +3,7 @@ id: learned-reference-score
 title: Learned Reference-Based Score
 aliases: [BERTScore, COMET, BLEURT, model-based reference metric, learned metric, embedding-based similarity]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [nlp, llm-evaluation]
 
 status: ai-draft
@@ -42,10 +42,6 @@ cost:
 
 related:
   - {metric: rouge, kind: conceptual, note: "Same construct by n-gram overlap; cheaper and more transparent, further from human judgments."}
-
-objectives:
-  sustained-use: {direction: unknown, evidence: none, note: "Too far from what users experience to say."}
-  improved-usability: {direction: unknown, evidence: none, note: "Too far from what users experience to say."}
 
 sources: [zhang2020, rei2020, sellam2020, chang2024]
 ---
@@ -137,10 +133,7 @@ None.
 ### 5.3 Empirical co-movements
 None recorded beyond the authors' correlations with human judgments.
 
-## 6. Links to business objectives
-**Sustained use** and **improved usability:** unknown.
-
-## 7. Sources
+## 6. Sources
 - [zhang2020]: BERTScore.
 - [rei2020]: COMET.
 - [sellam2020]: BLEURT.

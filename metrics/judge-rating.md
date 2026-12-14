@@ -3,7 +3,7 @@ id: judge-rating
 title: Judge Rating (model judge)
 aliases: [LLM-as-a-judge score, LLM judge rating, MT-Bench score, GPT-4 score, single-answer grading, judge score]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [llm-evaluation]
 
 status: ai-draft
@@ -42,10 +42,6 @@ cost:
 related:
   - {metric: answer-faithfulness, kind: conceptual, note: "Also uses a model judge, for one narrow property."}
   - {metric: instruction-following-accuracy, kind: conceptual, note: "Checkable instructions are scored by programs; others need a judge."}
-
-objectives:
-  sustained-use: {direction: positive, evidence: theoretical, note: "Better-rated responses are assumed to keep users coming back; depends on the judge matching users' taste."}
-  improved-usability: {direction: unknown, evidence: none, note: "Judge preferences, such as for longer answers, may not match what helps users."}
 
 sources: [zheng2023, li2024]
 ---
@@ -137,10 +133,7 @@ None on the wiki yet; win rate from pairwise judging is a candidate.
 ### 5.3 Empirical co-movements
 None recorded.
 
-## 6. Links to business objectives
-**Sustained use:** positive, theoretical. **Improved usability:** unknown: judge preferences may not match what helps users.
-
-## 7. Sources
+## 6. Sources
 - [zheng2023]: MT-Bench and LLM-as-a-judge, including its biases.
 - [li2024]: survey of LLM judges.
 

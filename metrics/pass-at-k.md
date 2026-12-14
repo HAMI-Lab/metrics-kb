@@ -3,7 +3,7 @@ id: pass-at-k
 title: pass@k
 aliases: [pass at k, "pass@1", functional correctness rate]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [llm-evaluation, software-engineering]
 
 status: ai-draft
@@ -43,10 +43,6 @@ related:
   - {metric: pass-hat-k, kind: conceptual, note: "Same samples, opposite question: pass^k asks whether all k succeed; pass@k asks whether any does."}
   - {metric: task-success-rate-benchmark, kind: conceptual, note: "Agent benchmarks report pass@k for whole multi-step tasks; that use is system level (D20)."}
   - {metric: accuracy, kind: operational, note: "pass@1 is accuracy of one sample against the check."}
-
-objectives:
-  sustained-use: {direction: positive, evidence: theoretical, note: "Through useful generated code or answers; not measured."}
-  improved-usability: {direction: unknown, evidence: none, note: "Users see one output at a time and often cannot check it, so large-k scores say little about their experience."}
 
 sources: [kulal2019, chen2021, yue2025, hariri2025, austin2021]
 ---
@@ -145,10 +141,7 @@ pass@1 is [Accuracy](accuracy.md) of a single sample against the check. The agen
 ### 5.3 Empirical co-movements
 By definition pass^k ≤ pass@1 ≤ pass@k for k > 1. Reinforcement-learning tuning reportedly raises pass@1 but can lower pass@k at large k relative to the base model [yue2025] (check against the paper).
 
-## 6. Links to business objectives
-**Sustained use:** positive, theoretical. **Improved usability:** unknown: users see one output at a time and often cannot check it.
-
-## 7. Sources
+## 6. Sources
 - [kulal2019]: program synthesis with a budget of candidates.
 - [chen2021]: HumanEval and the unbiased estimator.
 - [yue2025]: pass@k at large k as a capability boundary.

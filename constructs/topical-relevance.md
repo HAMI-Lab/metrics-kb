@@ -3,7 +3,7 @@ id: topical-relevance
 title: "Retrieval effectiveness: topical relevance"
 aliases: [topicality, aboutness]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [information-retrieval]
 
 broader: [relevance]
@@ -40,13 +40,10 @@ Precision and recall are its classic metrics. They capture two different propert
 - [Recall (benchmark)](../metrics/recall-benchmark.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-See the metric pages: links to user outcomes are weaker than often assumed.
-
-## 6. How it is identified
+## 5. How it is identified
 IR test-collection practice [manning2008].
 
-## 7. Sources
+## 6. Sources
 - [saracevic2007]
 - [manning2008]
 

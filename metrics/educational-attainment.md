@@ -3,7 +3,7 @@ id: educational-attainment
 title: Educational Attainment (questionnaire)
 aliases: [education level, highest degree, education background, field of study]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [hci, human-ai-interaction, visualization]
 
 status: ai-draft
@@ -40,10 +40,6 @@ cost:
 related:
   - {metric: demographic-profile, kind: conceptual, note: "The other background attribute recorded alongside education."}
   - {metric: numeracy-score, kind: conceptual, note: "An ability test; education is sometimes used in its place, with a large gap."}
-
-objectives:
-  sustained-use: {direction: unknown, evidence: none, note: "Describes users; used to explain or control for differences in outcomes, not as a target."}
-  improved-usability: {direction: unknown, evidence: none, note: "Describes users; used to explain or control for differences in outcomes, not as a target."}
 
 sources: []
 ---
@@ -129,10 +125,7 @@ None.
 ### 5.3 Empirical co-movements
 None recorded.
 
-## 6. Links to business objectives
-Not linked to the objectives directly: user characteristics describe users and explain differences in outcomes.
-
-## 7. Sources
+## 6. Sources
 None yet.
 
 ## Open questions and review notes

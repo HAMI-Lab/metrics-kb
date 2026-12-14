@@ -3,7 +3,7 @@ id: text-image-alignment
 title: "Image generation performance: text-image alignment"
 aliases: [prompt alignment, image-text consistency]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [computer-vision, generative-ai]
 
 broader: [image-generation-performance]
@@ -36,13 +36,10 @@ Usually scored by a model that embeds images and text together.
 - [CLIPScore](../metrics/clipscore.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical: images that match the request need fewer retries.
-
-## 6. How it is identified
+## 5. How it is identified
 Captioning and text-to-image evaluation [hessel2021].
 
-## 7. Sources
+## 6. Sources
 - [hessel2021]: CLIPScore.
 
 ## Open questions and review notes

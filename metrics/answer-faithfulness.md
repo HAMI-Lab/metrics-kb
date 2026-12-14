@@ -3,7 +3,7 @@ id: answer-faithfulness
 title: Answer Faithfulness
 aliases: [faithfulness, RAGAS faithfulness, groundedness score, context faithfulness]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [nlp, llm-evaluation, information-retrieval]
 
 status: ai-draft
@@ -41,10 +41,6 @@ cost:
 related:
   - {metric: factscore, kind: conceptual, note: "Checks truth against a knowledge source instead of support by the given context."}
   - {metric: precision-benchmark, kind: operational, note: "Precision applied to the claims of one answer."}
-
-objectives:
-  sustained-use: {direction: positive, evidence: theoretical, note: "Grounded answers are expected to keep trust."}
-  improved-usability: {direction: positive, evidence: theoretical, note: "Answers users can trace to sources support checking."}
 
 sources: [es2023, ragas2026, li2024]
 ---
@@ -134,10 +130,7 @@ The same computation as [precision](precision-benchmark.md), applied to an answe
 ### 5.3 Empirical co-movements
 None recorded.
 
-## 6. Links to business objectives
-**Improved usability** and **sustained use:** positive, theoretical.
-
-## 7. Sources
+## 6. Sources
 - [es2023]: RAGAS.
 - [ragas2026]: metric documentation.
 - [li2024]: reliability of LLM judges.

@@ -3,7 +3,7 @@ id: task-performance
 title: Task performance
 aliases: [user-system performance, joint performance]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [hci, human-ai-interaction]
 
 broader: [task-characteristics]
@@ -38,13 +38,10 @@ No metric measures task performance as a whole; combined measures such as correc
 _No metric page yet._
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Positive for [Improved Usability](../objectives/improved-usability.md); theoretical for [Sustained Use](../objectives/sustained-use.md).
-
-## 6. How it is identified
+## 5. How it is identified
 Added on 2026-10-26 as the parent of task effectiveness and task efficiency.
 
-## 7. Sources
+## 6. Sources
 - [iso9241-11]
 - [hornbaek2007]
 

@@ -3,7 +3,7 @@ id: recall-benchmark
 title: Recall (benchmark)
 aliases: ["Recall (test collection)", recall, sensitivity, true positive rate, hit rate, "recall@k", R@k]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [information-retrieval, recommender-systems, machine-learning, llm-evaluation]
 
 status: ai-draft
@@ -41,10 +41,6 @@ cost:
 related:
   - {metric: precision-benchmark, kind: conceptual, note: "Returning more items usually raises recall and lowers precision."}
   - {metric: task-completion-time, kind: empirical, note: "In recall-oriented tasks, finding more of the relevant items usually takes users longer; not quantified here."}
-
-objectives:
-  sustained-use: {direction: positive, evidence: theoretical, note: "Matters mainly where users need to find everything (e.g. systematic reviews); users rarely notice what is missing."}
-  improved-usability: {direction: positive, evidence: correlational, note: "Batch recall gains do not always translate into better user task performance."}
 
 sources: [vanrijsbergen1979, manning2008, voorhees2000, hersh2000, kelly2009, schoolofai2025, es2023]
 ---
@@ -140,12 +136,7 @@ Summaries of both: F1, average precision, precision-recall curves.
 ### 5.3 Empirical co-movements
 Returning more results usually raises recall and lowers precision. Raising recall in a recall-oriented task usually gives users more to read, which can lengthen task time. Links from recall to user outcomes are weaker than often assumed [hersh2000].
 
-## 6. Links to business objectives
-**Improved usability:** positive, correlational, and limited to tasks where completeness matters.
-
-**Sustained use:** positive, theoretical: in recall-oriented work, users who cannot trust the system to find everything are assumed to stop relying on it. No direct evidence recorded here.
-
-## 7. Sources
+## 6. Sources
 - [vanrijsbergen1979], [manning2008]: definitions, variants, and pooling.
 - [voorhees2000]: assessor disagreement and stability.
 - [hersh2000], [kelly2009]: relation to user performance.

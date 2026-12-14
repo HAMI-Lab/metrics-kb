@@ -3,7 +3,7 @@ id: cost-per-task
 title: Cost per Task
 aliases: [dollar cost per task, token cost, inference cost]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [llm-evaluation, agents, systems]
 
 status: ai-draft
@@ -40,10 +40,6 @@ cost:
 related:
   - {metric: task-success-rate-benchmark, kind: empirical, note: "Higher success often costs more."}
   - {metric: response-latency, kind: conceptual, note: "Time is another resource the system uses."}
-
-objectives:
-  sustained-use: {direction: negative, evidence: theoretical, note: "Costly systems are harder to offer at a price users accept."}
-  improved-usability: {direction: unknown, evidence: none, note: "Cost is not something users experience directly."}
 
 sources: [kapoor2025, patterson2021]
 ---
@@ -129,10 +125,7 @@ _None found from the construct DAG yet._
 ### 5.3 Empirical co-movements
 Trades off with [Task Success Rate (agent benchmark)](task-success-rate-benchmark.md) [kapoor2025] (check against the paper).
 
-## 6. Links to business objectives
-**Sustained use:** negative, theoretical. **Improved usability:** unknown.
-
-## 7. Sources
+## 6. Sources
 - [kapoor2025]: cost in agent leaderboards.
 - [patterson2021]: energy and emissions.
 

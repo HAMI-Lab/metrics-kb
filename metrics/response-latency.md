@@ -3,7 +3,7 @@ id: response-latency
 title: Response Latency
 aliases: [response time, latency, time to first token, TTFT, end-to-end latency]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [hci, information-retrieval, visualization, llm-evaluation, systems]
 
 status: ai-draft
@@ -40,10 +40,6 @@ cost:
 related:
   - {metric: task-completion-time, kind: operational, note: "Latency is part of the time users spend on a task."}
   - {metric: perceived-usability-score, kind: empirical, note: "Delays plausibly lower perceived usability."}
-
-objectives:
-  sustained-use: {direction: negative, evidence: causal, note: "Controlled online experiments in web search show added latency reduces engagement; transfer to AI assistants, where users expect slower answers, is untested here."}
-  improved-usability: {direction: negative, evidence: causal, note: "Added interactive latency changed how people explored data in a controlled visualization study."}
 
 sources: [miller1968, card1983, nielsen1993, dean2013, arapakis2014, liu2014, kohavi2020, liang2022, chang2024, mohammadi2025, kapoor2025]
 ---
@@ -131,14 +127,7 @@ Complementary: perceived speed ratings, [SUS](perceived-usability-score.md).
 ### 5.3 Empirical co-movements
 Trade-off with output quality metrics such as [Precision (benchmark)](precision-benchmark.md) and task success, and with compute cost [kapoor2025]. In web search, controlled experiments that added delay found reduced user engagement [arapakis2014; kohavi2020]. In exploratory visual analysis, added latency of 500 ms changed how people interacted with the data and reduced the amount of exploration [liu2014] (check the exact figures against the paper).
 
-## 6. Links to business objectives
-**Sustained use:** negative, with causal evidence from online experiments in web search [kohavi2020; arapakis2014]. How far this carries to AI assistants, where users may expect answers to take seconds, is not known.
-
-**Improved usability:** negative, with causal evidence from a controlled visual analytics study [liu2014]. The long-standing response-time guidelines [nielsen1993] are consistent with this.
-
-This is one of the few metrics in the pilot where the path to the business objectives is supported by experiments, not only theory.
-
-## 7. Sources
+## 6. Sources
 - [miller1968], [card1983], [nielsen1993]: response-time guidelines.
 - [dean2013]: tail latency.
 - [arapakis2014], [kohavi2020]: effects of latency on user behavior in web search.

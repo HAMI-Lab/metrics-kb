@@ -3,7 +3,7 @@ id: tool-use-performance
 title: Tool-use performance
 aliases: [tool calling]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [llm-evaluation, agents]
 
 broader: [component-performance]
@@ -35,13 +35,10 @@ It judges the calls, not whether the overall goal was met; that is [autonomous t
 _No metric page yet._
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical, through autonomous task completion.
-
-## 6. How it is identified
+## 5. How it is identified
 Agent evaluation surveys [mohammadi2025].
 
-## 7. Sources
+## 6. Sources
 - [mohammadi2025]: agent evaluation and benchmarking.
 
 ## Open questions and review notes

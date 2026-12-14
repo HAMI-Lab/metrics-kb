@@ -3,7 +3,7 @@ id: content-adequacy
 title: "Generation performance: content adequacy"
 aliases: [adequacy, content coverage, similarity to reference, overlap with reference]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [nlp]
 
 broader: [generation-performance]
@@ -39,13 +39,10 @@ ROUGE and BLEU count n-gram overlap; embedding-based scores such as BERTScore co
 - [Recall-Oriented Understudy for Gisting Evaluation (ROUGE)](../metrics/rouge.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical and weak: it is far from what users care about.
-
-## 6. How it is identified
+## 5. How it is identified
 Machine translation and summarization evaluation [papineni2002; lin2004].
 
-## 7. Sources
+## 6. Sources
 - [lin2004]: ROUGE.
 - [papineni2002]: BLEU.
 - [chang2024]: limits for open-ended generation.

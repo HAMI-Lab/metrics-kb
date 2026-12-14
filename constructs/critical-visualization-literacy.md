@@ -3,7 +3,7 @@ id: critical-visualization-literacy
 title: "Literacy: critical visualization literacy"
 aliases: [recognizing misleading visualizations]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [visualization]
 
 broader: [visualization-literacy]
@@ -35,13 +35,10 @@ _None yet._
 - [Visualization Literacy Score (ability test)](../metrics/visualization-literacy-score.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Not linked to objectives directly; used to describe users.
-
-## 6. How it is identified
+## 5. How it is identified
 Visualization literacy research [ge2023].
 
-## 7. Sources
+## 6. Sources
 - [ge2023]: CALVI.
 
 ## Open questions and review notes

@@ -3,7 +3,7 @@ id: user-experience
 title: User experience
 aliases: [UX]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [hci]
 
 broader: [task-characteristics]
@@ -37,13 +37,10 @@ Emotional response and aesthetic pleasure are narrower aspects; others (stimulat
 - [User Experience Score (questionnaire)](../metrics/user-experience-score.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical: pleasant experiences encourage continued use.
-
-## 6. How it is identified
+## 5. How it is identified
 HCI user experience research [laugwitz2008].
 
-## 7. Sources
+## 6. Sources
 - [laugwitz2008]: the UEQ.
 - [iso9241-11]: the usability definition it extends.
 

@@ -3,7 +3,7 @@ id: attention-prediction-accuracy
 title: "Visual attention prediction performance: accuracy"
 aliases: [attention prediction accuracy]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [visualization, computer-vision]
 
 broader: [visual-attention-prediction-performance]
@@ -36,13 +36,10 @@ Several metrics exist and they rank models differently [bylinskii2019].
 - [Saliency Map Similarity (SIM)](../metrics/saliency-map-similarity.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical: designers can check what draws attention without an eye tracker.
-
-## 6. How it is identified
+## 5. How it is identified
 Eye-tracking studies, including of visualizations [borkin2016].
 
-## 7. Sources
+## 6. Sources
 - [bylinskii2019]: saliency metrics.
 - [borkin2016]: eye tracking on visualizations.
 

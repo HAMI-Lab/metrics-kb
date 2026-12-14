@@ -3,7 +3,7 @@ id: elo-rating
 title: "Elo Rating (pairwise comparison)"
 aliases: [Elo, Arena score, Bradley-Terry rating, Chatbot Arena rating]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [llm-evaluation]
 
 status: ai-draft
@@ -40,10 +40,6 @@ cost:
 
 related:
   - {metric: win-rate, kind: operational, note: "Pairwise outcomes summarized against one reference rather than fitted across all systems."}
-
-objectives:
-  sustained-use: {direction: positive, evidence: theoretical, note: "Preferred systems are assumed to be used more."}
-  improved-usability: {direction: unknown, evidence: none, note: "Preference in a side-by-side vote is not the same as task success."}
 
 sources: [elo1978, bradley1952, chiang2024, zheng2023]
 ---
@@ -133,10 +129,7 @@ Tuning style to win votes; reading small rating differences as real.
 ### 5.3 Empirical co-movements
 Hypothesis: arena ratings and benchmark accuracies agree only partly. Why it could be true: votes reward style and helpfulness on users' own prompts, which benchmarks with answer keys do not measure (further reference needed).
 
-## 6. Links to business objectives
-**Sustained use:** positive, theoretical. **Improved usability:** unknown.
-
-## 7. Sources
+## 6. Sources
 - [elo1978]: the Elo system.
 - [bradley1952]: the Bradley-Terry model.
 - [chiang2024]: Chatbot Arena.

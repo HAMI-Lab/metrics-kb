@@ -3,7 +3,7 @@ id: system-characteristics
 title: System characteristics
 aliases: [system properties]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [information-retrieval, machine-learning, software-engineering]
 
 broader: []
@@ -38,13 +38,10 @@ Metrics attach to narrower constructs.
 _No metric page yet._
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Indirect: through task characteristics.
-
-## 6. How it is identified
+## 5. How it is identified
 Top-level split decided by the team on 2026-10-26 (see `schema/DECISIONS.md`).
 
-## 7. Sources
+## 6. Sources
 - [hersh2000]
 - [turpin2006]
 

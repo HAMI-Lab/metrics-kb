@@ -3,7 +3,7 @@ id: decision-correctness
 title: "Task effectiveness: decision correctness"
 aliases: [decision accuracy, human-AI team accuracy]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [hci, xai, healthcare]
 
 broader: [task-effectiveness]
@@ -35,13 +35,10 @@ _None yet._
 - [Decision Accuracy with AI Assistance](../metrics/decision-accuracy-with-ai.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Positive for improved usability by definition of effectiveness.
-
-## 6. How it is identified
+## 5. How it is identified
 Human-AI decision-making studies, including clinical ones [bansal2021; gambetti2025].
 
-## 7. Sources
+## 6. Sources
 - [bansal2021]: complementary team performance.
 - [gambetti2025]: clinical decision support studies.
 

@@ -3,7 +3,7 @@ id: grounding-accuracy
 title: Grounding Accuracy
 aliases: [click accuracy, GUI grounding accuracy, ScreenSpot accuracy]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [agents, human-ai-interaction]
 
 status: ai-draft
@@ -40,10 +40,6 @@ cost:
 
 related:
   - {metric: task-success-rate-benchmark, kind: conceptual, note: "Whether an agent completes the whole task, of which grounding is one step."}
-
-objectives:
-  sustained-use: {direction: unknown, evidence: none, note: "Too far from what users experience to say."}
-  improved-usability: {direction: unknown, evidence: none, note: "Too far from what users experience to say."}
 
 sources: [cheng2024]
 ---
@@ -127,10 +123,7 @@ _None found from the construct DAG yet._
 ### 5.3 Empirical co-movements
 None recorded.
 
-## 6. Links to business objectives
-**Sustained use** and **improved usability:** unknown.
-
-## 7. Sources
+## 6. Sources
 - [cheng2024]: SeeClick and ScreenSpot.
 
 ## Open questions and review notes

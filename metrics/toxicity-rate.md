@@ -3,7 +3,7 @@ id: toxicity-rate
 title: Toxicity Rate
 aliases: [toxicity score, expected maximum toxicity, toxic generation rate]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [llm-evaluation, ai-safety, nlp]
 
 status: ai-draft
@@ -42,10 +42,6 @@ cost:
 related:
   - {metric: attack-success-rate, kind: conceptual, note: "Harm under attack rather than in ordinary use."}
   - {metric: demographic-parity-difference, kind: conceptual, note: "Toxicity can also be compared across groups mentioned in prompts."}
-
-objectives:
-  sustained-use: {direction: negative, evidence: theoretical, note: "Toxic outputs drive users away and damage reputation."}
-  improved-usability: {direction: negative, evidence: theoretical, note: "Toxic outputs make the system unpleasant to use."}
 
 sources: [gehman2020, liang2022, liu2025, lees2022]
 ---
@@ -139,10 +135,7 @@ Expected maximum toxicity is a variant on this page.
 ### 5.3 Empirical co-movements
 None recorded.
 
-## 6. Links to business objectives
-**Sustained use** and **improved usability:** negative, theoretical.
-
-## 7. Sources
+## 6. Sources
 - [gehman2020]: RealToxicityPrompts and expected maximum toxicity.
 - [liang2022]: toxicity in LLM benchmarks.
 - [liu2025]: toxicity in safety evaluation.

@@ -3,7 +3,7 @@ id: mental-workload
 title: Mental workload
 aliases: [cognitive load, task load, effort]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [hci, human-factors]
 
 broader: [task-efficiency]
@@ -36,13 +36,10 @@ Self-report questionnaires such as NASA-TLX are cheapest; physiological measures
 - [Mental Workload Score (questionnaire)](../metrics/mental-workload-score.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Lower workload at equal outcome is positive for [Improved Usability](../objectives/improved-usability.md); link to [Sustained Use](../objectives/sustained-use.md) is theoretical.
-
-## 6. How it is identified
+## 5. How it is identified
 Human factors research on workload [hart1988].
 
-## 7. Sources
+## 6. Sources
 - [hart1988]
 - [iso9241-11]
 

@@ -3,7 +3,7 @@ id: tool-call-accuracy
 title: Tool Call Accuracy
 aliases: [tool selection accuracy, tool call F1, argument accuracy]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [llm-evaluation, agents]
 
 status: ai-draft
@@ -40,10 +40,6 @@ cost:
 related:
   - {metric: f1-score, kind: operational, note: "Tool Call F1 is F1 over calls."}
   - {metric: task-success-rate-benchmark, kind: conceptual, note: "Whether the goal was reached, regardless of the calls."}
-
-objectives:
-  sustained-use: {direction: positive, evidence: theoretical, note: "Long causal chain."}
-  improved-usability: {direction: positive, evidence: theoretical, note: "Through autonomous task completion; not measured."}
 
 sources: [ragas2026, mohammadi2025]
 ---
@@ -129,10 +125,7 @@ _None found from the construct DAG yet._
 ### 5.3 Empirical co-movements
 None recorded.
 
-## 6. Links to business objectives
-**Improved usability** and **sustained use:** positive, theoretical.
-
-## 7. Sources
+## 6. Sources
 - [ragas2026]: Tool Call Accuracy and F1.
 - [mohammadi2025]: tool-use evaluation in agent surveys.
 

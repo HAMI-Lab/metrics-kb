@@ -3,7 +3,7 @@ id: explanation-performance
 title: Explanation performance
 aliases: [explanation quality (algorithmic)]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [xai]
 
 broader: [component-performance]
@@ -36,13 +36,10 @@ Faithfulness is the main narrower construct; others proposed in the literature i
 _No metric page yet._
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical: unfaithful explanations can mislead users.
-
-## 6. How it is identified
+## 5. How it is identified
 Systematic reviews of XAI evaluation [nauta2023; pawlicki2024].
 
-## 7. Sources
+## 6. Sources
 - [nauta2023]: quantitative XAI evaluation methods.
 - [pawlicki2024]: whether multiple XAI metrics are needed.
 

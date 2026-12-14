@@ -3,7 +3,7 @@ id: decision-accuracy-with-ai
 title: Decision Accuracy with AI Assistance
 aliases: [human-AI team accuracy, assisted decision accuracy, diagnostic accuracy with AI]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [human-ai-interaction, xai, healthcare]
 
 status: ai-draft
@@ -41,10 +41,6 @@ related:
   - {metric: accuracy, kind: conceptual, note: "The AI's own accuracy on the same cases; the team can be better or worse."}
   - {metric: over-reliance-rate, kind: conceptual, note: "Explains team errors that follow wrong advice."}
   - {metric: under-reliance-rate, kind: conceptual, note: "Explains team errors that ignore right advice."}
-
-objectives:
-  sustained-use: {direction: positive, evidence: theoretical, note: "Decision support is kept if it improves decisions."}
-  improved-usability: {direction: positive, evidence: theoretical, note: "Effectiveness of the person and system together."}
 
 sources: [bansal2021, gambetti2025, schemmer2023]
 ---
@@ -131,10 +127,7 @@ Complementarity (team minus best single) is a variant on this page.
 ### 5.3 Empirical co-movements
 Teams with AI advice are often more accurate than people alone but not always more accurate than the AI alone [bansal2021] (check against the paper).
 
-## 6. Links to business objectives
-**Sustained use** and **improved usability:** positive, theoretical.
-
-## 7. Sources
+## 6. Sources
 - [bansal2021]: complementary team performance.
 - [gambetti2025]: clinical decision-support studies.
 - [schemmer2023]: reliance and team performance.

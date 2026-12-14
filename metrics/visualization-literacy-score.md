@@ -3,7 +3,7 @@ id: visualization-literacy-score
 title: Visualization Literacy Score (ability test)
 aliases: [VLAT, Visualization Literacy Assessment Test, Mini-VLAT, A-VLAT, CALVI, Critical Thinking Assessment for Literacy in Visualizations, A-CALVI, misleading visualization test, visualization literacy test]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [visualization]
 
 status: ai-draft
@@ -44,10 +44,6 @@ cost:
 
 related:
   - {metric: numeracy-score, kind: conceptual, note: "Numeracy, a related ability that chart reading draws on."}
-
-objectives:
-  sustained-use: {direction: unknown, evidence: none, note: "Describes users; used to explain or control for differences in outcomes, not as a target."}
-  improved-usability: {direction: unknown, evidence: none, note: "Describes users; used to explain or control for differences in outcomes, not as a target."}
 
 sources: [lee2017, pandey2023, cui2024, ge2023, boy2014, embretson2000, ding2023]
 ---
@@ -144,10 +140,7 @@ Mini-VLAT, A-VLAT and A-CALVI are forms of the instruments on this page.
 ### 5.3 Empirical co-movements
 Hypothesis: visualization literacy and numeracy scores are positively correlated. Why it could be true: reading values and comparing quantities on charts draws on number skills (further reference needed).
 
-## 6. Links to business objectives
-Not linked to the objectives directly: user characteristics describe users and explain differences in outcomes.
-
-## 7. Sources
+## 6. Sources
 - [lee2017]: VLAT.
 - [pandey2023]: Mini-VLAT.
 - [cui2024]: adaptive VLAT and CALVI.

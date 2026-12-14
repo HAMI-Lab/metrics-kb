@@ -5,7 +5,7 @@ Writes:
   - generated blocks in construct pages (narrower constructs, metrics),
     strategy pages (pairings between routes and methods, metrics using each), and metric pages (construct links, neighbours);
   - constructs/index.md: the construct DAG as a Mermaid diagram and a nested list;
-  - docs/wiki-map.md: every page linked from one place, by root, layer and objective;
+  - docs/wiki-map.md: every page linked from one place, by root and layer;
   - schema/page-guide.md: every template heading with the question it answers.
 
 Usage: python scripts/build.py           (rewrite files that are out of date)
@@ -191,7 +191,6 @@ def render_map(constructs, metrics, strategies, parents, children, roots, by):
            "[`schema/DECISIONS.md`](../schema/DECISIONS.md) gives the reasons for each decision.", "",
            "## How the page types connect", "",
            "```mermaid", "graph LR",
-           '  O["Objectives<br/>(why it matters)"]',
            '  C(["Constructs<br/>(what we want to know)"])',
            '  M["Metrics<br/>(the number)"]',
            '  R["Routes<br/>(how data becomes a number)"]',
@@ -203,7 +202,6 @@ def render_map(constructs, metrics, strategies, parents, children, roots, by):
            "  M -- uses --> D",
            "  I -- instantiates --> M",
            "  R -- typically fed by --> D",
-           "  M -. evidence .-> O",
            "```", "",
            f"Counts: {len(constructs)} constructs, {len(metrics)} metrics, "
            f"{sum(1 for x in strategies if layer(x) == 'route')} routes, "
@@ -278,9 +276,7 @@ def render_map(constructs, metrics, strategies, parents, children, roots, by):
         out.append(f"| {name} | {kind} | {Mt(m)} | {probes or '—'} | {scale or '—'} |")
     out.append("")
 
-    objs = sorted((ROOT / "objectives").glob("*.md"))
-    out += ["## 5. Objectives", ""] + [f"- [{p.stem.replace('-', ' ').capitalize()}](../objectives/{p.name})" for p in objs] + [""]
-    out += ["## 6. Schema", "",
+    out += ["## 5. Schema", "",
             "- [Page guide](../schema/page-guide.md): every section of every page type and the question it answers.",
             "- Templates: [metric](../schema/metric-template.md), [construct](../schema/construct-template.md), [strategy](../schema/strategy-template.md).",
             "- [Vocabulary](../schema/vocabulary.yaml): allowed tag values.",

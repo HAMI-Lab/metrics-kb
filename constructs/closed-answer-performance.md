@@ -3,7 +3,7 @@ id: closed-answer-performance
 title: Closed-answer performance
 aliases: [question answering performance, short-answer performance]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [nlp, llm-evaluation]
 
 broader: [component-performance]
@@ -39,13 +39,10 @@ Metrics attach to narrower constructs.
 _No metric page yet._
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Indirect, through output quality and task effectiveness.
-
-## 6. How it is identified
+## 5. How it is identified
 Reading-comprehension and question-answering benchmarks [rajpurkar2016], and LLM benchmark suites that mix many question sets [liang2022].
 
-## 7. Sources
+## 6. Sources
 - [rajpurkar2016]: extractive question answering with exact match and token-overlap F1.
 - [liang2022]: question answering in LLM benchmark suites.
 

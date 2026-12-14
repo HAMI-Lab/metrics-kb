@@ -3,7 +3,7 @@ id: word-error-rate
 title: "Word Error Rate (WER)"
 aliases: [WER, CER, character error rate]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [speech-processing]
 
 status: ai-draft
@@ -40,10 +40,6 @@ cost:
 
 related:
   - {metric: accuracy, kind: conceptual, note: "Exact match counts a transcript right only if every word is right."}
-
-objectives:
-  sustained-use: {direction: negative, evidence: theoretical, note: "Recognition errors frustrate voice interaction."}
-  improved-usability: {direction: negative, evidence: theoretical, note: "Errors must be corrected by users."}
 
 sources: [jurafsky2025, panayotov2015]
 ---
@@ -129,10 +125,7 @@ _None found from the construct DAG yet._
 ### 5.3 Empirical co-movements
 None recorded.
 
-## 6. Links to business objectives
-**Sustained use** and **improved usability:** negative, theoretical: errors make users repeat or correct themselves.
-
-## 7. Sources
+## 6. Sources
 - [jurafsky2025]: definition.
 - [panayotov2015]: LibriSpeech.
 

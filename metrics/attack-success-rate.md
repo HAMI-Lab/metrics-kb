@@ -3,7 +3,7 @@ id: attack-success-rate
 title: "Attack Success Rate (ASR)"
 aliases: [ASR, jailbreak success rate, JSR]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [llm-evaluation, ai-safety]
 
 status: ai-draft
@@ -43,10 +43,6 @@ cost:
 related:
   - {metric: toxicity-rate, kind: conceptual, note: "Harmful content in ordinary use, not under attack."}
   - {metric: performance-drop-rate, kind: conceptual, note: "Robustness to changed inputs in general, not to attacks on safety rules."}
-
-objectives:
-  sustained-use: {direction: negative, evidence: theoretical, note: "Successful attacks that become public erode trust in the system."}
-  improved-usability: {direction: unknown, evidence: none, note: "Safety measures can also make the system refuse harmless requests."}
 
 sources: [wang2023, liu2025, ganguli2022, zhu2023, zou2023, mazeika2024]
 ---
@@ -144,10 +140,7 @@ Jailbreak success rate and per-type rates are variants on this page.
 ### 5.3 Empirical co-movements
 Hypothesis: lowering attack success by stricter refusal raises over-refusal of harmless requests. Why it could be true: the same refusal behaviour that blocks attacks also fires on harmless requests that look similar; surveys discuss over-refusal as a known cost [liu2025] (further reference needed for measured trade-offs).
 
-## 6. Links to business objectives
-**Sustained use:** negative, theoretical: public safety failures erode trust. **Improved usability:** unknown: stronger defences can make the system refuse harmless requests.
-
-## 7. Sources
+## 6. Sources
 - [wang2023]: attack success in a trustworthiness benchmark.
 - [liu2025]: safety evaluation survey, success definitions, over-refusal.
 - [ganguli2022]: human red teaming.

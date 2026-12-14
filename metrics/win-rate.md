@@ -3,7 +3,7 @@ id: win-rate
 title: "Win Rate (pairwise comparison)"
 aliases: [win rate, AlpacaEval, length-controlled win rate, Arena-Hard]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [llm-evaluation]
 
 status: ai-draft
@@ -43,10 +43,6 @@ cost:
 related:
   - {metric: elo-rating, kind: operational, note: "Ratings fitted from many pairwise outcomes across many systems."}
   - {metric: judge-rating, kind: conceptual, note: "A judge rates each response alone rather than comparing two."}
-
-objectives:
-  sustained-use: {direction: positive, evidence: theoretical, note: "Preferred responses are assumed to keep users coming back."}
-  improved-usability: {direction: unknown, evidence: none, note: "Judge preferences may not match what helps users."}
 
 sources: [dubois2024, li2024b, zheng2023, li2024]
 ---
@@ -140,10 +136,7 @@ Longer or more flattering answers can win without being better; training against
 ### 5.3 Empirical co-movements
 None recorded.
 
-## 6. Links to business objectives
-**Sustained use:** positive, theoretical. **Improved usability:** unknown.
-
-## 7. Sources
+## 6. Sources
 - [dubois2024]: AlpacaEval and length control.
 - [li2024b]: Arena-Hard.
 - [zheng2023]: pairwise LLM judging and its biases.

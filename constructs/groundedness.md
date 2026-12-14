@@ -3,7 +3,7 @@ id: groundedness
 title: "Generation performance: groundedness"
 aliases: [faithfulness to context, attribution]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [nlp, llm-evaluation]
 
 broader: [generation-performance, trustworthiness]
@@ -36,13 +36,10 @@ RAGAS Faithfulness is the common metric; other tools use similar claim-by-claim 
 - [Answer Faithfulness](../metrics/answer-faithfulness.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical: grounded answers let users check claims against sources.
-
-## 6. How it is identified
+## 5. How it is identified
 RAG evaluation [es2023].
 
-## 7. Sources
+## 6. Sources
 - [es2023]: RAGAS.
 - [ragas2026]: metric documentation.
 

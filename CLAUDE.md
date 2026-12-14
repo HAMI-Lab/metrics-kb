@@ -23,7 +23,7 @@ Read `README.md` first. This file adds the rules for AI edits.
 - Every factual claim that is not common knowledge cites a key from `references/bibliography.yaml` in the form `[key]`. Never invent a citation. If you add a reference, mark it `verified: false`, and never add details (page numbers, figures) you are not sure of; write "(check against the paper)" instead.
 - Tell findings from hypotheses. Use "(check against the paper)" only for a finding you attribute to a cited source but whose details you have not verified. If a claim is a hypothesis (plausible, but no source you know states it), say so: write "Hypothesis:", give the reasoning for why it could be true, and end with "(further reference needed)". Never dress a hypothesis as a reported finding.
 - When a metric is a proxy with a known gap (`measure_type` proxy or mixed, `validity_concern` moderate or high), say in 2.1 under "**Using a proxy with a known gap.**" which decisions the number can support, which it cannot, and what check to run before relying on it.
-- State evidence strength honestly in section 6. Theoretical links must be called theoretical.
+- State evidence strength honestly in the evidence tables on the sustained use and usability construct pages. Theoretical links must be called theoretical.
 - Plain language. Short sentences. Explain jargon on first use.
 - A metric known by an acronym gets the title "Full Name (ACRONYM)", e.g. "Normalized Discounted Cumulative Gain (nDCG)", and its full name is spelled out again in the first sentence of 1.1. Keep the acronym in `aliases`.
 - Link to other pages with relative links, e.g. `[SUS](perceived-usability-score.md)`.
@@ -35,4 +35,4 @@ Read `README.md` first. This file adds the rules for AI edits.
 ## After editing
 - Run `python scripts/sync_constructs.py` (if constructs changed), `python scripts/build.py`, then `python scripts/validate.py`; it must pass.
 - Commit in small steps, one topic per commit, with a message that says what changed and why. Do not commit changes mixed with a human's uncommitted work; ask first if the working tree is dirty.
-- Update the tables in `objectives/*.md` if you changed a page's `objectives` front matter.
+- Update the evidence tables on [sustained use](constructs/sustained-use.md) and [usability](constructs/usability.md) when you add a metric page or learn new evidence about how a metric relates to them (D35).

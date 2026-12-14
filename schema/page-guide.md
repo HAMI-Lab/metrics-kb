@@ -37,8 +37,6 @@ Source: [`schema/metric-template.md`](metric-template.md)
   - `level`: vocabulary: cost_level
   - `requires`: free text, e.g. "participants", "relevance judgments", "eye tracker"
 - `related`: each item: {metric: <id>, kind: operational | conceptual | empirical, note: "..."}
-- `objectives`
-  - `sustained-use`: direction: positive | negative | non-monotonic | unknown
 - `sources`: keys in references/bibliography.yaml
 
 ### Sections
@@ -66,8 +64,7 @@ Source: [`schema/metric-template.md`](metric-template.md)
   - **5.1 Operationally related metrics**: Metrics that share computation with this one: variants, parts, metrics built from it or derived from it (e.g. F1 and average precision from precision; NASA-TLX subscales). Front matter kind: operational.
   - **5.2 Conceptually related metrics**: Metrics that measure the same or a related construct, including siblings in the construct DAG (precision and recall). Say whether each is a substitute or a complement, and the trade-off between cost and directness. Front matter kind: conceptual. Metrics that share a construct or a neighbouring construct are listed automatically below.
   - **5.3 Empirical co-movements**: If this metric moves, how do others move? Known correlations (with sign and strength), trade-offs and causal links, with evidence. Front matter kind: empirical.
-- **6. Links to business objectives**: Sustained use over time; improved usability. State direction, evidence strength, and the causal path assumed. Be explicit when the link is only theoretical.
-- **7. Sources**: Rendered list of the keys in front matter `sources`, with what each one supports.
+- **6. Sources**: Rendered list of the keys in front matter `sources`, with what each one supports.
 - **Open questions and review notes**: Unresolved issues, disagreements, things to verify.
 
 ## Construct pages
@@ -87,9 +84,8 @@ Source: [`schema/construct-template.md`](construct-template.md)
 - **2. Boundaries**: How does it differ from its broader construct(s) and from its siblings? What is it often confused with?
 - **3. Narrower constructs**: How do the narrower constructs relate to each other: do they add up to this one, trade off, or cover different situations? The list itself is generated from their `broader` fields.
 - **4. Metrics**: Which metrics measure this construct, and when would you choose one over another? What part of the construct does no current metric capture? The list is generated from metric pages' construct.measures.
-- **5. Links to business objectives**: Theoretical paths from this construct to sustained use and improved usability (e.g. perceived usefulness -> intention to use). Measured evidence belongs on metric pages.
-- **6. How it is identified**: Where does this construct come from: theory, prior literature, or qualitative work such as interviews, diary studies, and observation that showed it matters to users?
-- **7. Sources**: Rendered list of the keys in front matter `sources`, with what each one supports.
+- **5. How it is identified**: Where does this construct come from: theory, prior literature, or qualitative work such as interviews, diary studies, and observation that showed it matters to users?
+- **6. Sources**: Rendered list of the keys in front matter `sources`, with what each one supports.
 - **Open questions and review notes**: Placement in the DAG, naming, disagreements, things to verify.
 
 ## Strategy pages

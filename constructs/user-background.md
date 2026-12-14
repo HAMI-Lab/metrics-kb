@@ -3,7 +3,7 @@ id: user-background
 title: User background
 aliases: [participant background, participant characteristics]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [hci]
 
 broader: [user-characteristics]
@@ -38,13 +38,10 @@ Metrics attach to narrower constructs.
 _No metric page yet._
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-None directly: background describes users. It explains differences in outcomes and shows whom a sample represents.
-
-## 6. How it is identified
+## 5. How it is identified
 Standard practice in reporting who took part in a study.
 
-## 7. Sources
+## 6. Sources
 None yet.
 
 ## Open questions and review notes

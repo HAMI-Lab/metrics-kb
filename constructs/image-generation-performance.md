@@ -3,7 +3,7 @@ id: image-generation-performance
 title: Image generation performance
 aliases: [text-to-image performance]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [computer-vision, generative-ai]
 
 broader: [component-performance]
@@ -36,13 +36,10 @@ Metrics attach to narrower constructs.
 _No metric page yet._
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Indirect.
-
-## 6. How it is identified
+## 5. How it is identified
 Text-to-image and captioning evaluation [hessel2021].
 
-## 7. Sources
+## 6. Sources
 - [hessel2021]: CLIPScore.
 
 ## Open questions and review notes

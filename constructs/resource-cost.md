@@ -3,7 +3,7 @@ id: resource-cost
 title: Resource cost
 aliases: [operational cost, efficiency (resources)]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [systems, llm-evaluation]
 
 broader: [system-characteristics]
@@ -36,13 +36,10 @@ Cost per task is one metric; energy and emissions are others not yet written.
 - [Cost per Task](../metrics/cost-per-task.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical: cost limits whether a system can be offered at all.
-
-## 6. How it is identified
+## 5. How it is identified
 Agent leaderboards [kapoor2025] and energy studies [patterson2021].
 
-## 7. Sources
+## 6. Sources
 - [kapoor2025]: cost in agent evaluation.
 - [patterson2021]: energy and emissions of training.
 

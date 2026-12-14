@@ -3,7 +3,7 @@ id: aopc
 title: "Area Over the Perturbation Curve (AOPC)"
 aliases: [AOPC, deletion metric, feature removal test]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [xai, machine-learning]
 
 status: ai-draft
@@ -39,10 +39,6 @@ cost:
 
 related:
   - {metric: accuracy, kind: conceptual, note: "Unrelated to accuracy: a faithful explanation can explain a wrong prediction."}
-
-objectives:
-  sustained-use: {direction: unknown, evidence: none, note: ""}
-  improved-usability: {direction: positive, evidence: theoretical, note: "Faithful explanations are a precondition for users to understand the model."}
 
 sources: [samek2017, nauta2023, pawlicki2024]
 ---
@@ -129,10 +125,7 @@ _None found from the construct DAG yet._
 ### 5.3 Empirical co-movements
 Hypothesis: AOPC and other faithfulness metrics can rank explanation methods differently. Why it could be true: each metric changes the input in its own way (removal, replacement, insertion), and each change creates its own unnatural inputs, so the drops measure partly different things. Whether several metrics are needed at all is the question [pawlicki2024] examines (further reference needed for the direction of the finding).
 
-## 6. Links to business objectives
-**Improved usability:** positive, theoretical. **Sustained use:** unknown.
-
-## 7. Sources
+## 6. Sources
 - [samek2017]: region perturbation and AOPC.
 - [nauta2023]: review of faithfulness measures.
 - [pawlicki2024]: disagreement between XAI metrics.

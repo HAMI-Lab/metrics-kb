@@ -3,7 +3,7 @@ id: appropriate-reliance
 title: "Reliance on AI: appropriateness"
 aliases: [calibrated reliance, over-reliance, under-reliance]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [hci, xai]
 
 broader: [reliance]
@@ -37,13 +37,10 @@ _None yet._
 - [Under-reliance Rate](../metrics/under-reliance-rate.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical: appropriate reliance is the goal of decision support.
-
-## 6. How it is identified
+## 5. How it is identified
 Human-AI decision research [schemmer2023; cabitza2023].
 
-## 7. Sources
+## 6. Sources
 - [schemmer2023]: appropriateness of reliance.
 - [cabitza2023]: beneficial and detrimental reliance.
 

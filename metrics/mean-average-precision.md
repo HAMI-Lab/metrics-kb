@@ -3,7 +3,7 @@ id: mean-average-precision
 title: Mean Average Precision (MAP)
 aliases: [MAP, mAP, average precision, AP, "MAP@k"]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [information-retrieval, recommender-systems]
 
 status: ai-draft
@@ -43,10 +43,6 @@ related:
   - {metric: recall-benchmark, kind: operational, note: "Rewards finding all relevant items, so it depends on recall too."}
   - {metric: ndcg, kind: conceptual, note: "Uses graded rather than binary relevance."}
   - {metric: reciprocal-rank, kind: conceptual, note: "Looks only at the first relevant item."}
-
-objectives:
-  sustained-use: {direction: positive, evidence: theoretical, note: "Long causal chain through better rankings."}
-  improved-usability: {direction: positive, evidence: correlational, note: "Batch effectiveness gains do not always reach users' tasks."}
 
 sources: [manning2008, turpin2006]
 ---
@@ -138,10 +134,7 @@ Built from [Precision (benchmark)](precision-benchmark.md) at the rank of each r
 ### 5.3 Empirical co-movements
 Hypothesis: as with precision [turpin2006], MAP gains may show small effects on what users achieve. Why it could be true: MAP shares precision's fixed queries and assessor judgments (further reference needed).
 
-## 6. Links to business objectives
-**Improved usability:** positive, correlational and weak. **Sustained use:** positive, theoretical.
-
-## 7. Sources
+## 6. Sources
 - [manning2008]: definition; TREC.
 - [turpin2006]: batch effectiveness vs user outcomes.
 

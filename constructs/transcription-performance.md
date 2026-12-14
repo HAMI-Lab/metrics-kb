@@ -3,7 +3,7 @@ id: transcription-performance
 title: Transcription performance
 aliases: [speech recognition performance, ASR performance, OCR performance]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [speech-processing]
 
 broader: [component-performance]
@@ -36,13 +36,10 @@ Metrics attach to narrower constructs.
 _No metric page yet._
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Indirect, through the systems that use transcripts.
-
-## 6. How it is identified
+## 5. How it is identified
 Speech recognition and optical character recognition evaluation [jurafsky2025].
 
-## 7. Sources
+## 6. Sources
 - [jurafsky2025]: speech recognition.
 
 ## Open questions and review notes

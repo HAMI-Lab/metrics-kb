@@ -3,7 +3,7 @@ id: rouge
 title: "Recall-Oriented Understudy for Gisting Evaluation (ROUGE)"
 aliases: [ROUGE, ROUGE-1, ROUGE-2, ROUGE-L]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [nlp, llm-evaluation]
 
 status: ai-draft
@@ -43,10 +43,6 @@ related:
   - {metric: f1-score, kind: conceptual, note: "Token-overlap F1 also counts shared words with a reference."}
   - {metric: factscore, kind: conceptual, note: "Checks whether claims are true instead of whether words match."}
   - {metric: answer-faithfulness, kind: conceptual, note: "Checks support by sources instead of overlap with a reference."}
-
-objectives:
-  sustained-use: {direction: unknown, evidence: none, note: "Too far from what users experience to say."}
-  improved-usability: {direction: unknown, evidence: none, note: "Too far from what users experience to say."}
 
 sources: [lin2004, papineni2002, liang2022, chang2024, hermann2015, narayan2018]
 ---
@@ -139,10 +135,7 @@ ROUGE-1, -2 and -L are variants on this page. BLEU (Bilingual Evaluation Underst
 ### 5.3 Empirical co-movements
 Hypothesis: ROUGE agrees only weakly with human judgments of quality for open-ended generation. Why it could be true: when many different outputs are acceptable, a single reference covers few of them, so overlap with it says little about quality. Surveys raise this limit [chang2024] (further reference needed for measured agreement).
 
-## 6. Links to business objectives
-**Improved usability** and **sustained use:** unknown, no evidence: the number is too far from what users experience.
-
-## 7. Sources
+## 6. Sources
 - [lin2004]: ROUGE.
 - [papineni2002]: BLEU.
 - [liang2022]: ROUGE in summarization benchmarks.

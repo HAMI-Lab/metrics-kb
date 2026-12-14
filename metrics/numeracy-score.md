@@ -3,7 +3,7 @@ id: numeracy-score
 title: Numeracy Score (ability test)
 aliases: [Berlin Numeracy Test, BNT, risk literacy test, statistical numeracy test, numeracy test]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [psychology, health]
 
 status: ai-draft
@@ -40,10 +40,6 @@ cost:
 
 related:
   - {metric: visualization-literacy-score, kind: conceptual, note: "Visualization literacy draws on related skills."}
-
-objectives:
-  sustained-use: {direction: unknown, evidence: none, note: "Describes users; used to explain or control for differences in outcomes, not as a target."}
-  improved-usability: {direction: unknown, evidence: none, note: "Describes users; used to explain or control for differences in outcomes, not as a target."}
 
 sources: [cokely2012, ding2023]
 ---
@@ -130,10 +126,7 @@ The forms of the Berlin Numeracy Test are on this page.
 ### 5.3 Empirical co-movements
 See the hypothesis on the [visualization literacy](visualization-literacy-score.md) page about correlation with visualization literacy.
 
-## 6. Links to business objectives
-Not linked to the objectives directly: user characteristics describe users and explain differences in outcomes.
-
-## 7. Sources
+## 6. Sources
 - [cokely2012]: the Berlin Numeracy Test.
 - [ding2023]: reVISit.
 

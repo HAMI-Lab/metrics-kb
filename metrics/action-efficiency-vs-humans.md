@@ -3,7 +3,7 @@ id: action-efficiency-vs-humans
 title: Action Efficiency Relative to Humans
 aliases: [RHAE, Relative Human Action Efficiency, human-normalized action efficiency]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [llm-evaluation, agents]
 
 status: ai-draft
@@ -41,10 +41,6 @@ cost:
 related:
   - {metric: task-success-rate-benchmark, kind: conceptual, note: "Whether the agent completes the task, not how efficiently."}
   - {metric: cost-per-task, kind: conceptual, note: "Efficiency in money rather than actions."}
-
-objectives:
-  sustained-use: {direction: positive, evidence: theoretical, note: "Efficient agents finish sooner and cost less."}
-  improved-usability: {direction: unknown, evidence: none, note: "Users rarely see action counts directly."}
 
 sources: [arcprize2026]
 ---
@@ -131,10 +127,7 @@ None.
 ### 5.3 Empirical co-movements
 None recorded.
 
-## 6. Links to business objectives
-**Sustained use:** positive, theoretical. **Improved usability:** unknown.
-
-## 7. Sources
+## 6. Sources
 - [arcprize2026]: ARC-AGI-3 and RHAE.
 
 ## Open questions and review notes

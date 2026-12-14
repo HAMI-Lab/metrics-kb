@@ -3,7 +3,7 @@ id: autonomous-task-efficiency
 title: Autonomous task efficiency
 aliases: [agent efficiency, action efficiency]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [llm-evaluation, agents]
 
 broader: [system-performance]
@@ -36,13 +36,10 @@ Metrics compare the system's actions or time with a baseline.
 - [Action Efficiency Relative to Humans](../metrics/action-efficiency-vs-humans.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical: efficient agents finish sooner and cost less.
-
-## 6. How it is identified
+## 5. How it is identified
 Agent benchmarks that score efficiency against people [arcprize2026].
 
-## 7. Sources
+## 6. Sources
 - [arcprize2026]: ARC-AGI-3 and action efficiency.
 
 ## Open questions and review notes

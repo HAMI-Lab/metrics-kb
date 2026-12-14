@@ -3,7 +3,7 @@ id: visual-attention-prediction-performance
 title: Visual attention prediction performance
 aliases: [saliency prediction performance, attention map prediction performance, map prediction performance]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [visualization, computer-vision]
 
 broader: [component-performance]
@@ -36,13 +36,10 @@ Metrics attach to narrower constructs.
 _No metric page yet._
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Indirect.
-
-## 6. How it is identified
+## 5. How it is identified
 Saliency modelling [bylinskii2019].
 
-## 7. Sources
+## 6. Sources
 - [bylinskii2019]: saliency metrics.
 
 ## Open questions and review notes

@@ -3,7 +3,7 @@ id: user-experience-score
 title: User Experience Score (questionnaire)
 aliases: [User Experience Questionnaire, UEQ, UEQ-S, pragmatic quality, hedonic quality]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [hci]
 
 status: ai-draft
@@ -42,10 +42,6 @@ cost:
 related:
   - {metric: perceived-usability-score, kind: conceptual, note: "Usability only; UEQ adds hedonic qualities."}
   - {metric: emotional-response-score, kind: conceptual, note: "Momentary emotion rather than overall experience."}
-
-objectives:
-  sustained-use: {direction: positive, evidence: theoretical, note: "Attractive, stimulating products are expected to be used more."}
-  improved-usability: {direction: positive, evidence: theoretical, note: "The pragmatic scales overlap with perceived usability."}
 
 sources: [laugwitz2008, schrepp2017]
 ---
@@ -134,10 +130,7 @@ UEQ-S is a short form on this page.
 ### 5.3 Empirical co-movements
 None recorded.
 
-## 6. Links to business objectives
-**Sustained use** and **improved usability:** positive, theoretical.
-
-## 7. Sources
+## 6. Sources
 - [laugwitz2008]: UEQ.
 - [schrepp2017]: UEQ-S.
 

@@ -3,7 +3,7 @@ id: classification-accuracy
 title: "Classification performance: accuracy"
 aliases: [classification accuracy]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [machine-learning]
 
 broader: [classification-performance]
@@ -40,13 +40,10 @@ Precision and recall per class, and their combinations, are the usual metrics.
 - [Recall (benchmark)](../metrics/recall-benchmark.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical.
-
-## 6. How it is identified
+## 5. How it is identified
 Machine learning practice.
 
-## 7. Sources
+## 6. Sources
 - [manning2008]
 
 ## Open questions and review notes

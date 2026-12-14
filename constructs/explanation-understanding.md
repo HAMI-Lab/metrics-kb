@@ -3,7 +3,7 @@ id: explanation-understanding
 title: Explanation understanding
 aliases: [explanation comprehension, mental model of the AI]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [xai, hci]
 
 broader: [task-characteristics]
@@ -35,13 +35,10 @@ _None yet._
 - [Forward-Prediction Accuracy](../metrics/forward-prediction-accuracy.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical: understanding supports appropriate reliance.
-
-## 6. How it is identified
+## 5. How it is identified
 Human-grounded evaluation of interpretability [doshivelez2017; kim2024].
 
-## 7. Sources
+## 6. Sources
 - [doshivelez2017]: forward simulation.
 - [hase2020]: simulatability tests.
 - [kim2024]: human-centered XAI evaluation.

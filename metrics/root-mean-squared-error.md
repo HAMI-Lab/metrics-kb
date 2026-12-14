@@ -3,7 +3,7 @@ id: root-mean-squared-error
 title: "Root Mean Squared Error (RMSE)"
 aliases: [RMSE, MSE, mean squared error, MAE, mean absolute error]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [recommender-systems, machine-learning]
 
 status: ai-draft
@@ -41,10 +41,6 @@ cost:
 
 related:
   - {metric: ndcg, kind: empirical, note: "Rating-prediction error and ranking quality can disagree."}
-
-objectives:
-  sustained-use: {direction: unknown, evidence: none, note: "Too far from what users experience to say."}
-  improved-usability: {direction: unknown, evidence: none, note: "Too far from what users experience to say."}
 
 sources: [koren2009, harper2015, cremonesi2010]
 ---
@@ -132,10 +128,7 @@ _None found from the construct DAG yet._
 ### 5.3 Empirical co-movements
 RMSE and top-N ranking quality can disagree [cremonesi2010] (check against the paper).
 
-## 6. Links to business objectives
-**Sustained use** and **improved usability:** unknown.
-
-## 7. Sources
+## 6. Sources
 - [koren2009]: rating prediction and RMSE.
 - [harper2015]: MovieLens.
 - [cremonesi2010]: rating error vs top-N quality.

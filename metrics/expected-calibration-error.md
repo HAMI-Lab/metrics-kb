@@ -3,7 +3,7 @@ id: expected-calibration-error
 title: "Expected Calibration Error (ECE)"
 aliases: [ECE, calibration error]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [machine-learning, llm-evaluation]
 
 status: ai-draft
@@ -40,10 +40,6 @@ cost:
 related:
   - {metric: accuracy, kind: conceptual, note: "Calibration is judged against accuracy within each confidence bin."}
   - {metric: roc-auc, kind: conceptual, note: "AUC ignores calibration."}
-
-objectives:
-  sustained-use: {direction: positive, evidence: theoretical, note: "Users who are misled by confident errors may stop relying on the system."}
-  improved-usability: {direction: positive, evidence: theoretical, note: "Calibrated confidence lets users decide when to rely on outputs."}
 
 sources: [guo2017, liang2022, brier1950]
 ---
@@ -129,10 +125,7 @@ The Brier score [brier1950] combines calibration and accuracy in one number. [Ac
 ### 5.3 Empirical co-movements
 Modern neural networks are reported to be more accurate but worse calibrated than older ones (check against [guo2017]).
 
-## 6. Links to business objectives
-**Improved usability:** positive, theoretical: calibrated confidence supports appropriate reliance. **Sustained use:** positive, theoretical.
-
-## 7. Sources
+## 6. Sources
 - [guo2017]: ECE and calibration of neural networks.
 - [liang2022]: calibration in LLM evaluation.
 - [brier1950]: the Brier score.

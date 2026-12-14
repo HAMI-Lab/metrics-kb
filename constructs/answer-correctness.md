@@ -3,7 +3,7 @@ id: answer-correctness
 title: "Closed-answer performance: answer correctness"
 aliases: [exact-match correctness, answer accuracy]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [nlp, llm-evaluation]
 
 broader: [closed-answer-performance]
@@ -40,13 +40,10 @@ Accuracy (exact match) gives no partial credit. Token-overlap F1 gives partial c
 - [pass@k](../metrics/pass-at-k.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical: correct answers save users work, if users can tell which answers are correct.
-
-## 6. How it is identified
+## 5. How it is identified
 Question-answering benchmarks [rajpurkar2016] and LLM benchmark suites [liang2022].
 
-## 7. Sources
+## 6. Sources
 - [rajpurkar2016]: exact match and token-overlap F1.
 - [liang2022]: exact match and quasi-exact match in LLM benchmarks.
 

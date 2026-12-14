@@ -3,7 +3,7 @@ id: responsiveness
 title: System responsiveness
 aliases: [system speed, latency]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [hci, information-retrieval, visualization]
 
 broader: [system-performance]
@@ -36,13 +36,10 @@ Response latency is the direct metric; perceived speed ratings are a complement.
 - [Response Latency](../metrics/response-latency.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Faster response is positive for [Improved Usability](../objectives/improved-usability.md); causal evidence links latency to engagement in web search (see the metric page).
-
-## 6. How it is identified
+## 5. How it is identified
 Systems and HCI practice.
 
-## 7. Sources
+## 6. Sources
 - None yet.
 
 ## Open questions and review notes

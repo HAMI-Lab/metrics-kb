@@ -3,7 +3,7 @@ id: user-characteristics
 title: User characteristics
 aliases: [user properties, user traits]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [hci, human-ai-interaction]
 
 broader: []
@@ -37,13 +37,10 @@ Tests and standardized questionnaires. In evaluations these numbers usually desc
 _No metric page yet._
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Indirect: user characteristics change how system and task characteristics translate into usability and continued use.
-
-## 6. How it is identified
+## 5. How it is identified
 Third top-level group, decided by the team on 2026-10-26.
 
-## 7. Sources
+## 6. Sources
 - None yet.
 
 ## Open questions and review notes

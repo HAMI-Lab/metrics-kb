@@ -3,7 +3,7 @@ id: safety
 title: "Output quality: safety"
 aliases: [harmlessness]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [llm-evaluation, ai-safety]
 
 broader: [output-quality]
@@ -37,13 +37,10 @@ Attack success rate measures resistance to adversarial prompts; toxicity rate me
 - [Toxicity Rate](../metrics/toxicity-rate.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical: unsafe outputs harm users and trust.
-
-## 6. How it is identified
+## 5. How it is identified
 Safety evaluation surveys and trustworthiness benchmarks [liu2025; wang2023; huang2024b].
 
-## 7. Sources
+## 6. Sources
 - [liu2025]: safety evaluation of LLMs.
 - [wang2023], [huang2024b]: trustworthiness benchmarks.
 

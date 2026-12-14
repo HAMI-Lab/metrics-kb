@@ -3,7 +3,7 @@ id: situational-relevance
 title: "Task effectiveness: situational relevance"
 aliases: [user relevance, task relevance, usefulness of results]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [information-retrieval, hci]
 
 broader: [task-effectiveness]
@@ -36,13 +36,10 @@ The benchmark forms of precision and recall measure topical relevance. Their tas
 - [Precision (user on task)](../metrics/precision-user-task.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical: results that help users with their own tasks make the system worth returning to ([Sustained Use](../objectives/sustained-use.md)) and are part of effectiveness in [Improved Usability](../objectives/improved-usability.md).
-
-## 6. How it is identified
+## 5. How it is identified
 Information science frameworks of relevance [saracevic2007] and studies of the criteria users apply when judging relevance [barry1998].
 
-## 7. Sources
+## 6. Sources
 - [saracevic2007]: manifestations of relevance, including situational relevance.
 - [barry1998]: criteria users apply beyond topic.
 - [hersh2000], [turpin2006]: the gap between batch and user outcomes.

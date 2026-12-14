@@ -3,7 +3,7 @@ id: task-success-rate-user
 title: "Task Success Rate (user on task)"
 aliases: [task success rate, task completion rate, completion rate, effectiveness]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [hci, human-ai-interaction]
 
 status: ai-draft
@@ -41,10 +41,6 @@ related:
   - {metric: task-success-rate-benchmark, kind: operational, note: "Same computation at the system level: an agent acting alone on benchmark tasks."}
   - {metric: task-completion-time, kind: conceptual, note: "Efficiency of the same tasks; report the two together."}
   - {metric: perceived-usability-score, kind: empirical, note: "Success and perceived usability are correlated, but only modestly."}
-
-objectives:
-  sustained-use: {direction: positive, evidence: theoretical, note: "People keep using systems with which they get their tasks done."}
-  improved-usability: {direction: positive, evidence: correlational, note: "Effectiveness is part of usability by definition; correlations with other usability measures are modest."}
 
 sources: [sauro2016, nielsen1993, hornbaek2006, sauro2009, iso9241-11, lazar2017, hornbaek2007]
 ---
@@ -132,10 +128,7 @@ The same computation at the system level is [Task Success Rate (agent benchmark)
 ### 5.3 Empirical co-movements
 Correlations between success, time and satisfaction across usability studies are modest [hornbaek2007; sauro2009] (check against the papers for figures).
 
-## 6. Links to business objectives
-**Improved usability:** positive, correlational. **Sustained use:** positive, theoretical.
-
-## 7. Sources
+## 6. Sources
 - [sauro2016]: measuring and reporting success rates.
 - [nielsen1993]: usability testing.
 - [hornbaek2006]: measurement practice.

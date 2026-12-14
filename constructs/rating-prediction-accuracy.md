@@ -3,7 +3,7 @@ id: rating-prediction-accuracy
 title: "Recommendation performance: rating prediction accuracy"
 aliases: [rating prediction error, numeric prediction accuracy]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [recommender-systems]
 
 broader: [recommendation-performance]
@@ -36,13 +36,10 @@ RMSE and mean absolute error are the usual metrics.
 - [Root Mean Squared Error (RMSE)](../metrics/root-mean-squared-error.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical and weak.
-
-## 6. How it is identified
+## 5. How it is identified
 Recommender-systems research [koren2009].
 
-## 7. Sources
+## 6. Sources
 - [koren2009]: RMSE in rating prediction.
 - [cremonesi2010]: rating error vs top-N quality.
 

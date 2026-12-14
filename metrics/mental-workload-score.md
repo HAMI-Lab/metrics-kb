@@ -3,7 +3,7 @@ id: mental-workload-score
 title: Mental Workload Score (questionnaire)
 aliases: [NASA-TLX, NASA Task Load Index, TLX, Raw TLX, RTLX, SMEQ, Subjective Mental Effort Questionnaire, Rating Scale Mental Effort, RSME, perceived workload]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [hci, human-factors, human-ai-interaction, visualization]
 
 status: ai-draft
@@ -42,10 +42,6 @@ cost:
 related:
   - {metric: perceived-usability-score, kind: conceptual, note: "Demand on the person vs. perceived qualities of the system."}
   - {metric: task-completion-time, kind: empirical, note: "Time pressure is one TLX subscale, and harder tasks usually take longer; the two often but not always move together."}
-
-objectives:
-  sustained-use: {direction: negative, evidence: theoretical, note: "High workload is assumed to discourage continued use; not established with retention data here."}
-  improved-usability: {direction: negative, evidence: correlational, note: "Lower workload for the same outcome is generally read as better usability, but too little demand can signal disengagement."}
 
 sources: [hart1988, hart2006, zijlstra1985, sauro2009onequestion, iso9241-11, kim2024, rong2022, gambetti2025]
 ---
@@ -141,12 +137,7 @@ Same construct, different operationalization: physiological workload measures an
 ### 5.3 Empirical co-movements
 Workload often rises with task time and time pressure, and falls as users gain expertise. Speed and accuracy can be bought with extra effort, so an improvement in performance with a rise in workload may not be a net gain. (TODO: add correlation evidence.)
 
-## 6. Links to business objectives
-**Improved usability:** lower workload for the same outcome is generally read as better usability; the ISO definition includes resources spent, of which effort is one [iso9241-11]. Evidence strength: correlational, and non-monotonic at the low end.
-
-**Sustained use:** high workload is assumed to discourage continued use. Evidence: theoretical only; reviews note that human-centered XAI studies rarely follow up on actual continued use [rong2022].
-
-## 7. Sources
+## 6. Sources
 - [hart1988]: NASA-TLX; [hart2006]: 20-year review including Raw TLX.
 - [zijlstra1985]: SMEQ.
 - [sauro2009onequestion]: comparison of one-question post-task measures.

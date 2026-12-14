@@ -3,7 +3,7 @@ id: under-reliance-rate
 title: Under-reliance Rate
 aliases: [under-reliance, algorithm aversion rate, rejecting right advice]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [human-ai-interaction, xai]
 
 status: ai-draft
@@ -40,10 +40,6 @@ cost:
 related:
   - {metric: over-reliance-rate, kind: conceptual, note: "The opposite failure; the two trade off."}
   - {metric: decision-accuracy-with-ai, kind: conceptual, note: "Team accuracy; reliance rates explain its errors."}
-
-objectives:
-  sustained-use: {direction: unknown, evidence: none, note: "Over-reliance may keep people using a system they should question; under-reliance wastes it."}
-  improved-usability: {direction: negative, evidence: theoretical, note: "Inappropriate reliance lowers decision quality."}
 
 sources: [schemmer2023, cabitza2023, lee2004]
 ---
@@ -128,10 +124,7 @@ The same decision table yields [Over-reliance Rate](over-reliance-rate.md).
 ### 5.3 Empirical co-movements
 Hypothesis: interventions that reduce one kind of inappropriate reliance tend to increase the other. Why it could be true: both depend on one general tendency to accept advice, so shifting it helps one side and hurts the other unless people get better at telling right from wrong advice (further reference needed).
 
-## 6. Links to business objectives
-**Improved usability:** negative, theoretical. **Sustained use:** unknown.
-
-## 7. Sources
+## 6. Sources
 - [schemmer2023]: appropriateness of reliance.
 - [cabitza2023]: beneficial and detrimental reliance patterns.
 - [lee2004]: trust and appropriate reliance.

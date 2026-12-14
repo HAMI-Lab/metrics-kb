@@ -3,7 +3,7 @@ id: run-consistency
 title: Consistency across runs
 aliases: [reliability across trials, repeatability]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [llm-evaluation, agents]
 
 broader: [system-performance]
@@ -35,13 +35,10 @@ _None yet._
 - [pass^k](../metrics/pass-hat-k.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical: users who cannot predict whether a run will work stop relying on it.
-
-## 6. How it is identified
+## 5. How it is identified
 Agent benchmarks [yao2024; mohammadi2025].
 
-## 7. Sources
+## 6. Sources
 - [yao2024]: pass^k.
 - [mohammadi2025]: reliability in agent evaluation.
 

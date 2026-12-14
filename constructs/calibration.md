@@ -3,7 +3,7 @@ id: calibration
 title: "Classification performance: calibration"
 aliases: [confidence calibration]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [machine-learning, llm-evaluation]
 
 broader: [classification-performance]
@@ -36,13 +36,10 @@ Expected calibration error summarizes the gap over confidence bins; the Brier sc
 - [Expected Calibration Error (ECE)](../metrics/expected-calibration-error.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical: users and downstream components can only rely appropriately on confidence that is calibrated.
-
-## 6. How it is identified
+## 5. How it is identified
 Probability forecasting [brier1950] and machine learning [guo2017].
 
-## 7. Sources
+## 6. Sources
 - [guo2017]: calibration of modern neural networks.
 - [liang2022]: calibration in language-model evaluation.
 - [brier1950]: the Brier score.

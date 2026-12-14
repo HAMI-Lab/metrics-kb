@@ -3,7 +3,7 @@ id: relevance
 title: "Retrieval effectiveness: relevance"
 aliases: [relevance]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [information-retrieval, information-science]
 
 broader: [retrieval-effectiveness]
@@ -39,13 +39,10 @@ Most relevance metrics in practice operationalize topical relevance only.
 - [Normalized Discounted Cumulative Gain (nDCG)](../metrics/ndcg.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical, through users finding useful information.
-
-## 6. How it is identified
+## 5. How it is identified
 Information science reviews and studies of users' relevance criteria [saracevic2007; barry1998].
 
-## 7. Sources
+## 6. Sources
 - [saracevic2007]
 - [barry1998]
 

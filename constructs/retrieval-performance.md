@@ -3,7 +3,7 @@ id: retrieval-performance
 title: Retrieval performance
 aliases: [search system performance]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [information-retrieval]
 
 broader: [component-performance]
@@ -38,13 +38,10 @@ Metrics attach to the two narrower constructs.
 _No metric page yet._
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Indirect, through task characteristics.
-
-## 6. How it is identified
+## 5. How it is identified
 Added on 2026-10-26 as the parent of retrieval effectiveness and retrieval efficiency.
 
-## 7. Sources
+## 6. Sources
 - [manning2008]
 
 ## Open questions and review notes

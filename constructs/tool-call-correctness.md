@@ -3,7 +3,7 @@ id: tool-call-correctness
 title: "Tool-use performance: call correctness"
 aliases: [tool selection accuracy, argument accuracy]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [llm-evaluation, agents]
 
 broader: [tool-use-performance]
@@ -35,13 +35,10 @@ _None yet._
 - [Tool Call Accuracy](../metrics/tool-call-accuracy.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical.
-
-## 6. How it is identified
+## 5. How it is identified
 Agent benchmarks and tool documentation.
 
-## 7. Sources
+## 6. Sources
 - [mohammadi2025]: tool-use evaluation.
 - [ragas2026]: Tool Call Accuracy and F1.
 

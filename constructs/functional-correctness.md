@@ -3,7 +3,7 @@ id: functional-correctness
 title: "Generation performance: functional correctness"
 aliases: [execution correctness, verifiable correctness]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [llm-evaluation, software-engineering]
 
 broader: [generation-performance]
@@ -39,13 +39,10 @@ pass@k is the standard metric. At small k it describes how often a single sample
 - [pass@k](../metrics/pass-at-k.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical: correct generated code saves users work, if users can tell which outputs are correct.
-
-## 6. How it is identified
+## 5. How it is identified
 Code-generation benchmarks [chen2021; kulal2019].
 
-## 7. Sources
+## 6. Sources
 - [chen2021]: HumanEval and functional correctness.
 - [kulal2019]: program synthesis checked by tests.
 - [yue2025]: correctness at large sample budgets.

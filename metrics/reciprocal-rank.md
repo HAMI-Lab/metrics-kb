@@ -3,7 +3,7 @@ id: reciprocal-rank
 title: "Mean Reciprocal Rank (MRR)"
 aliases: [MRR, reciprocal rank, "RR@k"]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [information-retrieval, llm-evaluation]
 
 status: ai-draft
@@ -42,10 +42,6 @@ cost:
 related:
   - {metric: ndcg, kind: conceptual, note: "nDCG credits every relevant item, not only the first."}
   - {metric: precision-benchmark, kind: conceptual, note: "Precision@k counts relevant items regardless of order."}
-
-objectives:
-  sustained-use: {direction: positive, evidence: theoretical, note: "Long causal chain."}
-  improved-usability: {direction: positive, evidence: theoretical, note: "When one answer suffices, finding it sooner saves effort."}
 
 sources: [voorhees1999, liang2022, mohammadi2025, bajaj2016]
 ---
@@ -135,10 +131,7 @@ RR@k is a variant on this page.
 ### 5.3 Empirical co-movements
 None recorded.
 
-## 6. Links to business objectives
-**Improved usability** and **sustained use:** positive, theoretical.
-
-## 7. Sources
+## 6. Sources
 - [voorhees1999]: MRR in the TREC QA track.
 - [liang2022]: RR@k in retrieval benchmarks.
 - [mohammadi2025]: MRR for tool ranking.

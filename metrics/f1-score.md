@@ -3,7 +3,7 @@ id: f1-score
 title: F1 Score
 aliases: [F1, F-measure, F-score, token-overlap F1, F-beta]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [machine-learning, information-retrieval, nlp, llm-evaluation]
 
 status: ai-draft
@@ -43,10 +43,6 @@ related:
   - {metric: recall-benchmark, kind: operational, note: "F1 is the harmonic mean of precision and recall."}
   - {metric: accuracy, kind: conceptual, note: "Preferred over accuracy when classes are imbalanced."}
   - {metric: rouge, kind: conceptual, note: "Token-overlap F1 and ROUGE both count overlap with a reference."}
-
-objectives:
-  sustained-use: {direction: positive, evidence: theoretical, note: "Long causal chain."}
-  improved-usability: {direction: positive, evidence: theoretical, note: "Through output quality; not measured."}
 
 sources: [vanrijsbergen1979, rajpurkar2016, liang2022, guo2023]
 ---
@@ -141,10 +137,7 @@ Built from [Precision (benchmark)](precision-benchmark.md) and [Recall (benchmar
 ### 5.3 Empirical co-movements
 Moves with whichever of precision or recall is lower, because the harmonic mean is pulled toward the smaller value.
 
-## 6. Links to business objectives
-**Improved usability** and **sustained use:** positive, theoretical, through output quality.
-
-## 7. Sources
+## 6. Sources
 - [vanrijsbergen1979]: the F-measure.
 - [rajpurkar2016]: token-overlap F1.
 - [liang2022]: F1 in LLM benchmarks.

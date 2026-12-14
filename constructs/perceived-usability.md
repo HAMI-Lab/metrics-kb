@@ -3,7 +3,7 @@ id: perceived-usability
 title: "Usability: perceived usability"
 aliases: [satisfaction, subjective usability]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [hci]
 
 broader: [usability]
@@ -36,13 +36,10 @@ Standardized questionnaires such as SUS [brooke1996] are the usual operationaliz
 - [Perceived Usability Score (questionnaire)](../metrics/perceived-usability-score.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Positive for [Improved Usability](../objectives/improved-usability.md). Theoretical path to [Sustained Use](../objectives/sustained-use.md) through perceived ease of use and satisfaction.
-
-## 6. How it is identified
+## 5. How it is identified
 Standard definition [iso9241-11].
 
-## 7. Sources
+## 6. Sources
 - [iso9241-11]
 - [brooke1996]
 

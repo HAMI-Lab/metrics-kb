@@ -3,7 +3,7 @@ id: generation-performance
 title: Generation performance
 aliases: [text generation quality, generation quality]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [nlp, llm-evaluation]
 
 broader: [component-performance]
@@ -40,13 +40,10 @@ The narrower constructs cover different questions about generated output: does i
 _No metric page yet._
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical, through output quality and task effectiveness.
-
-## 6. How it is identified
+## 5. How it is identified
 LLM evaluation frameworks and surveys [liang2022; chang2024].
 
-## 7. Sources
+## 6. Sources
 - [liang2022], [chang2024]: dimensions of LLM evaluation.
 
 ## Open questions and review notes

@@ -3,7 +3,7 @@ id: emotional-response-score
 title: Emotional Response Score (questionnaire)
 aliases: [Self-Assessment Manikin, SAM, pleasure-arousal-dominance rating, emotion rating]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [hci, psychology, visualization]
 
 status: ai-draft
@@ -41,10 +41,6 @@ cost:
 related:
   - {metric: user-experience-score, kind: conceptual, note: "Overall product experience rather than momentary emotion."}
   - {metric: visualization-aesthetics-score, kind: conceptual, note: "Aesthetic pleasure from a visualization rather than general emotion."}
-
-objectives:
-  sustained-use: {direction: unknown, evidence: none, note: ""}
-  improved-usability: {direction: unknown, evidence: none, note: ""}
 
 sources: [bradley1994]
 ---
@@ -131,10 +127,7 @@ None.
 ### 5.3 Empirical co-movements
 None recorded.
 
-## 6. Links to business objectives
-**Sustained use** and **improved usability:** unknown.
-
-## 7. Sources
+## 6. Sources
 - [bradley1994]: SAM.
 
 ## Open questions and review notes

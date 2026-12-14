@@ -24,8 +24,6 @@ METRIC_HEADINGS = headings("metric-template.md")
 CONSTRUCT_HEADINGS = headings("construct-template.md")
 STRATEGY_HEADINGS = headings("strategy-template.md")
 FACETS = ["subject", "aspect", "perspective", "quantity_form", "context"]
-DIRECTIONS = {"positive", "negative", "non-monotonic", "unknown"}
-OBJECTIVES = {p.stem for p in (ROOT / "objectives").glob("*.md")}
 
 errors, warnings = [], []
 
@@ -140,14 +138,6 @@ def check_metric(mid, page, metrics, constructs, strategies):
             err(f"related metric '{r.get('metric')}' has no page")
         if r.get("kind") not in VOCAB["related_kind"]:
             err(f"related '{r.get('metric')}': bad kind '{r.get('kind')}'")
-
-    for obj, v in (fm.get("objectives") or {}).items():
-        if obj not in OBJECTIVES:
-            err(f"objective '{obj}' has no page")
-        if v.get("direction") not in DIRECTIONS:
-            err(f"objective {obj}: bad direction '{v.get('direction')}'")
-        if v.get("evidence") not in VOCAB["evidence_strength"]:
-            err(f"objective {obj}: bad evidence '{v.get('evidence')}'")
 
     check_citations(n, fm, body)
     check_links(page["path"], body)
@@ -264,11 +254,6 @@ def main():
         check_strategy(sid, p)
     check_cycles(constructs)
     check_dag_yaml(constructs)
-    for p in sorted((ROOT / "objectives").glob("*.md")):
-        fm, body = split(p.read_text())
-        if fm:
-            check_citations(p.name, fm, body)
-            check_links(p, body)
     for p in build.stale():
         errors.append(f"{p.relative_to(ROOT)} is out of date; run scripts/build.py")
     for w in warnings:

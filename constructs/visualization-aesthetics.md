@@ -3,7 +3,7 @@ id: visualization-aesthetics
 title: "User experience: visualization aesthetics"
 aliases: [aesthetic pleasure]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [visualization, hci]
 
 broader: [user-experience]
@@ -35,13 +35,10 @@ _None yet._
 - [Visualization Aesthetics Score (questionnaire)](../metrics/visualization-aesthetics-score.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical: pleasing visuals may attract and hold attention.
-
-## 6. How it is identified
+## 5. How it is identified
 Visualization research [he2023].
 
-## 7. Sources
+## 6. Sources
 - [he2023]: BeauVis.
 
 ## Open questions and review notes

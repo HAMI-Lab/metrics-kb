@@ -4,7 +4,7 @@ id: metric-id                    # lowercase-hyphenated; must equal the file nam
 title: Metric Name
 aliases: []
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: []                       # e.g. hci, information-retrieval, recommender-systems, visualization, human-ai-interaction, llm-evaluation
 
 # ---- Provenance ----
@@ -56,12 +56,7 @@ cost:
 related:                         # each item: {metric: <id>, kind: operational | conceptual | empirical, note: "..."}
   []
 
-# ---- 6. Business objectives ----
-objectives:
-  sustained-use:   {direction: unknown, evidence: none, note: ""}   # direction: positive | negative | non-monotonic | unknown
-  improved-usability: {direction: unknown, evidence: none, note: ""}
-
-# ---- 7. Sources ----
+# ---- 6. Sources ----
 sources: []                      # keys in references/bibliography.yaml
 ---
 
@@ -174,11 +169,7 @@ sources: []                      # keys in references/bibliography.yaml
 <!-- If this metric moves, how do others move? Known correlations (with sign and strength), trade-offs
      and causal links, with evidence. Front matter kind: empirical. -->
 
-## 6. Links to business objectives
-<!-- Sustained use over time; improved usability. State direction, evidence strength, and the
-     causal path assumed. Be explicit when the link is only theoretical. -->
-
-## 7. Sources
+## 6. Sources
 <!-- Rendered list of the keys in front matter `sources`, with what each one supports. -->
 
 ## Open questions and review notes

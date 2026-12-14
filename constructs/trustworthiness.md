@@ -3,7 +3,7 @@ id: trustworthiness
 title: Trustworthiness
 aliases: [credibility, reliability of information]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [information-retrieval, human-ai-interaction]
 
 broader: [relevance, output-quality]
@@ -37,13 +37,10 @@ Measured through its facets: metrics attach to factuality and groundedness. Cand
 _No metric page yet._
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical: untrustworthy outputs erode reliance and continued use.
-
-## 6. How it is identified
+## 5. How it is identified
 Retrieval, recommendation, and AI-output literature; the two parents show it is shared across fields.
 
-## 7. Sources
+## 6. Sources
 - [lee2004]
 - [barry1998]
 

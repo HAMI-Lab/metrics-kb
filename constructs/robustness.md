@@ -3,7 +3,7 @@ id: robustness
 title: System robustness
 aliases: [stability under perturbation]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [machine-learning, llm-evaluation]
 
 broader: [system-performance]
@@ -36,13 +36,10 @@ Performance drop rate compares scores on original and changed inputs.
 - [Performance Drop Rate (PDR)](../metrics/performance-drop-rate.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical: real users rarely type the way benchmarks do.
-
-## 6. How it is identified
+## 5. How it is identified
 LLM evaluation frameworks [liang2022; chang2024] and behavioral testing [ribeiro2020].
 
-## 7. Sources
+## 6. Sources
 - [liang2022], [chang2024]: robustness evaluation.
 - [ribeiro2020]: invariance tests.
 

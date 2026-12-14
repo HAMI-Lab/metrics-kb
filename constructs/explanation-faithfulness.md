@@ -3,7 +3,7 @@ id: explanation-faithfulness
 title: "Explanation performance: faithfulness"
 aliases: [fidelity]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [xai]
 
 broader: [explanation-performance]
@@ -35,13 +35,10 @@ _None yet._
 - [Area Over the Perturbation Curve (AOPC)](../metrics/aopc.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical.
-
-## 6. How it is identified
+## 5. How it is identified
 XAI evaluation literature [nauta2023].
 
-## 7. Sources
+## 6. Sources
 - [samek2017]: perturbation-based evaluation.
 - [nauta2023]: review of faithfulness measures.
 

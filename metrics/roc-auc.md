@@ -3,7 +3,7 @@ id: roc-auc
 title: "Area Under the ROC Curve (ROC-AUC)"
 aliases: [ROC-AUC, AUC, AUROC, area under the ROC curve, c-statistic]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [machine-learning, healthcare]
 
 status: ai-draft
@@ -41,10 +41,6 @@ related:
   - {metric: accuracy, kind: conceptual, note: "Accuracy judges one threshold; AUC judges the ranking."}
   - {metric: expected-calibration-error, kind: conceptual, note: "AUC ignores whether scores are calibrated."}
   - {metric: precision-benchmark, kind: conceptual, note: "Precision-recall curves are preferred when positives are rare."}
-
-objectives:
-  sustained-use: {direction: positive, evidence: theoretical, note: "Long causal chain."}
-  improved-usability: {direction: positive, evidence: theoretical, note: "Through output quality; not measured."}
 
 sources: [fawcett2006, guo2023, nastoska2025]
 ---
@@ -131,10 +127,7 @@ Computed from the same scores as precision and recall at each threshold.
 ### 5.3 Empirical co-movements
 A model can improve AUC while getting worse calibrated, because AUC depends only on the order of scores.
 
-## 6. Links to business objectives
-**Improved usability** and **sustained use:** positive, theoretical, through output quality.
-
-## 7. Sources
+## 6. Sources
 - [fawcett2006]: ROC analysis.
 - [guo2023]: AUC in classification studies.
 - [nastoska2025]: limits under class imbalance.

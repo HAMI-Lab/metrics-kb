@@ -82,8 +82,8 @@ cost_level:         # effort to obtain one usable measurement for one condition
   medium: Needs participants or annotators, but with a short standard procedure.
   high: Needs special equipment, expertise, long studies, or many participants.
 
-evidence_strength:  # used for links to business objectives
-  causal: Controlled experiments show that moving this metric moves the objective.
+evidence_strength:  # used for links from metrics to sustained use and usability (construct pages), and to an app's business objectives
+  causal: Controlled experiments show that moving this metric moves the outcome.
   correlational: Observed association, with no causal identification.
   theoretical: Argued from an established theory (e.g. TAM), not tested for this metric.
   none: No known evidence; included as a hypothesis only.

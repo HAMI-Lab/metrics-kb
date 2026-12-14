@@ -3,7 +3,7 @@ id: fairness
 title: "Output quality: fairness"
 aliases: [group fairness, bias]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [machine-learning, llm-evaluation]
 
 broader: [output-quality]
@@ -36,13 +36,10 @@ Group-difference metrics such as demographic parity difference compare one quant
 - [Demographic Parity Difference (DPD)](../metrics/demographic-parity-difference.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Theoretical: unfair systems lose trust and can cause legal and social harm.
-
-## 6. How it is identified
+## 5. How it is identified
 Fair machine learning [hardt2016] and measurement theory [jacobs2021].
 
-## 7. Sources
+## 6. Sources
 - [hardt2016]: equal opportunity.
 - [barocas2021]: disaggregated evaluation.
 - [jacobs2021]: fairness as a contested construct.

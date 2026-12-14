@@ -3,7 +3,7 @@ id: task-efficiency
 title: Task efficiency
 aliases: [resource efficiency]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [hci]
 
 broader: [task-performance, usability]
@@ -37,13 +37,10 @@ Time-based metrics are cheap but ignore effort; pair them with a workload measur
 - [Task Completion Time](../metrics/task-completion-time.md)
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Lower resources at equal outcome is positive for [Improved Usability](../objectives/improved-usability.md). For [Sustained Use](../objectives/sustained-use.md), the link is unclear: faster is not always more engaging.
-
-## 6. How it is identified
+## 5. How it is identified
 Standard definition [iso9241-11].
 
-## 7. Sources
+## 6. Sources
 - [iso9241-11]
 - [hornbaek2006]
 

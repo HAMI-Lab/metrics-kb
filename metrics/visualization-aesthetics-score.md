@@ -3,7 +3,7 @@ id: visualization-aesthetics-score
 title: Visualization Aesthetics Score (questionnaire)
 aliases: [BeauVis, BeauVis Aesthetic Pleasure Scale, visualization aesthetics scale, aesthetic pleasure rating]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [visualization, hci]
 
 status: ai-draft
@@ -40,10 +40,6 @@ cost:
 
 related:
   - {metric: emotional-response-score, kind: conceptual, note: "General emotional reaction rather than aesthetic pleasure."}
-
-objectives:
-  sustained-use: {direction: unknown, evidence: none, note: ""}
-  improved-usability: {direction: unknown, evidence: none, note: "Aesthetic pleasure is distinct from readability."}
 
 sources: [he2023]
 ---
@@ -128,10 +124,7 @@ None.
 ### 5.3 Empirical co-movements
 None recorded.
 
-## 6. Links to business objectives
-**Sustained use** and **improved usability:** unknown.
-
-## 7. Sources
+## 6. Sources
 - [he2023]: BeauVis.
 
 ## Open questions and review notes

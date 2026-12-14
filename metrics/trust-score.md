@@ -3,7 +3,7 @@ id: trust-score
 title: Trust Score (questionnaire)
 aliases: [Trust in Automation Scale, Jian trust scale, checklist for trust between people and automation, trust questionnaire, reported trust]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [human-factors, human-ai-interaction, xai]
 
 status: ai-draft
@@ -41,10 +41,6 @@ cost:
 related:
   - {metric: over-reliance-rate, kind: empirical, note: "Reported trust shapes reliance, but behaviour can differ from attitude."}
   - {metric: under-reliance-rate, kind: empirical, note: "Low trust can lead to rejecting right advice."}
-
-objectives:
-  sustained-use: {direction: positive, evidence: theoretical, note: "Trust affects whether people keep relying on a system."}
-  improved-usability: {direction: unknown, evidence: none, note: "More trust is good only when it matches trustworthiness."}
 
 sources: [jian2000, lee2004]
 ---
@@ -128,10 +124,7 @@ Reliance behaviour is on [Over-reliance Rate](over-reliance-rate.md) and [Under-
 ### 5.3 Empirical co-movements
 Hypothesis: reported trust predicts reliance only partly. Why it could be true: reliance also depends on workload, time pressure and confidence in one's own judgment [lee2004] (further reference needed for measured correlations).
 
-## 6. Links to business objectives
-**Sustained use:** positive, theoretical. **Improved usability:** unknown.
-
-## 7. Sources
+## 6. Sources
 - [jian2000]: the Trust in Automation Scale.
 - [lee2004]: trust, trustworthiness and reliance.
 

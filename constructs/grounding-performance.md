@@ -3,7 +3,7 @@ id: grounding-performance
 title: Grounding performance
 aliases: [visual grounding performance, GUI grounding performance]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [agents, human-ai-interaction]
 
 broader: [component-performance]
@@ -36,13 +36,10 @@ Metrics attach to narrower constructs.
 _No metric page yet._
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Indirect, through agents that act on interfaces.
-
-## 6. How it is identified
+## 5. How it is identified
 GUI agents [cheng2024].
 
-## 7. Sources
+## 6. Sources
 - [cheng2024]: GUI grounding.
 
 ## Open questions and review notes

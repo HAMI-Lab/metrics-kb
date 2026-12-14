@@ -163,8 +163,7 @@ def apply_renames(dag, snap):
         for e in snap.values():
             if e and old in (e.get("broader") or []):
                 e["broader"] = [new if x == old else x for x in e["broader"]]
-        for folder, prefix in [("constructs", ""), ("metrics", "../constructs/"), ("strategies", "../constructs/"),
-                               ("objectives", "../constructs/")]:
+        for folder, prefix in [("constructs", ""), ("metrics", "../constructs/"), ("strategies", "../constructs/")]:
             for path in sorted((ROOT / folder).glob("*.md")):
                 text = path.read_text()
                 fixed = text.replace(f"]({prefix}{old}.md)", f"]({prefix}{new}.md)")

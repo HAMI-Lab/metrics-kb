@@ -3,7 +3,7 @@ id: information-literacy
 title: "Literacy: information literacy"
 aliases: [information competence]
 page_type: construct
-template_version: "0.1"
+template_version: "0.2"
 fields: [information-science]
 
 broader: [literacy]
@@ -36,13 +36,10 @@ Gap: no metric page yet. Candidates: standardized information literacy tests and
 _No metric page yet._
 <!-- generated:metrics:end -->
 
-## 5. Links to business objectives
-Indirect, as a moderator of how well search systems serve users.
-
-## 6. How it is identified
+## 5. How it is identified
 Library and information science frameworks [acrl2015].
 
-## 7. Sources
+## 6. Sources
 - [acrl2015]
 
 ## Open questions and review notes

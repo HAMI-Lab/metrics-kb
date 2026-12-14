@@ -3,7 +3,7 @@ id: precision-benchmark
 title: Precision (benchmark)
 aliases: ["Precision (test collection)", precision, positive predictive value, "precision@k", P@k, offline precision, batch precision]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [information-retrieval, recommender-systems, machine-learning, llm-evaluation]
 
 status: ai-draft
@@ -43,10 +43,6 @@ related:
   - {metric: recall-benchmark, kind: conceptual, note: "Being more selective raises precision and lowers recall."}
   - {metric: task-completion-time, kind: empirical, note: "Better ranking is expected to shorten search tasks; user studies show the link is weaker than assumed."}
   - {metric: perceived-usability-score, kind: empirical, note: "Output quality is one input to perceived usability; not measured directly."}
-
-objectives:
-  sustained-use: {direction: positive, evidence: theoretical, note: "Relevant results are assumed to make the system worth returning to; long causal chain."}
-  improved-usability: {direction: positive, evidence: correlational, note: "Batch precision gains do not always translate into better user task performance."}
 
 sources: [vanrijsbergen1979, manning2008, voorhees2000, hersh2000, turpin2006, kelly2009, schoolofai2025, es2023]
 ---
@@ -139,12 +135,7 @@ Summaries of both: F1, average precision, nDCG. [Precision (user on task)](preci
 ### 5.3 Empirical co-movements
 Raising precision by being more selective usually lowers recall. Links from precision to user outcomes are weaker than often assumed: in controlled studies, large precision differences produced small or no differences in user task success [hersh2000; turpin2006]. This is the gap between benchmark precision and [Precision (user on task)](precision-user-task.md): a builder optimizing the first may not move the second.
 
-## 6. Links to business objectives
-**Improved usability:** positive, correlational, and weaker than commonly assumed (see 5.2).
-
-**Sustained use:** positive, theoretical: relevant results are assumed to make the system worth returning to. No direct evidence recorded here.
-
-## 7. Sources
+## 6. Sources
 - [vanrijsbergen1979], [manning2008]: definitions and variants.
 - [voorhees2000]: assessor disagreement and stability.
 - [hersh2000], [turpin2006], [kelly2009]: relation to user performance.

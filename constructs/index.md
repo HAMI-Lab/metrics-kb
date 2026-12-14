@@ -55,6 +55,7 @@ graph TD
   c_run_consistency(["Consistency across runs"])
   c_safety(["Output quality: safety"])
   c_situational_relevance(["Task effectiveness: situational relevance"])
+  c_sustained_use(["Sustained use"])
   c_system_characteristics(["System characteristics"])
   c_system_performance(["System performance"])
   c_task_characteristics(["Task characteristics"])
@@ -176,6 +177,7 @@ graph TD
   c_system_performance --> c_robustness
   c_task_characteristics --> c_explanation_understanding
   c_task_characteristics --> c_reliance
+  c_task_characteristics --> c_sustained_use
   c_task_characteristics --> c_task_performance
   c_task_characteristics --> c_trust_in_system
   c_task_characteristics --> c_usability
@@ -319,6 +321,7 @@ A construct with several broader constructs appears under each of them.
   - [Explanation understanding](explanation-understanding.md) · metrics: [Forward-Prediction Accuracy](../metrics/forward-prediction-accuracy.md)
   - [Reliance on AI](reliance.md)
     - [Reliance on AI: appropriateness](appropriate-reliance.md) · metrics: [Over-reliance Rate](../metrics/over-reliance-rate.md), [Under-reliance Rate](../metrics/under-reliance-rate.md)
+  - [Sustained use](sustained-use.md)
   - [Task performance](task-performance.md)
     - [Task effectiveness](task-effectiveness.md) · metrics: [Task Success Rate (user on task)](../metrics/task-success-rate-user.md)
       - [Task effectiveness: decision correctness](decision-correctness.md) · metrics: [Decision Accuracy with AI Assistance](../metrics/decision-accuracy-with-ai.md)
@@ -366,6 +369,7 @@ A construct with several broader constructs appears under each of them.
 - [Retrieval effectiveness: timeliness](timeliness.md)
 - [Retrieval efficiency](retrieval-efficiency.md)
 - [Retrieval performance](retrieval-performance.md)
+- [Sustained use](sustained-use.md)
 - [System characteristics](system-characteristics.md)
 - [System performance](system-performance.md)
 - [Task characteristics](task-characteristics.md)

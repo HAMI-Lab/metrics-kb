@@ -2,9 +2,9 @@
 
 A wiki of evaluation metrics for human-facing intelligent and interactive systems: human-AI interaction, information retrieval, recommender systems, visualization, LLM and agent evaluation, and related fields. A metric is in scope when the system or component it evaluates produces output that people consume or interact with, in any modality (D29). It helps researchers and practitioners decide which metrics to use, what each one actually measures, and what can go wrong when they rely on it.
 
-Every metric page answers the same questions: **what** is measured, **how**, **why**, **who** is involved, and **which metrics are related**. Each page also records how the metric links to two objectives: **sustained use over time** and **improved usability**.
+Every metric page answers the same questions: **what** is measured, **how**, **why**, **who** is involved, and **which metrics are related**. Business objectives, such as sustained use or improved usability, belong to a specific app and are set with its team (see [D35](schema/DECISIONS.md)); the wiki holds the general evidence on how metrics relate to the two most common ones, on the construct pages [Sustained use](constructs/sustained-use.md) and [Usability](constructs/usability.md).
 
-**Start here:** the [wiki map](docs/wiki-map.md) links every page from one place, grouped by root, by strategy layer, and by objective. Looking for a specific questionnaire, test or benchmark, such as SUS, VLAT or MMLU? Its [instruments table](docs/wiki-map.md#4-instruments) gives the metric page that holds it. The [construct DAG](constructs/index.md) shows the same structure as a diagram.
+**Start here:** the [wiki map](docs/wiki-map.md) links every page from one place, grouped by root and by strategy layer. Looking for a specific questionnaire, test or benchmark, such as SUS, VLAT or MMLU? Its [instruments table](docs/wiki-map.md#4-instruments) gives the metric page that holds it. The [construct DAG](constructs/index.md) shows the same structure as a diagram.
 
 ## Design philosophy
 
@@ -96,7 +96,7 @@ Keeping the layers apart matters because the same data can be scored in differen
 
 ### 5. What the wiki deliberately does not model
 - **Instrument details.** Instruments are listed and compared on metric pages (D25), but they get no pages of their own. The exact wording and layout of a questionnaire, or the code of an evaluation tool, stay with their authors and are cited.
-- **Individual studies.** There are no records per paper and no map of construct-to-construct relationships; evidence is cited on metric pages and objective pages (D22).
+- **Individual studies.** There are no records per paper and no map of construct-to-construct relationships; evidence is cited on metric pages and in the evidence tables of the sustained use and usability construct pages (D22, D35).
 - **Complete catalogs and individual runs.** Metric pages list representative instruments, not every benchmark (D27). Records of individual evaluation runs, with their scores and settings, belong to result repositories such as [Every Eval Ever](https://github.com/evaleval/every_eval_ever) [batzner2026].
 
 ### 6. Validity: light on the page, deep in conversation
@@ -107,7 +107,7 @@ When a metric is **a proxy with a known gap**, its page says so in plain terms: 
 ### 7. Honesty about evidence
 - Every claim that is not common knowledge cites a source in [`references/bibliography.yaml`](references/bibliography.yaml), using author-year keys such as `[jarvelin2002]`. Citations are never invented.
 - **Findings and hypotheses are kept apart.** A finding attributed to a paper whose details have not been checked is marked "(check against the paper)". A claim that no known source states is written as "Hypothesis:", followed by why it could be true and "(further reference needed)".
-- Evidence strength for links to objectives is stated as causal, correlational, theoretical or none; theoretical links are called theoretical.
+- Evidence strength for links from metrics to sustained use and usability is stated as causal, correlational, theoretical or none; theoretical links are called theoretical.
 - References added by AI are marked `verified: false` until a person checks them.
 
 ### 8. Writing for readers
@@ -121,7 +121,6 @@ Plain language and short sentences, with jargon explained on first use. A metric
 | [`constructs/`](constructs/index.md) | One page per construct; `dag.yaml` (the DAG, hand-editable); `index.md` (generated diagram and tree). |
 | `metrics/` | One page per metric, with its instruments listed in front matter and section 2.6. |
 | `strategies/` | One page per route, and one per research method that has a page so far. |
-| `objectives/` | One page per objective ([sustained use](objectives/sustained-use.md), [improved usability](objectives/improved-usability.md)), with the evidence linking metrics to it. |
 | `schema/` | Templates for the three page types, `vocabulary.yaml` (allowed tag values), `page-guide.md` (generated), `DECISIONS.md` (decisions and their reasons). |
 | `references/` | `bibliography.yaml`: every source that pages may cite. |
 | `scripts/` | `validate.py` (checks everything), `build.py` (regenerates derived content), `sync_constructs.py` (keeps `dag.yaml` and construct pages in sync). |
@@ -131,7 +130,7 @@ Page types considered for later: task pages (for example "document search and su
 ## How a page is structured
 
 Each page has two parts:
-1. **Front matter** (the YAML block at the top): short, comparable facts. On metric pages: the construct statement and the constructs it measures, direct vs proxy, research method and route, named instruments, how much validity deserves attention, cost, related metrics, and links to objectives. Scripts use these to build tables and lists.
+1. **Front matter** (the YAML block at the top): short, comparable facts. On metric pages: the construct statement and the constructs it measures, direct vs proxy, research method and route, named instruments, how much validity deserves attention, cost, and related metrics. Scripts use these to build tables and lists.
 2. **Body**: one section per question, with the same headings on every page of that type. The [page guide](schema/page-guide.md) lists every heading and the question it answers.
 
 On metric pages, sections 2.1-2.5 describe the whole family of instruments: validity, reliability, data collection, computation, and scale. Section 2.6 describes each instrument: what it contains and probes, its unit and range, and its scoring rules, grouped by what the instruments probe (D27).

@@ -3,7 +3,7 @@ id: task-completion-time
 title: Task Completion Time
 aliases: [time on task, task time, time-to-completion]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [hci, information-retrieval, visualization, human-ai-interaction]
 
 status: ai-draft
@@ -42,10 +42,6 @@ related:
   - {metric: mental-workload-score, kind: empirical, note: "Faster is not better if it costs much more effort."}
   - {metric: perceived-usability-score, kind: conceptual, note: "Objective efficiency vs. perceived usability; modest correlation."}
   - {metric: precision-benchmark, kind: empirical, note: "Better results are expected to shorten search tasks; evidence is mixed."}
-
-objectives:
-  sustained-use: {direction: unknown, evidence: none, note: "Shorter task time could mean a better tool or a less engaging one; depends on the task."}
-  improved-usability: {direction: negative, evidence: correlational, note: "Efficiency is one of the three parts of the ISO usability definition; lower time for the same outcome is better."}
 
 sources: [iso9241-11, hornbaek2006, hornbaek2007, sauro2009, sauro2010, sauro2016, card1983, mienye2024, reddy2021, ahmed2026]
 ---
@@ -135,12 +131,7 @@ Same aspect, other resource: [NASA-TLX](mental-workload-score.md) (effort). Comp
 ### 5.3 Empirical co-movements
 Correlations between efficiency, effectiveness, and satisfaction measures are generally low to modest across studies [hornbaek2007], though higher at the task level in some datasets [sauro2009]. So time cannot stand in for the others. Speed-accuracy trade-offs mean time and error rate can move in opposite directions.
 
-## 6. Links to business objectives
-**Improved usability:** lower time for the same outcome is better; efficiency is part of the ISO definition [iso9241-11]. Evidence: correlational.
-
-**Sustained use:** unclear. Faster completion could make the tool more worth returning to, or could reflect less engagement. No evidence recorded; treat as open.
-
-## 7. Sources
+## 6. Sources
 - [iso9241-11]: efficiency in the usability definition.
 - [hornbaek2006], [hornbaek2007], [sauro2009]: practice and correlations.
 - [sauro2010], [sauro2016]: summarizing task times.

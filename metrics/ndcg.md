@@ -3,7 +3,7 @@ id: ndcg
 title: "Normalized Discounted Cumulative Gain (nDCG)"
 aliases: [nDCG, "nDCG@k", DCG]
 page_type: metric
-template_version: "0.3"
+template_version: "0.4"
 fields: [information-retrieval, recommender-systems]
 
 status: ai-draft
@@ -43,10 +43,6 @@ related:
   - {metric: precision-benchmark, kind: conceptual, note: "Precision@k ignores order and grades within the top k."}
   - {metric: reciprocal-rank, kind: conceptual, note: "Looks only at the first relevant item."}
   - {metric: precision-user-task, kind: empirical, note: "Offline ranking gains need checking with users."}
-
-objectives:
-  sustained-use: {direction: positive, evidence: theoretical, note: "Long causal chain."}
-  improved-usability: {direction: positive, evidence: theoretical, note: "Better rankings are assumed to help users; offline-online links are weak."}
 
 sources: [jarvelin2002, manning2008, liang2022, turpin2006, thakur2021]
 ---
@@ -139,10 +135,7 @@ nDCG@k at different k, and the gain variants, are on this page.
 ### 5.3 Empirical co-movements
 Hypothesis: as with precision [turpin2006], gains in nDCG on a test collection may show small effects on what users achieve. Why it could be true: nDCG shares precision's fixed queries and assessor judgments, and users adapt by reformulating queries and reading further down. Evidence for nDCG specifically (further reference needed).
 
-## 6. Links to business objectives
-**Improved usability** and **sustained use:** positive, theoretical.
-
-## 7. Sources
+## 6. Sources
 - [jarvelin2002]: cumulated gain.
 - [manning2008]: IR evaluation.
 - [liang2022]: nDCG in LLM retrieval benchmarks.
