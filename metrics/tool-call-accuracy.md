@@ -3,7 +3,7 @@ id: tool-call-accuracy
 title: Tool Call Accuracy
 aliases: [tool selection accuracy, tool call F1, argument accuracy]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [llm-evaluation, agents]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "proportion"
   range: "0-1"
   better: higher
+  target_form: graded
+  diagnostic_reach: narrows
   validity_concern: {level: moderate, note: "Assumes one right sequence of calls; agents that reach the goal another way are scored as wrong."}
   instruments: []
 

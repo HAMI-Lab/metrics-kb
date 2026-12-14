@@ -3,7 +3,7 @@ id: pass-hat-k
 title: pass^k
 aliases: [pass hat k, consistency over k trials, reliability over repeated trials]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [llm-evaluation, agents]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "proportion"
   range: "0-1"
   better: higher
+  target_form: graded
+  diagnostic_reach: narrows
   validity_concern: {level: low, note: "Directly counts repeated success on the same tasks."}
   instruments:
     - {name: "tau-bench", sources: [yao2024], probes: "tool use while talking with a simulated user under policies", scale: "pass^k, 0-1", note: "Customer-service domains; repeated trials of each task."}

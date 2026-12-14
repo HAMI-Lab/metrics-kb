@@ -3,7 +3,7 @@ id: mental-workload-score
 title: Mental Workload Score (questionnaire)
 aliases: [NASA-TLX, NASA Task Load Index, TLX, Raw TLX, RTLX, SMEQ, Subjective Mental Effort Questionnaire, Rating Scale Mental Effort, RSME, perceived workload]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [hci, human-factors, human-ai-interaction, visualization]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "workload or effort score (dimensionless); differs by instrument (see 2.6)"
   range: "differs by instrument (see 2.6)"
   better: context-dependent
+  target_form: graded
+  diagnostic_reach: signals
   validity_concern: {level: moderate, note: "Self-reported workload; may differ from physiological or performance-based workload measures."}
   instruments:
     - {name: "NASA Task Load Index (NASA-TLX)", sources: [hart1988, hart2006], scale: "0-100", note: "Six subscales, combined by pairwise weights (weighted TLX) or a plain mean (Raw TLX)."}

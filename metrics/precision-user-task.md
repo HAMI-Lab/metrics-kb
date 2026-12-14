@@ -3,7 +3,7 @@ id: precision-user-task
 title: Precision (user on task)
 aliases: [precision, user-judged precision, interactive precision, click precision]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [information-retrieval, recommender-systems, hci]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "proportion"
   range: "0-1"
   better: higher
+  target_form: graded
+  diagnostic_reach: narrows
   validity_concern: {level: high, note: "Explicit judgments change how people search; clicks are biased by rank and presentation and are not judgments (see 2.1)."}
   instruments: []
 

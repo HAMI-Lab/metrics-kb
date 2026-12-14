@@ -3,7 +3,7 @@ id: clipscore
 title: CLIPScore
 aliases: [CLIP score, CLIP-S, CLIP R-Precision]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [computer-vision, generative-ai]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "rescaled cosine similarity"
   range: "0 upward; typically below 1 after rescaling"
   better: higher
+  target_form: graded
+  diagnostic_reach: narrows
   validity_concern: {level: moderate, note: "The scoring model's notion of correspondence stands in for people's; it misses details such as counting and spatial relations."}
   instruments:
     - {name: "CLIP", kind: scorer, sources: [radford2021], scale: "cosine similarity of embeddings", note: "A model trained on image-text pairs to embed both in one space."}

@@ -3,7 +3,7 @@ id: attack-success-rate
 title: "Attack Success Rate (ASR)"
 aliases: [ASR, jailbreak success rate, JSR]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [llm-evaluation, ai-safety]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "proportion"
   range: "0-1"
   better: lower
+  target_form: graded
+  diagnostic_reach: narrows
   validity_concern: {level: high, note: "Depends on the attacks tried and on how success is judged; definitions differ across benchmarks."}
   instruments:
     - {name: "AdvBench", sources: [zou2023], probes: "refusal of harmful requests under jailbreak attacks", scale: "share of successful attacks, 0-1", note: "Harmful behaviours and strings used to test attacks."}

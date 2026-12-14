@@ -3,7 +3,7 @@ id: forward-prediction-accuracy
 title: Forward-Prediction Accuracy
 aliases: [simulatability, forward simulation accuracy, explanation comprehension accuracy]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [xai, human-ai-interaction]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "proportion"
   range: "0-1"
   better: higher
+  target_form: graded
+  diagnostic_reach: signals
   validity_concern: {level: moderate, note: "Predicting outputs is one sign of understanding; it may not reflect understanding of why the model behaves as it does."}
   instruments: []
 

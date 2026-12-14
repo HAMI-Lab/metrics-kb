@@ -3,7 +3,7 @@ id: user-experience-score
 title: User Experience Score (questionnaire)
 aliases: [User Experience Questionnaire, UEQ, UEQ-S, pragmatic quality, hedonic quality]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [hci]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "scale mean"
   range: "-3 to +3 per scale (UEQ, UEQ-S)"
   better: higher
+  target_form: graded
+  diagnostic_reach: signals
   validity_concern: {level: low, note: "Direct for the experience as reported on the instrument's scales."}
   instruments:
     - {name: "User Experience Questionnaire (UEQ)", sources: [laugwitz2008], scale: "-3 to +3 per scale", note: "26 pairs of opposite adjectives, 7-point; six scales: attractiveness, perspicuity, efficiency, dependability, stimulation, novelty."}

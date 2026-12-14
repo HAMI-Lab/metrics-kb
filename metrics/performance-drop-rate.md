@@ -3,7 +3,7 @@ id: performance-drop-rate
 title: "Performance Drop Rate (PDR)"
 aliases: [PDR, robustness gap, relative performance drop]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [llm-evaluation, machine-learning, nlp]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "proportion of baseline performance"
   range: "usually 0-1; negative if performance improves"
   better: lower
+  target_form: graded
+  diagnostic_reach: narrows
   validity_concern: {level: moderate, note: "Depends on which changes are applied; a change that alters the right answer makes the drop meaningless."}
   instruments:
     - {name: "PromptBench", sources: [zhu2023], probes: "robustness to adversarial changes in prompts", scale: "relative drop, usually 0-1", note: "Adversarial prompts at character, word, sentence and meaning levels, applied to standard tasks."}

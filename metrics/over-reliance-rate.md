@@ -3,7 +3,7 @@ id: over-reliance-rate
 title: Over-reliance Rate
 aliases: [over-reliance, automation bias rate, following wrong advice]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [human-ai-interaction, xai]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "proportion"
   range: "0-1"
   better: lower
+  target_form: graded
+  diagnostic_reach: narrows
   validity_concern: {level: moderate, note: "Needs enough cases where the advice is wrong (or right); the study's mix of right and wrong advice shapes the rate."}
   instruments: []
 

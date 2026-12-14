@@ -37,6 +37,7 @@ _None yet._
 ### 3.2 Other relations
 <!-- generated:relations:start -->
 - **Influences** [Sustained use](sustained-use.md) (+, theoretical): Perceived ease of use leads to intention to use (Technology Acceptance Model); satisfaction leads to intention to continue (expectation-confirmation model). Links to logged continued use are rarely tested. [davis1989; bhattacherjee2001]
+- **Influenced by** [Interaction breakdowns](interaction-breakdowns.md) (−, none): Hypothesis: people rate a system lower after it has failed them in ways they had to work around (further reference needed).
 <!-- generated:relations:end -->
 
 ## 4. Metrics

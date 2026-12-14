@@ -3,7 +3,7 @@ id: recall-benchmark
 title: Recall (benchmark)
 aliases: ["Recall (test collection)", recall, sensitivity, true positive rate, hit rate, "recall@k", R@k]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [information-retrieval, recommender-systems, machine-learning, llm-evaluation]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "proportion"
   range: "0-1"
   better: higher
+  target_form: graded
+  diagnostic_reach: narrows
   validity_concern: {level: moderate, note: "Direct for coverage of judged-relevant items; needs judgments of all relevant items, and is a weak proxy for user outcomes."}
   instruments:
     - {name: "TREC ad hoc collections", sources: [manning2008], probes: "topical relevance for ad hoc search", scale: "recall@k, 0-1", note: "Queries, documents and pooled relevance judgments."}

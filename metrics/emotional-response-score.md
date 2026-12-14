@@ -3,7 +3,7 @@ id: emotional-response-score
 title: Emotional Response Score (questionnaire)
 aliases: [Self-Assessment Manikin, SAM, pleasure-arousal-dominance rating, emotion rating]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [hci, psychology, visualization]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "rating per dimension"
   range: "1-9 per dimension (SAM, common form)"
   better: context-dependent
+  target_form: graded
+  diagnostic_reach: signals
   validity_concern: {level: low, note: "Direct for self-reported feeling on the rated dimensions."}
   instruments:
     - {name: "Self-Assessment Manikin (SAM)", sources: [bradley1994], probes: "pleasure, arousal and dominance", scale: "1-9 per dimension (common form)", note: "Three rows of cartoon figures; pictorial, seconds per rating."}

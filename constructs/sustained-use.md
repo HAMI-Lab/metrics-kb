@@ -43,6 +43,8 @@ _None yet._
 
 ### 3.2 Other relations
 <!-- generated:relations:start -->
+- **Influenced by** [Data integrity](data-integrity.md) (+, none): Hypothesis: people stop trusting, and then stop using, a tool that has lost their work (further reference needed).
+- **Influenced by** [Interaction breakdowns](interaction-breakdowns.md) (−, none): Hypothesis: repeated breakdowns push people toward other tools when they have a choice (further reference needed).
 - **Influenced by** [Mental workload](mental-workload.md) (−, none): Hypothesis: a tool that is tiring to use is dropped when people have an alternative (further reference needed).
 - **Influenced by** [Usability: perceived usability](perceived-usability.md) (+, theoretical): Perceived ease of use leads to intention to use (Technology Acceptance Model); satisfaction leads to intention to continue (expectation-confirmation model). Links to logged continued use are rarely tested.
 - **Influenced by** [Reliance on AI](reliance.md) (+, none): Hypothesis: people keep using a system whose outputs they act on without checking everything (further reference needed).

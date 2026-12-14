@@ -3,7 +3,7 @@ id: expected-calibration-error
 title: "Expected Calibration Error (ECE)"
 aliases: [ECE, calibration error]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [machine-learning, llm-evaluation]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "proportion"
   range: "0-1"
   better: lower
+  target_form: graded
+  diagnostic_reach: signals
   validity_concern: {level: moderate, note: "Depends on the binning; a low value can hide large errors at rare confidence levels."}
   instruments: []
 

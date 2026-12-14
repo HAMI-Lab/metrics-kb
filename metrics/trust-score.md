@@ -3,7 +3,7 @@ id: trust-score
 title: Trust Score (questionnaire)
 aliases: [Trust in Automation Scale, Jian trust scale, checklist for trust between people and automation, trust questionnaire, reported trust]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [human-factors, human-ai-interaction, xai]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "scale mean"
   range: "1-7 (Trust in Automation Scale)"
   better: context-dependent
+  target_form: graded
+  diagnostic_reach: signals
   validity_concern: {level: moderate, note: "Reported trust is an attitude; it does not show whether trust matches how trustworthy the system is."}
   instruments:
     - {name: "Trust in Automation Scale", sources: [jian2000], scale: "1-7 mean", note: "12 statements on trust and distrust, 7-point."}

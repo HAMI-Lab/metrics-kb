@@ -4,7 +4,7 @@ id: metric-id                    # lowercase-hyphenated; must equal the file nam
 title: Metric Name
 aliases: []
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: []                       # e.g. hci, information-retrieval, recommender-systems, visualization, human-ai-interaction, llm-evaluation
 
 # ---- Provenance ----
@@ -39,6 +39,8 @@ operationalization:
   unit: ""
   range: ""
   better: higher                 # higher | lower | target-range | context-dependent
+  target_form: graded            # vocabulary: target_form (D38): graded | threshold | invariant
+  diagnostic_reach: signals      # vocabulary: diagnostic_reach (D38): localizes | narrows | signals | not-applicable
   validity_concern:              # how much thought the gap between number and construct deserves
     level: low                   # vocabulary: validity_concern
     note: ""                     # one line: why
@@ -143,7 +145,11 @@ sources: []                      # keys in references/bibliography.yaml
 <!-- Who collects it, what it takes (participants, equipment, expertise, time). -->
 
 ### 4.2 Consumers and decisions informed
-<!-- Who reads it; which decisions it informs. -->
+<!-- Who reads it; which decisions it informs. When the number gets worse, what does a developer do
+     first? Say how far it points to a fix (front matter diagnostic_reach, D38): a failing reading
+     that names the faulty behaviour, one that narrows the search to items, steps or areas, or one
+     that only signals that something changed. For a metric that only signals, name metrics that
+     narrow or localize. -->
 
 ### 4.3 Risks: misuse, misinterpretation, gaming, Goodhart's law
 <!-- Is it prone to misuse or misreading? Can it be gamed, and who has the incentive? This is the

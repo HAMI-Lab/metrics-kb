@@ -3,7 +3,7 @@ id: precision-benchmark
 title: Precision (benchmark)
 aliases: ["Precision (test collection)", precision, positive predictive value, "precision@k", P@k, offline precision, batch precision]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [information-retrieval, recommender-systems, machine-learning, llm-evaluation]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "proportion"
   range: "0-1"
   better: higher
+  target_form: graded
+  diagnostic_reach: narrows
   validity_concern: {level: moderate, note: "Direct for meeting the relevance criterion; a weak proxy for whether results help users' tasks (see 2.1)."}
   instruments:
     - {name: "TREC ad hoc collections", sources: [manning2008], probes: "topical relevance for ad hoc search", scale: "precision@k, 0-1", note: "Queries, documents and pooled relevance judgments."}

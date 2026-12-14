@@ -32,6 +32,7 @@ Unlike [system characteristics](system-characteristics.md) and [user characteris
 [Task performance](task-performance.md) covers outcomes and the resources spent on them. [Usability](usability.md) adds how the user experiences the task. Task effectiveness and task efficiency sit under both.
 <!-- generated:narrower:start -->
 - [Explanation understanding](explanation-understanding.md)
+- [Interaction breakdowns](interaction-breakdowns.md)
 - [Reliance on AI](reliance.md)
 - [Sustained use](sustained-use.md)
 - [Task performance](task-performance.md)

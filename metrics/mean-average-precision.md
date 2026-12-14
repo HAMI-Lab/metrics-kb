@@ -3,7 +3,7 @@ id: mean-average-precision
 title: Mean Average Precision (MAP)
 aliases: [MAP, mAP, average precision, AP, "MAP@k"]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [information-retrieval, recommender-systems]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "proportion"
   range: "0-1"
   better: higher
+  target_form: graded
+  diagnostic_reach: narrows
   validity_concern: {level: moderate, note: "Direct for binary relevance judgments on a ranking; a weak proxy for whether results help users' tasks, like precision."}
   instruments:
     - {name: "TREC ad hoc collections", kind: content, sources: [manning2008], probes: "topical relevance for ad hoc search", scale: "MAP, 0-1", note: "Queries, documents and pooled binary judgments; MAP was the main measure for many years."}

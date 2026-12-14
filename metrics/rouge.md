@@ -3,7 +3,7 @@ id: rouge
 title: "Recall-Oriented Understudy for Gisting Evaluation (ROUGE)"
 aliases: [ROUGE, ROUGE-1, ROUGE-2, ROUGE-L]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [nlp, llm-evaluation]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "proportion"
   range: "0-1"
   better: higher
+  target_form: graded
+  diagnostic_reach: narrows
   validity_concern: {level: high, note: "Word overlap is a weak proxy for quality; correct paraphrases score low and fluent errors can score high."}
   instruments:
     - {name: "CNN/DailyMail", sources: [hermann2015], probes: "summarizing news articles in several sentences", scale: "ROUGE-1/2/L, 0-1", note: "News articles with bullet-point highlights used as reference summaries."}

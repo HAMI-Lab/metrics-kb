@@ -3,7 +3,7 @@ id: accuracy
 title: Accuracy
 aliases: [classification accuracy, exact match, EM, quasi-exact match]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [machine-learning, llm-evaluation, nlp]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "proportion"
   range: "0-1"
   better: higher
+  target_form: graded
+  diagnostic_reach: narrows
   validity_concern: {level: moderate, note: "Direct for agreement with the labels; misleading when classes are imbalanced or the label set is wrong (see 2.1)."}
   instruments:
     - {name: "Massive Multitask Language Understanding (MMLU)", sources: [hendrycks2021, gema2024], probes: "knowledge across academic and professional subjects", scale: "proportion, 0-1", note: "Four-option multiple-choice questions in 57 subjects."}

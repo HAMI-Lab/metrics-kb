@@ -3,7 +3,7 @@ id: instruction-following-accuracy
 title: Instruction-Following Accuracy
 aliases: [IFEval accuracy, prompt-level accuracy, instruction-level accuracy, prompt_level_strict_acc, prompt_level_loose_acc]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [llm-evaluation]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "proportion"
   range: "0-1"
   better: higher
+  target_form: graded
+  diagnostic_reach: narrows
   validity_concern: {level: moderate, note: "Direct for checkable instructions such as format and length; a narrow proxy for following instructions in general (see 2.1)."}
   instruments:
     - {name: "Instruction-Following Evaluation (IFEval)", kind: content, sources: [zhou2023], probes: "checkable instructions on format, length, keywords and structure", scale: "proportion, 0-1", note: "Prompts with one or more verifiable instructions, each checked by a program."}

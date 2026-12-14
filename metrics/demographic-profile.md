@@ -3,7 +3,7 @@ id: demographic-profile
 title: Demographic Profile (questionnaire)
 aliases: [demographics, demographic questions, participant demographics]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [hci, human-ai-interaction, visualization]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "category per attribute (age may be a number)"
   range: "the answer options offered"
   better: context-dependent
+  target_form: graded
+  diagnostic_reach: not-applicable
   validity_concern: {level: low, note: "Direct for what people report; answer options and optional questions shape what is recorded."}
   instruments: []
 

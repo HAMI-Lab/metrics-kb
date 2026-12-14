@@ -18,6 +18,7 @@ graph TD
   c_closed_answer_performance(["Closed-answer performance"])
   c_content_adequacy(["Generation performance: content adequacy"])
   c_critical_visualization_literacy(["Literacy: critical visualization literacy"])
+  c_data_integrity(["Data integrity"])
   c_decision_correctness(["Task effectiveness: decision correctness"])
   c_demographics(["Background: demographics"])
   c_educational_background(["Background: education"])
@@ -27,7 +28,11 @@ graph TD
   c_explanation_understanding(["Explanation understanding"])
   c_factuality(["Generation performance: factuality"])
   c_fairness(["Output quality: fairness"])
+  c_fault_tolerance(["Reliability: fault tolerance and recovery"])
+  c_feature_correctness(["Functional suitability: feature correctness"])
+  c_functional_completeness(["Functional suitability: completeness"])
   c_functional_correctness(["Generation performance: functional correctness"])
+  c_functional_suitability(["Functional suitability"])
   c_generation_performance(["Generation performance"])
   c_groundedness(["Generation performance: groundedness"])
   c_grounding_accuracy(["Grounding performance: localization accuracy"])
@@ -35,6 +40,7 @@ graph TD
   c_image_generation_performance(["Image generation performance"])
   c_information_literacy(["Literacy: information literacy"])
   c_instruction_following(["Generation performance: instruction following"])
+  c_interaction_breakdowns(["Interaction breakdowns"])
   c_literacy(["Literacy"])
   c_mental_workload(["Mental workload"])
   c_numeracy(["Literacy: numeracy"])
@@ -43,6 +49,7 @@ graph TD
   c_rating_prediction_accuracy(["Recommendation performance: rating prediction accuracy"])
   c_recommendation_performance(["Recommendation performance"])
   c_relevance(["Retrieval effectiveness: relevance"])
+  c_reliability(["Reliability"])
   c_reliance(["Reliance on AI"])
   c_resource_cost(["Resource cost"])
   c_responsiveness(["System responsiveness"])
@@ -131,6 +138,9 @@ graph TD
   c_classification_performance --> c_calibration
   c_closed_answer_performance --> c_answer_correctness
   c_explanation_performance --> c_explanation_faithfulness
+  c_functional_suitability --> c_data_integrity
+  c_functional_suitability --> c_functional_completeness
+  c_functional_suitability --> c_feature_correctness
   c_generation_performance --> c_content_adequacy
   c_generation_performance --> c_factuality
   c_generation_performance --> c_functional_correctness
@@ -149,6 +159,8 @@ graph TD
   c_relevance --> c_timeliness
   c_relevance --> c_topical_relevance
   c_relevance --> c_trustworthiness
+  c_reliability --> c_data_integrity
+  c_reliability --> c_fault_tolerance
   c_reliance --> c_appropriate_reliance
   c_retrieval_effectiveness --> c_relevance
   c_retrieval_performance --> c_retrieval_effectiveness
@@ -161,11 +173,13 @@ graph TD
   c_system_performance --> c_closed_answer_performance
   c_system_performance --> c_run_consistency
   c_system_performance --> c_explanation_performance
+  c_system_performance --> c_functional_suitability
   c_system_performance --> c_generation_performance
   c_system_performance --> c_grounding_performance
   c_system_performance --> c_image_generation_performance
   c_system_performance --> c_output_quality
   c_system_performance --> c_recommendation_performance
+  c_system_performance --> c_reliability
   c_system_performance --> c_retrieval_performance
   c_system_performance --> c_responsiveness
   c_system_performance --> c_robustness
@@ -173,6 +187,7 @@ graph TD
   c_system_performance --> c_transcription_performance
   c_system_performance --> c_visual_attention_prediction_performance
   c_task_characteristics --> c_explanation_understanding
+  c_task_characteristics --> c_interaction_breakdowns
   c_task_characteristics --> c_reliance
   c_task_characteristics --> c_sustained_use
   c_task_characteristics --> c_task_performance
@@ -277,6 +292,10 @@ A construct with several broader constructs appears under each of them.
     - [Consistency across runs](run-consistency.md) · metrics: [pass^k](../metrics/pass-hat-k.md)
     - [Explanation performance](explanation-performance.md)
       - [Explanation performance: faithfulness](explanation-faithfulness.md) · metrics: [Area Over the Perturbation Curve (AOPC)](../metrics/aopc.md)
+    - [Functional suitability](functional-suitability.md)
+      - [Data integrity](data-integrity.md)
+      - [Functional suitability: completeness](functional-completeness.md)
+      - [Functional suitability: feature correctness](feature-correctness.md)
     - [Generation performance](generation-performance.md)
       - [Generation performance: content adequacy](content-adequacy.md) · metrics: [Learned Reference-Based Score](../metrics/learned-reference-score.md), [Recall-Oriented Understudy for Gisting Evaluation (ROUGE)](../metrics/rouge.md)
       - [Generation performance: factuality](factuality.md) · metrics: [Factual Precision in Atomicity Score (FActScore)](../metrics/factscore.md)
@@ -295,6 +314,9 @@ A construct with several broader constructs appears under each of them.
         - [Generation performance: groundedness](groundedness.md) · metrics: [Answer Faithfulness](../metrics/answer-faithfulness.md)
     - [Recommendation performance](recommendation-performance.md)
       - [Recommendation performance: rating prediction accuracy](rating-prediction-accuracy.md) · metrics: [Root Mean Squared Error (RMSE)](../metrics/root-mean-squared-error.md)
+    - [Reliability](reliability.md)
+      - [Data integrity](data-integrity.md)
+      - [Reliability: fault tolerance and recovery](fault-tolerance.md)
     - [Retrieval performance](retrieval-performance.md)
       - [Retrieval effectiveness](retrieval-effectiveness.md)
         - [Retrieval effectiveness: relevance](relevance.md) · metrics: [Normalized Discounted Cumulative Gain (nDCG)](../metrics/ndcg.md)
@@ -314,6 +336,7 @@ A construct with several broader constructs appears under each of them.
       - [Visual attention prediction performance: accuracy](attention-prediction-accuracy.md) · metrics: [Saliency Map Similarity (SIM)](../metrics/saliency-map-similarity.md)
 - [Task characteristics](task-characteristics.md)
   - [Explanation understanding](explanation-understanding.md) · metrics: [Forward-Prediction Accuracy](../metrics/forward-prediction-accuracy.md)
+  - [Interaction breakdowns](interaction-breakdowns.md)
   - [Reliance on AI](reliance.md)
     - [Reliance on AI: appropriateness](appropriate-reliance.md) · metrics: [Over-reliance Rate](../metrics/over-reliance-rate.md), [Under-reliance Rate](../metrics/under-reliance-rate.md)
   - [Sustained use](sustained-use.md)
@@ -355,12 +378,16 @@ graph LR
   c_appropriate_reliance(["Reliance on AI: appropriateness"])
   c_autonomous_task_completion(["Autonomous task completion"])
   c_calibration(["Classification performance: calibration"])
+  c_data_integrity(["Data integrity"])
   c_explanation_faithfulness(["Explanation performance: faithfulness"])
   c_explanation_understanding(["Explanation understanding"])
+  c_fault_tolerance(["Reliability: fault tolerance and recovery"])
+  c_feature_correctness(["Functional suitability: feature correctness"])
   c_groundedness(["Generation performance: groundedness"])
   c_grounding_accuracy(["Grounding performance: localization accuracy"])
   c_information_literacy(["Literacy: information literacy"])
   c_instruction_following(["Generation performance: instruction following"])
+  c_interaction_breakdowns(["Interaction breakdowns"])
   c_mental_workload(["Mental workload"])
   c_numeracy(["Literacy: numeracy"])
   c_output_quality(["Output quality"])
@@ -384,12 +411,19 @@ graph LR
   c_visualization_literacy(["Literacy: visualization literacy"])
   c_ai_literacy -.-o|"moderates the link from Trust in the system"| c_reliance
   c_calibration ==>|"enables, none"| c_appropriate_reliance
+  c_data_integrity -->|"+ none"| c_task_efficiency
+  c_data_integrity -->|"+ none"| c_sustained_use
   c_explanation_faithfulness ==>|"enables, none"| c_explanation_understanding
   c_explanation_understanding -->|"+ none"| c_appropriate_reliance
+  c_fault_tolerance ==>|"enables, none"| c_data_integrity
+  c_feature_correctness -->|"− none"| c_interaction_breakdowns
   c_groundedness ==>|"enables, none"| c_appropriate_reliance
   c_grounding_accuracy ==>|"enables, none"| c_autonomous_task_completion
   c_information_literacy -.-o|"moderates the link from Retrieval effectiveness"| c_task_effectiveness
   c_instruction_following -->|"+ none"| c_task_efficiency
+  c_interaction_breakdowns -->|"− none"| c_task_efficiency
+  c_interaction_breakdowns -->|"− none"| c_perceived_usability
+  c_interaction_breakdowns -->|"− none"| c_sustained_use
   c_mental_workload -->|"− none"| c_sustained_use
   c_numeracy -.-o|"moderates the link from Classification performance: calibration"| c_appropriate_reliance
   c_output_quality -->|"+ none"| c_task_effectiveness
@@ -417,14 +451,21 @@ graph LR
 
 - [Classification performance](classification-performance.md)
 - [Closed-answer performance](closed-answer-performance.md)
+- [Data integrity](data-integrity.md)
 - [Explanation performance](explanation-performance.md)
+- [Functional suitability](functional-suitability.md)
+- [Functional suitability: completeness](functional-completeness.md)
+- [Functional suitability: feature correctness](feature-correctness.md)
 - [Generation performance](generation-performance.md)
 - [Grounding performance](grounding-performance.md)
 - [Image generation performance](image-generation-performance.md)
+- [Interaction breakdowns](interaction-breakdowns.md)
 - [Literacy](literacy.md)
 - [Literacy: AI literacy](ai-literacy.md)
 - [Literacy: information literacy](information-literacy.md)
 - [Recommendation performance](recommendation-performance.md)
+- [Reliability](reliability.md)
+- [Reliability: fault tolerance and recovery](fault-tolerance.md)
 - [Reliance on AI](reliance.md)
 - [Retrieval effectiveness](retrieval-effectiveness.md)
 - [Retrieval effectiveness: timeliness](timeliness.md)

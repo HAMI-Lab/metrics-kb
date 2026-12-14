@@ -3,7 +3,7 @@ id: saliency-map-similarity
 title: "Saliency Map Similarity (SIM)"
 aliases: [SIM, histogram intersection, saliency similarity, CC, NSS]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [visualization, computer-vision]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "overlap of two distributions"
   range: "0-1"
   better: higher
+  target_form: graded
+  diagnostic_reach: narrows
   validity_concern: {level: moderate, note: "Direct for overlap with recorded fixations; saliency metrics rank models differently, so one metric is not enough."}
   instruments:
     - {name: "MASSVIS eye-tracking data", kind: content, sources: [borkin2016], probes: "where people look on visualizations", scale: "fixation maps", note: "Visualizations with eye-tracking data recorded during encoding and recall."}

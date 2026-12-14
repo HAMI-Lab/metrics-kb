@@ -3,7 +3,7 @@ id: answer-faithfulness
 title: Answer Faithfulness
 aliases: [faithfulness, RAGAS faithfulness, groundedness score, context faithfulness]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [nlp, llm-evaluation, information-retrieval]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "proportion"
   range: "0-1"
   better: higher
+  target_form: graded
+  diagnostic_reach: narrows
   validity_concern: {level: high, note: "Usually judged by an LLM; checks support by the context, not truth, and the judge goes unchecked unless sampled."}
   instruments:
     - {name: "RAGAS faithfulness", sources: [es2023, ragas2026], scale: "share of supported claims, 0-1", note: "An LLM splits the answer into claims and checks each against the retrieved context."}

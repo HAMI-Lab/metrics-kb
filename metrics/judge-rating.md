@@ -3,7 +3,7 @@ id: judge-rating
 title: Judge Rating (model judge)
 aliases: [LLM-as-a-judge score, LLM judge rating, MT-Bench score, GPT-4 score, single-answer grading, judge score]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [llm-evaluation]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "rating on the rubric's scale"
   range: "set by the instrument (for example 1-10)"
   better: higher
+  target_form: graded
+  diagnostic_reach: narrows
   validity_concern: {level: high, note: "A model judge stands in for people; its biases and errors become the metric's unless checked against human ratings."}
   instruments:
     - {name: "MT-Bench", kind: content, sources: [zheng2023], probes: "multi-turn conversation across writing, reasoning, math, coding and other categories", scale: "1-10 per answer, averaged", note: "Two-turn questions graded by a strong LLM judge."}

@@ -3,7 +3,7 @@ id: visualization-aesthetics-score
 title: Visualization Aesthetics Score (questionnaire)
 aliases: [BeauVis, BeauVis Aesthetic Pleasure Scale, visualization aesthetics scale, aesthetic pleasure rating]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [visualization, hci]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "scale mean"
   range: "1-7 (BeauVis)"
   better: higher
+  target_form: graded
+  diagnostic_reach: signals
   validity_concern: {level: low, note: "Direct for reported aesthetic pleasure; BeauVis was validated as a scale by its authors."}
   instruments:
     - {name: "BeauVis Aesthetic Pleasure Scale", sources: [he2023], scale: "1-7 mean", note: "A few adjectives about aesthetic pleasure, 7-point; validated for visualizations."}

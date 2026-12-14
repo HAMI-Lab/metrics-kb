@@ -3,7 +3,7 @@ id: word-error-rate
 title: "Word Error Rate (WER)"
 aliases: [WER, CER, character error rate]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [speech-processing]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "errors per reference word"
   range: "0 upward; can exceed 1"
   better: lower
+  target_form: graded
+  diagnostic_reach: narrows
   validity_concern: {level: low, note: "Direct for word-level agreement with the reference; treats all words alike."}
   instruments:
     - {name: "LibriSpeech", kind: content, sources: [panayotov2015], probes: "read English speech", scale: "WER", note: "Audiobook recordings with transcripts; separate clean and harder test sets."}

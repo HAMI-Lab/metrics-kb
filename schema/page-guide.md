@@ -29,6 +29,8 @@ Source: [`schema/metric-template.md`](metric-template.md)
   - `collection_mode`: vocabulary: collection_mode
   - `data_source`: vocabulary: data_source
   - `better`: higher | lower | target-range | context-dependent
+  - `target_form`: vocabulary: target_form (D38): graded | threshold | invariant
+  - `diagnostic_reach`: vocabulary: diagnostic_reach (D38): localizes | narrows | signals | not-applicable
   - `validity_concern`: how much thought the gap between number and construct deserves
     - `level`: vocabulary: validity_concern
     - `note`: one line: why
@@ -58,7 +60,7 @@ Source: [`schema/metric-template.md`](metric-template.md)
   - **3.3 Assumptions**: Hidden beliefs. What reference anchors the unit? For system metrics: the assumed user model. For user metrics: the assumed user population.
 - **4. Who is involved**: Who collects the number, who acts on it, and what can go wrong once people act on it?
   - **4.1 Measurers and cost of measuring**: Who collects it, what it takes (participants, equipment, expertise, time).
-  - **4.2 Consumers and decisions informed**: Who reads it; which decisions it informs.
+  - **4.2 Consumers and decisions informed**: Who reads it; which decisions it informs. When the number gets worse, what does a developer do first? Say how far it points to a fix (front matter diagnostic_reach, D38): a failing reading that names the faulty behaviour, one that narrows the search to items, steps or areas, or one that only signals that something changed. For a metric that only signals, name metrics that narrow or localize.
   - **4.3 Risks: misuse, misinterpretation, gaming, Goodhart's law**: Is it prone to misuse or misreading? Can it be gamed, and who has the incentive? This is the consequential side of validity: what happens to the link between number and construct once people start optimizing the number or are judged by it.
 - **5. Related metrics**: Which other metrics share its computation, its construct, or its movements?
   - **5.1 Operationally related metrics**: Metrics that share computation with this one: variants, parts, metrics built from it or derived from it (e.g. F1 and average precision from precision; NASA-TLX subscales). Front matter kind: operational.

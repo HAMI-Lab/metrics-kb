@@ -78,6 +78,10 @@ The split between roots matters because **gains do not automatically carry over*
 
 Each relation states its evidence on the same scale as everywhere else (causal, correlational, theoretical, none); a relation with no source is a hypothesis and says so. A relation is written once, on the page it starts from, and listed on both pages. The [construct DAG page](constructs/index.md) draws them in a separate diagram.
 
+**Not every metric is a matter of degree** (D38). Most metrics are graded: any improvement counts. Some requirements are invariants: no saved work may be lost, every button must do what it promises. For those, the target is zero failures, and each failure is a defect to fix, not a lower score. Constructs such as [functional suitability](constructs/functional-suitability.md), [reliability](constructs/reliability.md), [data integrity](constructs/data-integrity.md) and [interaction breakdowns](constructs/interaction-breakdowns.md) cover them. Two fields on every metric page make the difference visible:
+- `target_form`: graded, threshold, or invariant.
+- `diagnostic_reach`: how far a bad reading points to a fix. A failed check that names the faulty behaviour **localizes**; per-item failures or drop-off at one step **narrows**; an overall score that only moves **signals**. A metric that only signals, such as task efficiency or a questionnaire score, should be paired with metrics that narrow or localize, so that a worse number leads to a next step.
+
 ### 3. One metric page per computation per root
 A page describes one operationalization. Variants that differ only in a parameter (precision@k, macro vs micro averaging) stay on the same page, and uses of the same computation in different fields go in section 3.1 (D5). A page can measure several constructs, as long as they sit under the same root (D6, D20).
 

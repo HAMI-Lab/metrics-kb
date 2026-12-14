@@ -3,7 +3,7 @@ id: demographic-parity-difference
 title: "Demographic Parity Difference (DPD)"
 aliases: [DPD, statistical parity difference, disparate impact ratio, demographic parity ratio]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [machine-learning, fairness]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "difference in proportions"
   range: "0-1 (absolute)"
   better: lower
+  target_form: graded
+  diagnostic_reach: narrows
   validity_concern: {level: high, note: "Fairness has competing definitions; equal rates can be unfair when groups differ in relevant ways."}
   instruments: []
 

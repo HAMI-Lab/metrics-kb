@@ -4,7 +4,19 @@ A record of decisions about the wiki's structure, why they were made, and what w
 
 ---
 
-## 2026-12-14 (business objectives belong to the app; one root for systems; typed relations)
+## 2026-12-14 (business objectives belong to the app; one root for systems; typed relations; invariants and actionability)
+
+### D38. Invariants beside graded metrics; how far a metric points to a fix (metric template 0.5)
+- **Problem.** The wiki was built around graded measurement: a model or an experience is better or worse by degree. Applied to a real app, the problems that mattered most were often categorical: a save that loses part of the work, a button that does nothing. The fix for those is to make the requirement hold, not to move a score. And graded task metrics such as task efficiency do not tell a developer where to look, so they do not lead to a next step.
+- **Decision.**
+  - Two required fields on metric pages, in `operationalization`: `target_form` (graded, threshold, invariant) and `diagnostic_reach` (localizes, narrows, signals, not-applicable), defined in the vocabulary. Section 4.2 asks what a developer does first when the number gets worse. All 51 existing pages were classified: none localizes, 34 narrow, 13 only signal, 4 describe users; all are graded except Response Latency (threshold, read against response-time limits). That no page localizes is the gap this decision addresses.
+  - New constructs, named after software product quality models [iso25010]: [functional suitability](../constructs/functional-suitability.md) with [completeness](../constructs/functional-completeness.md) and [feature correctness](../constructs/feature-correctness.md); [reliability](../constructs/reliability.md) with [fault tolerance and recovery](../constructs/fault-tolerance.md); [data integrity](../constructs/data-integrity.md) under both; and, on the task side, [interaction breakdowns](../constructs/interaction-breakdowns.md) [winograd1986]. They carry relations (D37) toward task efficiency, perceived usability and sustained use, all marked as hypotheses.
+- **On counting bugs fixed.** Not a target. It measures effort rather than the software's state, it can be gamed (splitting bugs, fixing easy ones), and it grows when more bugs are found. State measures are preferred: conformance of requirements, open defects by severity, incidence of defects in sessions, escaped defects, and check coverage of critical flows. Bugs fixed may be reported as a secondary process measure.
+- **Stubs for later (not written yet).**
+  - Metric pages: Requirement Conformance Rate; Open Defects by Severity; Defect Incidence (sessions); Escaped Defect Rate; Critical-Flow Check Coverage; Fault-Injection Pass Rate; Data-Loss Incidence; Breakdown Incidence; Usability Problems Found by Severity.
+  - Method pages: software testing (unit, end-to-end and fault-injection tests; now one line on the benchmark page); defect tracking (issue trackers, bug reports); usability inspection (heuristic evaluation, cognitive walkthrough), with problems rated by severity. New `research_method` vocabulary values come with these pages.
+- **Considered.** A separate root for software quality: rejected, because these are properties of the system that builders design (D24, D36). A boolean "actionable" flag: rejected for a three-level reach, because most metrics narrow the search without naming the cause.
+- **Related.** The metric-chat skill adds a breakdown inventory, a conformance track and an actionability rule; see its release notes.
 
 ### D37. Constructs are related by typed relations, not only by the hierarchy (construct template 0.3; revises D22)
 - **Decision.** Besides `broader` (is-a or part-of, the DAG), construct pages state typed relations in front matter `relations`:

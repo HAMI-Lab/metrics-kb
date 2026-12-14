@@ -3,7 +3,7 @@ id: root-mean-squared-error
 title: "Root Mean Squared Error (RMSE)"
 aliases: [RMSE, MSE, mean squared error, MAE, mean absolute error]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [recommender-systems, machine-learning]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "units of the predicted value (for example rating points)"
   range: "0 upward"
   better: lower
+  target_form: graded
+  diagnostic_reach: signals
   validity_concern: {level: moderate, note: "Direct for prediction error; a weak proxy for recommendation quality, since accurate ratings do not guarantee good top-N lists."}
   instruments:
     - {name: "Netflix Prize data", kind: content, sources: [koren2009], probes: "predicting users' movie ratings", scale: "RMSE in rating points", note: "Movie ratings; RMSE was the competition measure."}

@@ -3,7 +3,7 @@ id: reciprocal-rank
 title: "Mean Reciprocal Rank (MRR)"
 aliases: [MRR, reciprocal rank, "RR@k"]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [information-retrieval, llm-evaluation]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "proportion"
   range: "0-1"
   better: higher
+  target_form: graded
+  diagnostic_reach: narrows
   validity_concern: {level: low, note: "Direct for the position of the first relevant item; a fair proxy when one answer is enough."}
   instruments:
     - {name: "TREC-8 Question Answering track", sources: [voorhees1999], probes: "finding a correct answer to a factoid question", scale: "MRR, 0-1", note: "Ranked answer strings judged for correctness."}

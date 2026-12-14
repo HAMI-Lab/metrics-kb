@@ -3,7 +3,7 @@ id: f1-score
 title: F1 Score
 aliases: [F1, F-measure, F-score, token-overlap F1, F-beta]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [machine-learning, information-retrieval, nlp, llm-evaluation]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "proportion"
   range: "0-1"
   better: higher
+  target_form: graded
+  diagnostic_reach: narrows
   validity_concern: {level: moderate, note: "Hides which of precision or recall is weak; equal weighting is a choice, not a fact."}
   instruments:
     - {name: "Stanford Question Answering Dataset (SQuAD)", sources: [rajpurkar2016], probes: "reading comprehension", scale: "token-overlap F1, 0-1", note: "Answer spans from Wikipedia paragraphs; F1 gives partial credit next to exact match."}

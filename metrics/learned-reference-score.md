@@ -3,7 +3,7 @@ id: learned-reference-score
 title: Learned Reference-Based Score
 aliases: [BERTScore, COMET, BLEURT, model-based reference metric, learned metric, embedding-based similarity]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [nlp, llm-evaluation]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "score on the scorer's scale"
   range: "set by the scorer (see 2.6)"
   better: higher
+  target_form: graded
+  diagnostic_reach: narrows
   validity_concern: {level: moderate, note: "Closer to human judgments of adequacy than n-gram overlap, but inherits the scoring model's training data and blind spots."}
   instruments:
     - {name: "BERTScore", kind: scorer, sources: [zhang2020], scale: "precision, recall and F1 of embedding matches; often rescaled", note: "Matches tokens of output and reference by contextual embeddings."}

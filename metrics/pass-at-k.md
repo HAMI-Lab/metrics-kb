@@ -3,7 +3,7 @@ id: pass-at-k
 title: pass@k
 aliases: [pass at k, "pass@1", functional correctness rate]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [llm-evaluation, software-engineering]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "proportion"
   range: "0-1"
   better: higher
+  target_form: graded
+  diagnostic_reach: narrows
   validity_concern: {level: moderate, note: "At k > 1 it assumes someone can pick the right sample out of k; and the tests can accept wrong programs."}
   instruments:
     - {name: "HumanEval", sources: [chen2021], probes: "writing short Python functions from a docstring", scale: "pass@k, 0-1", note: "Hand-written problems, each with unit tests."}

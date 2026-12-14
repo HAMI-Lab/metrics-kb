@@ -3,7 +3,7 @@ id: roc-auc
 title: "Area Under the ROC Curve (ROC-AUC)"
 aliases: [ROC-AUC, AUC, AUROC, area under the ROC curve, c-statistic]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [machine-learning, healthcare]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "probability"
   range: "0-1 (0.5 = chance)"
   better: higher
+  target_form: graded
+  diagnostic_reach: signals
   validity_concern: {level: moderate, note: "Summarizes all thresholds, including ones nobody would use; optimistic under heavy class imbalance."}
   instruments: []
 

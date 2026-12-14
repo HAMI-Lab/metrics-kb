@@ -3,7 +3,7 @@ id: response-latency
 title: Response Latency
 aliases: [response time, latency, time to first token, TTFT, end-to-end latency]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [hci, information-retrieval, visualization, llm-evaluation, systems]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "milliseconds"
   range: "> 0"
   better: lower
+  target_form: threshold
+  diagnostic_reach: narrows
   validity_concern: {level: low, note: "Direct for system waiting time; perceived speed can differ from measured latency."}
   instruments: []
 

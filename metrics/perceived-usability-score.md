@@ -3,7 +3,7 @@ id: perceived-usability-score
 title: Perceived Usability Score (questionnaire)
 aliases: [SUS, System Usability Scale, UMUX, Usability Metric for User Experience, UMUX-LITE, PSSUQ, perceived usability questionnaire]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [hci, human-ai-interaction, visualization, information-retrieval]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "score (dimensionless)"
   range: "0-100 for SUS, UMUX and UMUX-LITE"
   better: higher
+  target_form: graded
+  diagnostic_reach: signals
   validity_concern: {level: low, note: "Direct for perceived usability as reported; a proxy for usability in the ISO sense (see 2.1)."}
   instruments:
     - {name: "System Usability Scale (SUS)", sources: [brooke1996], scale: "0-100", note: "10 statements, 5-point agreement, alternately positive and negative. The most widely used, with published norms."}

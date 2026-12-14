@@ -1016,3 +1016,11 @@ cheng2024:
   note: 'ScreenSpot: GUI grounding benchmark; click accuracy'
   origin: added by AI for stress-test additions (2026-11-02)
   verified: false
+iso25010:
+  citation: 'ISO/IEC 25010:2023. Systems and software engineering - Systems and software Quality Requirements and Evaluation (SQuaRE) - Product quality model. (check against the standard for the edition and the names of characteristics)'
+  origin: added by AI (Dec 2026)
+  verified: false
+winograd1986:
+  citation: 'Winograd, T., & Flores, F. (1986). Understanding Computers and Cognition: A New Foundation for Design. Ablex.'
+  origin: added by AI (Dec 2026)
+  verified: false

@@ -3,7 +3,7 @@ id: task-success-rate-benchmark
 title: "Task Success Rate (agent benchmark)"
 aliases: [task success rate, success rate, resolution rate, "pass@k", goal completion rate]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [llm-evaluation, agents]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "proportion"
   range: "0-1"
   better: higher
+  target_form: graded
+  diagnostic_reach: narrows
   validity_concern: {level: moderate, note: "Benchmark tasks and automatic success checks may not match what users need done."}
   instruments:
     - {name: "SWE-bench", sources: [jimenez2023], probes: "resolving real software issues in a code repository", scale: "share resolved, 0-1", note: "GitHub issues; success when the repository's tests pass after the agent's change."}

@@ -3,7 +3,7 @@ id: win-rate
 title: "Win Rate (pairwise comparison)"
 aliases: [win rate, AlpacaEval, length-controlled win rate, Arena-Hard]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [llm-evaluation]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "proportion of comparisons won"
   range: "0-1"
   better: higher
+  target_form: graded
+  diagnostic_reach: narrows
   validity_concern: {level: high, note: "Depends on the judge, usually a model, and on the reference system; judges favour longer answers unless controlled."}
   instruments:
     - {name: "AlpacaEval", kind: content, sources: [dubois2024], probes: "following general user instructions", scale: "win rate, 0-1; length-controlled variant", note: "Instructions answered by the system and a reference model, compared by an LLM judge."}

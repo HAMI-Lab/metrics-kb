@@ -121,6 +121,17 @@ research_method:    # layer 1 of the measurement-strategy landscape: how the dat
   adversarial-testing: People or programs deliberately try to make the system fail or misbehave (red teaming, attack suites).
   controlled-comparison: The same measurement under conditions that differ in one deliberate way (baselines, ablations, perturbed inputs, subgroups).
 
+target_form:        # what kind of target the metric is read against (D38)
+  graded: "More (or less) is better along a scale; any improvement counts, e.g. accuracy, task time, a questionnaire score."
+  threshold: "A level must be met, e.g. 95th-percentile latency under 2 seconds; beyond it, gains matter little."
+  invariant: "A requirement that must always hold, e.g. no saved work is lost. The target is zero failures; each failure is a defect to fix, not a low score."
+
+diagnostic_reach:   # how far a bad reading points to what to fix (D38)
+  localizes: "A failing reading names the faulty behaviour or code path, e.g. a failed test, or an error event with its location."
+  narrows: "It points to the failing items, inputs, steps or screens, but not the cause, e.g. per-item benchmark failures, drop-off at one step of a flow, latency per endpoint."
+  signals: "It shows that something got better or worse, but not where, e.g. a questionnaire score or overall task time."
+  not-applicable: "It describes users, not the system, e.g. a literacy test or demographics."
+
 validity_concern:   # how much deliberation the gap between the number and its construct deserves
   low: The number obviously is, or closely tracks, the construct; a sentence in 2.1 suffices.
   moderate: Known gaps exist; read 2.1 before relying on the number for decisions.

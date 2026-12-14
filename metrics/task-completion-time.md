@@ -3,7 +3,7 @@ id: task-completion-time
 title: Task Completion Time
 aliases: [time on task, task time, time-to-completion]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [hci, information-retrieval, visualization, human-ai-interaction]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "seconds"
   range: "> 0"
   better: context-dependent
+  target_form: graded
+  diagnostic_reach: signals
   validity_concern: {level: low, note: "Direct for elapsed time; read it with task success, or it can reward giving up quickly."}
   instruments: []
 

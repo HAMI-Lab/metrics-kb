@@ -36,7 +36,9 @@ The person's effort is split out as [mental workload](mental-workload.md). The s
 
 ### 3.2 Other relations
 <!-- generated:relations:start -->
+- **Influenced by** [Data integrity](data-integrity.md) (+, none): Hypothesis: lost work has to be redone, which adds time and effort (further reference needed).
 - **Influenced by** [Generation performance: instruction following](instruction-following.md) (+, none): Hypothesis: outputs that follow the request need fewer retries and corrections (further reference needed).
+- **Influenced by** [Interaction breakdowns](interaction-breakdowns.md) (−, none): Hypothesis: each breakdown costs time to notice, diagnose and work around (further reference needed).
 - **Influenced by** [Transcription performance: accuracy](transcription-accuracy.md) (+, none): Hypothesis: fewer recognition errors mean less correction by the user (further reference needed).
 <!-- generated:relations:end -->
 

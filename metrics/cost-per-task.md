@@ -3,7 +3,7 @@ id: cost-per-task
 title: Cost per Task
 aliases: [dollar cost per task, token cost, inference cost]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [llm-evaluation, agents, systems]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "US dollars (or tokens) per task"
   range: "> 0"
   better: lower
+  target_form: graded
+  diagnostic_reach: narrows
   validity_concern: {level: low, note: "Direct reading of spend; prices change over time, so comparisons need a fixed price table."}
   instruments: []
 

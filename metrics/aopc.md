@@ -3,7 +3,7 @@ id: aopc
 title: "Area Over the Perturbation Curve (AOPC)"
 aliases: [AOPC, deletion metric, feature removal test]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [xai, machine-learning]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "output units (often probability)"
   range: "depends on output scale"
   better: higher
+  target_form: graded
+  diagnostic_reach: narrows
   validity_concern: {level: high, note: "Removing features creates unnatural inputs, so drops may reflect the change rather than reliance (see 2.1)."}
   instruments: []
 

@@ -3,7 +3,7 @@ id: educational-attainment
 title: Educational Attainment (questionnaire)
 aliases: [education level, highest degree, education background, field of study]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [hci, human-ai-interaction, visualization]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "level (ordered category); field of study (category)"
   range: "the answer options offered"
   better: context-dependent
+  target_form: graded
+  diagnostic_reach: not-applicable
   validity_concern: {level: low, note: "Direct for completed schooling; a weak proxy for knowledge or skill, which literacy tests measure."}
   instruments: []
 

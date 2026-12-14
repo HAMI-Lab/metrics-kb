@@ -3,7 +3,7 @@ id: ndcg
 title: "Normalized Discounted Cumulative Gain (nDCG)"
 aliases: [nDCG, "nDCG@k", DCG]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [information-retrieval, recommender-systems]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "proportion"
   range: "0-1"
   better: higher
+  target_form: graded
+  diagnostic_reach: narrows
   validity_concern: {level: moderate, note: "Assumes a particular model of how users scan a ranking; the gain values and discount are choices."}
   instruments:
     - {name: "BEIR", sources: [thakur2021], probes: "retrieval across domains without in-domain training", scale: "nDCG@10, 0-1", note: "A suite of retrieval data sets from different domains."}

@@ -3,7 +3,7 @@ id: visualization-literacy-score
 title: Visualization Literacy Score (ability test)
 aliases: [VLAT, Visualization Literacy Assessment Test, Mini-VLAT, A-VLAT, CALVI, Critical Thinking Assessment for Literacy in Visualizations, A-CALVI, misleading visualization test, visualization literacy test]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [visualization]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "share correct (or ability estimate)"
   range: "0-1 (or a latent scale)"
   better: higher
+  target_form: graded
+  diagnostic_reach: not-applicable
   validity_concern: {level: moderate, note: "Covers the chart types, tasks and misleading designs in the test; scores may not carry over to unusual charts, new tricks or real dashboards."}
   instruments:
     - {name: "Visualization Literacy Assessment Test (VLAT)", sources: [lee2017], probes: "reading well-made charts", scale: "share correct, 0-1", note: "Common chart types; retrieve values, find extremes, spot trends, compare. Full form."}

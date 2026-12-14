@@ -3,7 +3,7 @@ id: action-efficiency-vs-humans
 title: Action Efficiency Relative to Humans
 aliases: [RHAE, Relative Human Action Efficiency, human-normalized action efficiency]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [llm-evaluation, agents]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "score relative to the human baseline"
   range: "0-1 per task, capped (see 2.6)"
   better: higher
+  target_form: graded
+  diagnostic_reach: signals
   validity_concern: {level: moderate, note: "Direct for action counts against the chosen human baseline; depends on how the baseline is chosen and what counts as an action."}
   instruments:
     - {name: "ARC-AGI-3", kind: content, sources: [arcprize2026], probes: "learning and acting in unfamiliar interactive games", scale: "RHAE: per-level score from the action ratio, squared and capped", note: "Interactive game environments; human baseline from people playing each game for the first time."}

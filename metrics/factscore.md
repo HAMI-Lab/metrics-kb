@@ -3,7 +3,7 @@ id: factscore
 title: "Factual Precision in Atomicity Score (FActScore)"
 aliases: [FActScore, atomic factual precision, factual precision]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [nlp, llm-evaluation]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "proportion"
   range: "0-1"
   better: higher
+  target_form: graded
+  diagnostic_reach: narrows
   validity_concern: {level: high, note: "Depends on how text is split into facts, on the knowledge source's coverage, and on an automatic judge."}
   instruments:
     - {name: "FActScore biographies", sources: [min2023], probes: "factual precision of long-form text about people", scale: "share of supported facts, 0-1", note: "Generated biographies checked against Wikipedia."}

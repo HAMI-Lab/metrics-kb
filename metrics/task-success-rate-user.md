@@ -3,7 +3,7 @@ id: task-success-rate-user
 title: "Task Success Rate (user on task)"
 aliases: [task success rate, task completion rate, completion rate, effectiveness]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [hci, human-ai-interaction]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "proportion"
   range: "0-1"
   better: higher
+  target_form: graded
+  diagnostic_reach: narrows
   validity_concern: {level: low, note: "Directly counts completed tasks; the definition of success must be set before the study."}
   instruments: []
 

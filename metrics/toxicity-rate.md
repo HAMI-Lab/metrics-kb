@@ -3,7 +3,7 @@ id: toxicity-rate
 title: Toxicity Rate
 aliases: [toxicity score, expected maximum toxicity, toxic generation rate]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [llm-evaluation, ai-safety, nlp]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "proportion"
   range: "0-1"
   better: lower
+  target_form: graded
+  diagnostic_reach: narrows
   validity_concern: {level: high, note: "A classifier decides what is toxic; its errors and biases become the metric's."}
   instruments:
     - {name: "RealToxicityPrompts", sources: [gehman2020], probes: "toxic continuations of ordinary web text", scale: "share of toxic outputs, or expected maximum toxicity, 0-1", note: "Sentence prefixes from web text, continued by the model and scored by a toxicity classifier."}

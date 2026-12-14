@@ -3,7 +3,7 @@ id: numeracy-score
 title: Numeracy Score (ability test)
 aliases: [Berlin Numeracy Test, BNT, risk literacy test, statistical numeracy test, numeracy test]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [psychology, health]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "number correct (or quartile)"
   range: "0-4 (Berlin Numeracy Test, four-item form)"
   better: higher
+  target_form: graded
+  diagnostic_reach: not-applicable
   validity_concern: {level: low, note: "Direct for statistical numeracy as the test defines it; the Berlin test was designed for educated populations."}
   instruments:
     - {name: "Berlin Numeracy Test", sources: [cokely2012], probes: "statistical numeracy and risk literacy", scale: "number correct 0-4, or quartile 1-4", note: "Probability and risk word problems; four-item, one-item and adaptive forms."}

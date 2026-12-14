@@ -3,7 +3,7 @@ id: elo-rating
 title: "Elo Rating (pairwise comparison)"
 aliases: [Elo, Arena score, Bradley-Terry rating, Chatbot Arena rating]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [llm-evaluation]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "rating points"
   range: "unbounded; only differences matter"
   better: higher
+  target_form: graded
+  diagnostic_reach: signals
   validity_concern: {level: high, note: "Reflects the preferences of the people who vote on the prompts they choose; differences between close ratings are within noise."}
   instruments:
     - {name: "Chatbot Arena", kind: content, sources: [chiang2024], probes: "preferences of platform users on their own prompts", scale: "Bradley-Terry ratings on an Elo-like scale, with confidence intervals", note: "Users chat with two anonymous models and vote for the better answer."}

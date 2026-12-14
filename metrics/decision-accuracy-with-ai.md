@@ -3,7 +3,7 @@ id: decision-accuracy-with-ai
 title: Decision Accuracy with AI Assistance
 aliases: [human-AI team accuracy, assisted decision accuracy, diagnostic accuracy with AI]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [human-ai-interaction, xai, healthcare]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "proportion"
   range: "0-1"
   better: higher
+  target_form: graded
+  diagnostic_reach: narrows
   validity_concern: {level: moderate, note: "Depends on the ground truth and on how representative the cases and the advice quality are."}
   instruments: []
 

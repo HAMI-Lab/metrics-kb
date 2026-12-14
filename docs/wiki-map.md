@@ -22,7 +22,7 @@ graph LR
   R -- typically fed by --> D
 ```
 
-Counts: 70 constructs, 51 metrics, 8 routes, 7 methods, 65 instrument entries.
+Counts: 77 constructs, 51 metrics, 8 routes, 7 methods, 65 instrument entries.
 
 ## 1. Constructs and their metrics, by root
 
@@ -43,6 +43,10 @@ The construct DAG with the metrics attached to each construct. A construct with 
     - [Consistency across runs](../constructs/run-consistency.md) — [pass^k](../metrics/pass-hat-k.md)
     - [Explanation performance](../constructs/explanation-performance.md)
       - [Explanation performance: faithfulness](../constructs/explanation-faithfulness.md) — [Area Over the Perturbation Curve (AOPC)](../metrics/aopc.md)
+    - [Functional suitability](../constructs/functional-suitability.md)
+      - [Data integrity](../constructs/data-integrity.md)
+      - [Functional suitability: completeness](../constructs/functional-completeness.md)
+      - [Functional suitability: feature correctness](../constructs/feature-correctness.md)
     - [Generation performance](../constructs/generation-performance.md)
       - [Generation performance: content adequacy](../constructs/content-adequacy.md) — [Learned Reference-Based Score](../metrics/learned-reference-score.md), [Recall-Oriented Understudy for Gisting Evaluation (ROUGE)](../metrics/rouge.md)
       - [Generation performance: factuality](../constructs/factuality.md) — [Factual Precision in Atomicity Score (FActScore)](../metrics/factscore.md)
@@ -61,6 +65,9 @@ The construct DAG with the metrics attached to each construct. A construct with 
         - [Generation performance: groundedness](../constructs/groundedness.md) — [Answer Faithfulness](../metrics/answer-faithfulness.md)
     - [Recommendation performance](../constructs/recommendation-performance.md)
       - [Recommendation performance: rating prediction accuracy](../constructs/rating-prediction-accuracy.md) — [Root Mean Squared Error (RMSE)](../metrics/root-mean-squared-error.md)
+    - [Reliability](../constructs/reliability.md)
+      - [Data integrity](../constructs/data-integrity.md)
+      - [Reliability: fault tolerance and recovery](../constructs/fault-tolerance.md)
     - [Retrieval performance](../constructs/retrieval-performance.md)
       - [Retrieval effectiveness](../constructs/retrieval-effectiveness.md)
         - [Retrieval effectiveness: relevance](../constructs/relevance.md) — [Normalized Discounted Cumulative Gain (nDCG)](../metrics/ndcg.md)
@@ -83,6 +90,7 @@ The construct DAG with the metrics attached to each construct. A construct with 
 
 - [Task characteristics](../constructs/task-characteristics.md)
   - [Explanation understanding](../constructs/explanation-understanding.md) — [Forward-Prediction Accuracy](../metrics/forward-prediction-accuracy.md)
+  - [Interaction breakdowns](../constructs/interaction-breakdowns.md)
   - [Reliance on AI](../constructs/reliance.md)
     - [Reliance on AI: appropriateness](../constructs/appropriate-reliance.md) — [Over-reliance Rate](../metrics/over-reliance-rate.md), [Under-reliance Rate](../metrics/under-reliance-rate.md)
   - [Sustained use](../constructs/sustained-use.md)

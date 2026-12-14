@@ -3,7 +3,7 @@ id: grounding-accuracy
 title: Grounding Accuracy
 aliases: [click accuracy, GUI grounding accuracy, ScreenSpot accuracy]
 page_type: metric
-template_version: "0.4"
+template_version: "0.5"
 fields: [agents, human-ai-interaction]
 
 status: ai-draft
@@ -29,6 +29,8 @@ operationalization:
   unit: "proportion"
   range: "0-1"
   better: higher
+  target_form: graded
+  diagnostic_reach: narrows
   validity_concern: {level: low, note: "Direct for hitting the annotated target."}
   instruments:
     - {name: "ScreenSpot", kind: content, sources: [cheng2024], probes: "locating interface elements from instructions on mobile, desktop and web screens", scale: "proportion, 0-1", note: "Screenshots with instructions and the bounding box of the target element."}

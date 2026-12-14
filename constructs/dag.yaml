@@ -59,6 +59,18 @@ explanation-faithfulness:
   title: "Explanation performance: faithfulness"
   broader: [explanation-performance]
 
+functional-suitability:
+  title: Functional suitability
+  broader: [system-performance]
+
+functional-completeness:
+  title: "Functional suitability: completeness"
+  broader: [functional-suitability]
+
+feature-correctness:
+  title: "Functional suitability: feature correctness"
+  broader: [functional-suitability]
+
 generation-performance:
   title: Generation performance
   broader: [system-performance]
@@ -110,6 +122,18 @@ recommendation-performance:
 rating-prediction-accuracy:
   title: "Recommendation performance: rating prediction accuracy"
   broader: [recommendation-performance]
+
+reliability:
+  title: Reliability
+  broader: [system-performance]
+
+data-integrity:
+  title: Data integrity
+  broader: [functional-suitability, reliability]
+
+fault-tolerance:
+  title: "Reliability: fault tolerance and recovery"
+  broader: [reliability]
 
 retrieval-performance:
   title: Retrieval performance
@@ -185,6 +209,10 @@ task-characteristics:
 
 explanation-understanding:
   title: Explanation understanding
+  broader: [task-characteristics]
+
+interaction-breakdowns:
+  title: Interaction breakdowns
   broader: [task-characteristics]
 
 reliance:

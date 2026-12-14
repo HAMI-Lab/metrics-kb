@@ -124,6 +124,9 @@ def check_metric(mid, page, metrics, constructs, strategies):
                 warnings.append(f"{n}: instrument source '{k}' is not in front matter sources")
     if instruments and re.search(r"^### 2\.6 Instruments\s*\n+None listed\.", body, re.M):
         err("instruments are listed in front matter but section 2.6 says 'None listed.'")
+    for key in ("target_form", "diagnostic_reach"):  # D38
+        if o.get(key) not in VOCAB[key]:
+            err(f"operationalization.{key}: '{o.get(key)}' not in vocabulary")
     vc = o.get("validity_concern") or {}
     if vc.get("level") not in VOCAB["validity_concern"]:
         err(f"bad validity_concern.level '{vc.get('level')}'")
