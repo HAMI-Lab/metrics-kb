@@ -167,6 +167,8 @@ def apply_renames(dag, snap):
             for path in sorted((ROOT / folder).glob("*.md")):
                 text = path.read_text()
                 fixed = text.replace(f"]({prefix}{old}.md)", f"]({prefix}{new}.md)")
+                if folder == "constructs":
+                    fixed = re.sub(rf"\b(target|from): {re.escape(old)}\b", rf"\1: {new}", fixed)
                 if fixed != text:
                     path.write_text(fixed)
                     msgs.append(f"updated links in {folder}/{path.name}")

@@ -81,6 +81,18 @@ cost_level:         # effort to obtain one usable measurement for one condition
   medium: Needs participants or annotators, but with a short standard procedure.
   high: Needs special equipment, expertise, long studies, or many participants.
 
+construct_relation:  # typed relations between constructs besides the broader/narrower hierarchy (D37)
+  influences: "Changing this construct is expected to change the target, in the direction given by sign. Written on the page of the construct that does the influencing."
+  enables: "This construct is a precondition for the target: necessary for it, not sufficient."
+  moderates: "This construct changes the strength or direction of the link from 'from' to the target, e.g. a user ability that changes how much a system property helps."
+  trades-off-with: "Improving one of the two tends to cost the other. Symmetric: write it on one page only."
+
+relation_sign:  # direction of an influences relation, stated for more of the influencing construct
+  positive: More of this construct, more of the target.
+  negative: More of this construct, less of the target.
+  non-monotonic: The direction changes over the range, e.g. too little and too much are both bad.
+  unknown: An effect is expected but its direction is not known.
+
 evidence_strength:  # used for links from metrics to sustained use and usability (construct pages), and to an app's business objectives
   causal: Controlled experiments show that moving this metric moves the outcome.
   correlational: Observed association, with no causal identification.

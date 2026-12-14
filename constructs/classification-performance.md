@@ -3,10 +3,11 @@ id: classification-performance
 title: Classification performance
 aliases: [classifier performance]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [machine-learning]
 
 broader: [system-performance]
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -25,12 +26,19 @@ The performance of a classifier, whether a step inside a larger system or a syst
 ## 2. Boundaries
 Judged on reference labels; whether users act better on its outputs is a task characteristic. A classifier chooses from one label set shared by all items. When each item brings its own options, as in a multiple-choice test, it is [closed-answer performance](closed-answer-performance.md).
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 Accuracy so far; efficiency (latency, cost per item) and calibration of its confidence scores are candidates.
 <!-- generated:narrower:start -->
 - [Classification performance: accuracy](classification-accuracy.md)
 - [Classification performance: calibration](calibration.md)
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+_None recorded yet._
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 Metrics attach to narrower constructs.

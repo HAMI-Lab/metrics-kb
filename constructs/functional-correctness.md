@@ -3,10 +3,11 @@ id: functional-correctness
 title: "Generation performance: functional correctness"
 aliases: [execution correctness, verifiable correctness]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [llm-evaluation, software-engineering]
 
 broader: [generation-performance]
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -28,10 +29,17 @@ A generated program is functionally correct when it behaves as specified, which 
 - Correctness is only as good as the tests: tests that miss cases accept wrong programs.
 - When an agent does a whole multi-step task, completion is a system property: [autonomous task completion](autonomous-task-completion.md).
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 <!-- generated:narrower:start -->
 _None yet._
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+_None recorded yet._
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 pass@k is the standard metric. At small k it describes how often a single sample is right; at large k it describes what the model can solve at all if every sample is checked [yue2025].

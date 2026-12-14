@@ -3,10 +3,11 @@ id: system-characteristics
 title: System characteristics
 aliases: [system properties, component characteristics, machine characteristics]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [information-retrieval, machine-learning, software-engineering]
 
 broader: []
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -29,12 +30,19 @@ What scope still changes is what a number can show. Errors that accumulate betwe
 
 Unlike [task characteristics](task-characteristics.md), system characteristics do not need a user pursuing a goal. Unlike [user characteristics](user-characteristics.md), they are designed, not sampled (D24).
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 [System performance](system-performance.md) covers how well the system does its job; [resource cost](resource-cost.md) sits beside it. Effects of system characteristics on task characteristics, such as faster responses shortening tasks, are recorded as relations between constructs, not as narrower constructs.
 <!-- generated:narrower:start -->
 - [Resource cost](resource-cost.md)
 - [System performance](system-performance.md)
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+_None recorded yet._
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 Metrics attach to narrower constructs. Metrics of small parts are usually the cheapest to compute and the furthest from what users experience.

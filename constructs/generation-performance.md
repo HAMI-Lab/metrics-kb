@@ -3,10 +3,11 @@ id: generation-performance
 title: Generation performance
 aliases: [text generation quality, generation quality]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [nlp, llm-evaluation]
 
 broader: [system-performance]
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -25,7 +26,9 @@ Properties of text (or other content) produced by a generative model or system, 
 ## 2. Boundaries
 It judges the generated content itself. The end-to-end quality of what the whole system delivers is [output quality](output-quality.md); what users achieve with it is [task effectiveness](task-effectiveness.md).
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 The narrower constructs cover different questions about generated output: does it carry the right content, is it true, is it supported by the given sources, and, for code, does it run correctly. Short answers checked against a key are a separate type, [closed-answer performance](closed-answer-performance.md) (D23).
 <!-- generated:narrower:start -->
 - [Generation performance: content adequacy](content-adequacy.md)
@@ -34,6 +37,11 @@ The narrower constructs cover different questions about generated output: does i
 - [Generation performance: groundedness](groundedness.md)
 - [Generation performance: instruction following](instruction-following.md)
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+_None recorded yet._
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 <!-- generated:metrics:start -->

@@ -3,10 +3,11 @@ id: task-efficiency
 title: Task efficiency
 aliases: [resource efficiency]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [hci]
 
 broader: [task-performance, usability]
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -25,11 +26,19 @@ The resources used in relation to the results achieved [iso9241-11]. Resources i
 ## 2. Boundaries
 Efficiency is only meaningful at a given level of [task effectiveness](task-effectiveness.md): a quick but failed task is not efficient. Time is the most common resource measured, but not the only one [hornbaek2006].
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 The person's effort is split out as [mental workload](mental-workload.md). The system's speed ([system responsiveness](responsiveness.md)) is a system characteristic, not a narrower construct here; how much waiting adds to task time is an empirical link, recorded on metric pages.
 <!-- generated:narrower:start -->
 - [Mental workload](mental-workload.md)
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+- **Influenced by** [Generation performance: instruction following](instruction-following.md) (+, none): Hypothesis: outputs that follow the request need fewer retries and corrections (further reference needed).
+- **Influenced by** [Transcription performance: accuracy](transcription-accuracy.md) (+, none): Hypothesis: fewer recognition errors mean less correction by the user (further reference needed).
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 Time-based metrics are cheap but ignore effort; pair them with a workload measure when effort matters.

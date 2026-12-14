@@ -3,10 +3,11 @@ id: autonomous-task-efficiency
 title: Autonomous task efficiency
 aliases: [agent efficiency, action efficiency]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [llm-evaluation, agents]
 
 broader: [system-performance]
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -25,10 +26,17 @@ The resources an autonomous system, such as an agent, spends to complete a task 
 ## 2. Boundaries
 Not [autonomous task completion](autonomous-task-completion.md), which asks whether the task gets done. Not [resource cost](resource-cost.md), which counts money or compute. The task-level counterpart, a person's efficiency with the system, is [task efficiency](task-efficiency.md).
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 <!-- generated:narrower:start -->
 _None yet._
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+_None recorded yet._
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 Metrics compare the system's actions or time with a baseline.

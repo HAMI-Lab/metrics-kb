@@ -3,10 +3,11 @@ id: content-adequacy
 title: "Generation performance: content adequacy"
 aliases: [adequacy, content coverage, similarity to reference, overlap with reference]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [nlp]
 
 broader: [generation-performance]
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -27,10 +28,17 @@ The extent to which generated text carries the content that a good output for th
 - Adequacy is not [factuality](factuality.md): a summary can cover the right points and still state something false. A correct output worded differently from the reference also scores low on overlap [chang2024].
 - When there is one checkable answer, use [answer correctness](answer-correctness.md) instead.
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 <!-- generated:narrower:start -->
 _None yet._
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+_None recorded yet._
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 ROUGE and BLEU count n-gram overlap; embedding-based scores such as BERTScore compare meaning. All estimate adequacy through references.

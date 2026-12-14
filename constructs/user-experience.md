@@ -3,10 +3,12 @@ id: user-experience
 title: User experience
 aliases: [UX]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [hci]
 
 broader: [task-characteristics]
+relations:
+  - {type: influences, target: sustained-use, sign: positive, evidence: none, note: "Hypothesis: pleasant and stimulating products are chosen again (further reference needed)."}
 
 status: ai-draft
 last_reviewed: null
@@ -25,12 +27,19 @@ The person's perceptions and responses from using a system, beyond whether it is
 ## 2. Boundaries
 Overlaps with [usability](usability.md), especially perceived usability; user experience questionnaires usually include pragmatic (usability-like) scales next to hedonic ones [laugwitz2008]. It needs a user and a system together, so it is a task characteristic.
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 Emotional response and aesthetic pleasure are narrower aspects; others (stimulation, novelty) are covered by UEQ scales without their own pages.
 <!-- generated:narrower:start -->
 - [User experience: emotional response](emotional-response.md)
 - [User experience: visualization aesthetics](visualization-aesthetics.md)
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+- **Influences** [Sustained use](sustained-use.md) (+, none): Hypothesis: pleasant and stimulating products are chosen again (further reference needed).
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 <!-- generated:metrics:start -->

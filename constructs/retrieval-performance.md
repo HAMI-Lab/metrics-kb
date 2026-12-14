@@ -3,10 +3,11 @@ id: retrieval-performance
 title: Retrieval performance
 aliases: [search system performance]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [information-retrieval]
 
 broader: [system-performance]
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -25,12 +26,19 @@ The performance of a search or retrieval system as a system: the quality of what
 ## 2. Boundaries
 It is a system characteristic: measured on the retrieval part of a system, or on a retrieval system on its own, with test collections and telemetry, not with a person pursuing a goal; that is [task performance](task-performance.md).
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 Effectiveness and efficiency often trade off: more elaborate ranking can return better results more slowly.
 <!-- generated:narrower:start -->
 - [Retrieval effectiveness](retrieval-effectiveness.md)
 - [Retrieval efficiency](retrieval-efficiency.md)
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+_None recorded yet._
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 Metrics attach to the two narrower constructs.

@@ -3,10 +3,11 @@ id: closed-answer-performance
 title: Closed-answer performance
 aliases: [question answering performance, short-answer performance]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [nlp, llm-evaluation]
 
 broader: [system-performance]
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -27,11 +28,18 @@ The performance of a component that takes a question and returns one answer that
 - Not [open-ended generation](generation-performance.md). There, many different outputs can be good, and judging them needs a reference, a judge or a check that runs.
 - What a question set probes (knowledge, reasoning, math) is not a narrower construct. It depends on which questions are asked, so it belongs to the test data, which is named in prose (D19, D23).
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 Correctness so far. Calibration of the stated confidence is a candidate, sharing a parent with [classification calibration](calibration.md).
 <!-- generated:narrower:start -->
 - [Closed-answer performance: answer correctness](answer-correctness.md)
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+_None recorded yet._
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 Metrics attach to narrower constructs.

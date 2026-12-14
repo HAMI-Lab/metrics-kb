@@ -3,10 +3,11 @@ id: answer-correctness
 title: "Closed-answer performance: answer correctness"
 aliases: [exact-match correctness, answer accuracy]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [nlp, llm-evaluation]
 
 broader: [closed-answer-performance]
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -27,10 +28,17 @@ An answer is correct when it equals the key after the stated normalization, such
 - It differs from [functional correctness](functional-correctness.md), where the output is a program and running it decides correctness.
 - A correct answer phrased differently from the key can be scored wrong. That is a weakness of the check, not of the construct.
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 <!-- generated:narrower:start -->
 _None yet._
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+_None recorded yet._
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 Accuracy (exact match) gives no partial credit. Token-overlap F1 gives partial credit for answers that share words with the key. pass@k counts a problem as solved if any of k sampled answers is right.

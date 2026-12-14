@@ -3,10 +3,11 @@ id: retrieval-efficiency
 title: Retrieval efficiency
 aliases: [search efficiency, retrieval cost]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [information-retrieval]
 
 broader: [retrieval-performance]
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -25,11 +26,18 @@ How much time, compute, memory, and storage a retrieval system spends to answer 
 ## 2. Boundaries
 These are the system's resources, not the user's ([task efficiency](task-efficiency.md)). [System responsiveness](responsiveness.md) is the user-facing speed of any system; query latency is where the two meet.
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 
 <!-- generated:narrower:start -->
 _None yet._
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+_None recorded yet._
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 Gap: no metric page yet. Candidates: query latency, queries per second, index size, cost per query.

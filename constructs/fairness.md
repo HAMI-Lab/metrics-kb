@@ -3,10 +3,11 @@ id: fairness
 title: "Output quality: fairness"
 aliases: [group fairness, bias]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [machine-learning, llm-evaluation]
 
 broader: [output-quality]
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -25,10 +26,17 @@ The extent to which a system's decisions or output quality are similar across gr
 ## 2. Boundaries
 There are several fairness criteria, and they can conflict; each metric picks one. Fairness is itself a contested construct, which is a reason to state the criterion explicitly [jacobs2021].
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 <!-- generated:narrower:start -->
 _None yet._
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+_None recorded yet._
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 Group-difference metrics such as demographic parity difference compare one quantity across groups.

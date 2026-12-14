@@ -3,10 +3,12 @@ id: task-effectiveness
 title: Task effectiveness
 aliases: [task effectiveness]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [hci]
 
 broader: [task-performance, usability]
+relations:
+  - {type: influences, target: sustained-use, sign: positive, evidence: none, note: "Hypothesis: people keep using tools with which they get their tasks done (further reference needed)."}
 
 status: ai-draft
 last_reviewed: null
@@ -25,12 +27,23 @@ Here a *task* is the combined setting in which a user uses a system to achieve a
 ## 2. Boundaries
 It judges the *outcome* of the user and system together, unlike [output quality](output-quality.md), which judges what the system produces by itself. It ignores the effort spent, which is [task efficiency](task-efficiency.md).
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 Narrower constructs are field-specific forms of outcome quality, such as how relevant search results are to the user's own task.
 <!-- generated:narrower:start -->
 - [Task effectiveness: decision correctness](decision-correctness.md)
 - [Task effectiveness: situational relevance](situational-relevance.md)
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+- **Influences** [Sustained use](sustained-use.md) (+, none): Hypothesis: people keep using tools with which they get their tasks done (further reference needed).
+- **Influenced by** [Output quality](output-quality.md) (+, none): Hypothesis: better outputs give people better material to finish their tasks with, if they can tell good outputs from bad (further reference needed).
+- **Influenced by** [Retrieval effectiveness](retrieval-effectiveness.md) (+, correlational): Large gains in batch retrieval effectiveness did not always improve users' task performance; the link is weaker than often assumed.
+- **Moderated by** [Literacy: information literacy](information-literacy.md), on the link from [Retrieval effectiveness](retrieval-effectiveness.md) to here (none): Hypothesis: skilled searchers can make up for weaker rankings by reformulating queries and judging sources (further reference needed).
+- **Moderated by** [Literacy: visualization literacy](visualization-literacy.md), on the link from [Output quality](output-quality.md) to here (none): Hypothesis: for visual outputs, readers with low visualization literacy may gain less from better charts (further reference needed).
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 Gap: there is no general task-success-rate page yet, although task success is the most common effectiveness metric in usability studies.

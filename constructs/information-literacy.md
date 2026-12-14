@@ -3,10 +3,12 @@ id: information-literacy
 title: "Literacy: information literacy"
 aliases: [information competence]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [information-science]
 
 broader: [literacy]
+relations:
+  - {type: moderates, target: task-effectiveness, from: retrieval-effectiveness, evidence: none, note: "Hypothesis: skilled searchers can make up for weaker rankings by reformulating queries and judging sources (further reference needed)."}
 
 status: ai-draft
 last_reviewed: null
@@ -25,10 +27,17 @@ The abilities involved in finding information, judging its credibility and relev
 ## 2. Boundaries
 Narrower than general literacy; overlaps with judging [trustworthiness](trustworthiness.md) of sources, which is here a skill of the person rather than a property of the information.
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 <!-- generated:narrower:start -->
 _None yet._
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+- **Moderates** the link from [Retrieval effectiveness](retrieval-effectiveness.md) to [Task effectiveness](task-effectiveness.md) (none): Hypothesis: skilled searchers can make up for weaker rankings by reformulating queries and judging sources (further reference needed).
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 Gap: no metric page yet. Candidates: standardized information literacy tests and performance on search-and-evaluate tasks.

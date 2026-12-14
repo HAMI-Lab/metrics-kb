@@ -3,10 +3,12 @@ id: explanation-understanding
 title: Explanation understanding
 aliases: [explanation comprehension, mental model of the AI]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [xai, hci]
 
 broader: [task-characteristics]
+relations:
+  - {type: influences, target: appropriate-reliance, sign: positive, evidence: none, note: "Hypothesis: people who can predict when the model errs can reject its wrong advice (further reference needed)."}
 
 status: ai-draft
 last_reviewed: null
@@ -25,10 +27,18 @@ The accuracy of a person's understanding of a model, shown for example by whethe
 ## 2. Boundaries
 Differs from [explanation faithfulness](explanation-faithfulness.md), which is judged without people. Self-reported understanding and satisfaction with explanations are related but subjective [kim2024].
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 <!-- generated:narrower:start -->
 _None yet._
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+- **Influences** [Reliance on AI: appropriateness](appropriate-reliance.md) (+, none): Hypothesis: people who can predict when the model errs can reject its wrong advice (further reference needed).
+- **Enabled by** [Explanation performance: faithfulness](explanation-faithfulness.md) (none): Hypothesis: an explanation that misstates what the model relies on can only teach a wrong picture of the model (further reference needed).
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 <!-- generated:metrics:start -->

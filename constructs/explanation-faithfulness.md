@@ -3,10 +3,12 @@ id: explanation-faithfulness
 title: "Explanation performance: faithfulness"
 aliases: [fidelity]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [xai]
 
 broader: [explanation-performance]
+relations:
+  - {type: enables, target: explanation-understanding, evidence: none, note: "Hypothesis: an explanation that misstates what the model relies on can only teach a wrong picture of the model (further reference needed)."}
 
 status: ai-draft
 last_reviewed: null
@@ -25,10 +27,17 @@ An explanation is faithful when the features it marks as important are the ones 
 ## 2. Boundaries
 Faithful explanations may still be hard for people to understand, and plausible-looking explanations may be unfaithful.
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 <!-- generated:narrower:start -->
 _None yet._
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+- **Enables** [Explanation understanding](explanation-understanding.md) (none): Hypothesis: an explanation that misstates what the model relies on can only teach a wrong picture of the model (further reference needed).
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 <!-- generated:metrics:start -->

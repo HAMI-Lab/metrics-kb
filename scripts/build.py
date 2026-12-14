@@ -61,10 +61,62 @@ def bullets(lines, empty):
     return "\n".join(f"- {line}" for line in lines) if lines else empty
 
 
-def render_construct_page(cid, c, constructs, metrics, children, by):
+SIGN = {"positive": "+", "negative": "−", "non-monotonic": "non-monotonic", "unknown": "direction unknown"}
+
+
+def all_relations(constructs):
+    """Every typed relation (D37) as (source id, relation dict), in page order."""
+    out = []
+    for cid in sorted(constructs):
+        for r in (constructs[cid]["fm"] or {}).get("relations") or []:
+            if isinstance(r, dict) and r.get("target") in constructs:
+                out.append((cid, r))
+    return out
+
+
+def relation_lines(cid, constructs, rels):
+    L = lambda x: f"[{title_of(constructs, x)}]({x}.md)"
+
+    def tag(r):
+        bits = ([SIGN.get(r.get("sign"), r.get("sign"))] if r.get("type") == "influences" else []) + [str(r.get("evidence"))]
+        return "(" + ", ".join(b for b in bits if b) + ")"
+
+    def note(r, cite):
+        n = str(r.get("note") or "").strip()
+        if cite and r.get("sources"):
+            n += " [" + "; ".join(r["sources"]) + "]"
+        return (": " + n) if n else ""
+
+    lines = []
+    for src, r in rels:
+        t, tgt, frm = r.get("type"), r.get("target"), r.get("from")
+        if src == cid:
+            if t == "moderates":
+                lines.append(f"**Moderates** the link from {L(frm)} to {L(tgt)} {tag(r)}{note(r, True)}")
+            elif t == "trades-off-with":
+                lines.append(f"**Trades off with** {L(tgt)} {tag(r)}{note(r, True)}")
+            else:
+                lines.append(f"**{t.capitalize()}** {L(tgt)} {tag(r)}{note(r, True)}")
+        else:
+            if t == "moderates" and tgt == cid:
+                lines.append(f"**Moderated by** {L(src)}, on the link from {L(frm)} to here {tag(r)}{note(r, False)}")
+            elif t == "moderates" and frm == cid:
+                lines.append(f"**Moderated by** {L(src)}, on the link from here to {L(tgt)} {tag(r)}{note(r, False)}")
+            elif tgt == cid and t == "trades-off-with":
+                lines.append(f"**Trades off with** {L(src)} {tag(r)}{note(r, False)}")
+            elif tgt == cid:
+                inv = {"influences": "Influenced by", "enables": "Enabled by"}.get(t, t)
+                lines.append(f"**{inv}** {L(src)} {tag(r)}{note(r, False)}")
+    order = ["**Influences**", "**Influenced by**", "**Enables**", "**Enabled by**", "**Moderates**",
+             "**Moderated by**", "**Trades off with**"]
+    return sorted(lines, key=lambda s: next((i for i, o in enumerate(order) if s.startswith(o)), 99))
+
+
+def render_construct_page(cid, c, constructs, metrics, children, by, rels=()):
     text = c["text"]
     narrower = [f"[{title_of(constructs, k)}]({k}.md)" for k in children[cid]]
     text = replace_block(text, "narrower", bullets(narrower, "_None yet._"))
+    text = replace_block(text, "relations", bullets(relation_lines(cid, constructs, rels), "_None recorded yet._"))
     ms = sorted(by.get(cid, []), key=lambda x: title_of(metrics, x).lower())
     text = replace_block(text, "metrics", bullets(
         [f"[{title_of(metrics, m)}](../metrics/{m}.md)" for m in ms], "_No metric page yet._"))
@@ -144,7 +196,8 @@ def render_index(constructs, metrics, parents, children, roots, by):
            "`construct.measures` field of each metric page. Do not edit by hand. To change the structure, "
            "edit construct pages or `constructs/dag.yaml`, then run `python scripts/sync_constructs.py`.", "",
            "Rounded boxes are constructs; square boxes are metrics. Solid arrows point from a broader "
-           "construct to a narrower one; dotted arrows point from a construct to a metric that measures it.", "",
+           "construct to a narrower one; dotted arrows point from a construct to a metric that measures it. "
+           "Relations other than broader and narrower are drawn in a separate diagram below.", "",
            "```mermaid", "graph TD"]
     for cid in sorted(constructs):
         out.append(f'  {mermaid_id("c_", cid)}(["{title_of(constructs, cid)}"])')
@@ -172,6 +225,30 @@ def render_index(constructs, metrics, parents, children, roots, by):
 
     for r in roots:
         walk(r, 0, ())
+    rels = all_relations(constructs)
+    if rels:
+        out += ["", "## Other relations between constructs", "",
+                "Typed relations besides the hierarchy (D37), from the `relations` field of construct pages. "
+                "Solid arrows: influences, labelled with direction and evidence. Thick arrows: enables. "
+                "Lines ending in a circle: moderates (the label names the link's start). "
+                "Double-headed arrows: trades off with. Evidence `none` means a hypothesis.", "",
+                "```mermaid", "graph LR"]
+        used = sorted({x for s, r in rels for x in (s, r.get("target"), r.get("from")) if x in constructs})
+        for x in used:
+            out.append(f'  {mermaid_id("c_", x)}(["{title_of(constructs, x)}"])')
+        for s, r in rels:
+            a, b, t = mermaid_id("c_", s), mermaid_id("c_", r["target"]), r.get("type")
+            ev = r.get("evidence")
+            if t == "influences":
+                out.append(f'  {a} -->|"{SIGN.get(r.get("sign"), r.get("sign"))} {ev}"| {b}')
+            elif t == "enables":
+                out.append(f'  {a} ==>|"enables, {ev}"| {b}')
+            elif t == "moderates":
+                frm = title_of(constructs, r.get("from")) if r.get("from") in constructs else "?"
+                out.append(f'  {a} -.-o|"moderates the link from {frm}"| {b}')
+            elif t == "trades-off-with":
+                out.append(f'  {a} <-->|"trades off, {ev}"| {b}')
+        out += ["```"]
     empty = sorted([c for c in constructs if not by.get(c)], key=lambda x: title_of(constructs, x).lower())
     out += ["", "## Constructs with no metric yet", "",
             bullets([f"[{title_of(constructs, c)}]({c}.md)" for c in empty], "_None._"), ""]
@@ -197,6 +274,7 @@ def render_map(constructs, metrics, strategies, parents, children, roots, by):
            '  D["Methods<br/>(how data is gathered)"]',
            '  I["Instruments<br/>(objects of a metric)"]',
            "  C -- broader / narrower --> C",
+           "  C -. influences / enables / moderates / trades off .-> C",
            "  M -- measures --> C",
            "  M -- uses --> R",
            "  M -- uses --> D",
@@ -341,7 +419,7 @@ def render_all():
     by = measured_by(metrics)
     files = {}
     for cid, c in constructs.items():
-        files[c["path"]] = render_construct_page(cid, c, constructs, metrics, children, by)
+        files[c["path"]] = render_construct_page(cid, c, constructs, metrics, children, by, all_relations(constructs))
     for sid, s in strategies.items():
         files[s["path"]] = render_strategy_page(sid, s, metrics, strategies)
     for mid, m in metrics.items():

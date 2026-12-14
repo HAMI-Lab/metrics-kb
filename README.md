@@ -65,7 +65,18 @@ The roots also differ in **who controls the variable** (D24). Builders design an
 
 **Scope is not a root** (D36). A module is a system in its own right, and most systems are parts of larger systems: a retriever is a component of a question-answering app, which is one tool in an analyst's workflow. So the wiki has no separate component root; a model is evaluated under system characteristics whether it is a step inside an app or the whole app. The scope of a measurement is stated on the metric page and in the evaluation plan.
 
-The split between roots matters because **gains do not automatically carry over**: from a part to the whole, where errors pile up between parts, or from the system to its users. Effects that cross levels, such as faster responses shortening tasks, are recorded as empirical links on metric pages, not as edges in the DAG.
+The split between roots matters because **gains do not automatically carry over**: from a part to the whole, where errors pile up between parts, or from the system to its users. Effects that cross roots, such as faster responses improving usability, are recorded as typed relations between constructs (below).
+
+**Constructs are related in more ways than broader and narrower** (D37). The hierarchy says what is a kind or a part of what. Other relations say how constructs bear on each other, and each construct page lists them in section 3.2:
+
+| Relation | Meaning | Example |
+|---|---|---|
+| influences (+ or −) | Changing this construct is expected to change the other | responsiveness → usability (+) |
+| enables | This construct is a precondition for the other: necessary, not sufficient | calibration → appropriate reliance |
+| moderates | This construct changes the strength of a link between two others | numeracy moderates calibration → appropriate reliance |
+| trades off with | Improving one tends to cost the other | resource cost ↔ output quality |
+
+Each relation states its evidence on the same scale as everywhere else (causal, correlational, theoretical, none); a relation with no source is a hypothesis and says so. A relation is written once, on the page it starts from, and listed on both pages. The [construct DAG page](constructs/index.md) draws them in a separate diagram.
 
 ### 3. One metric page per computation per root
 A page describes one operationalization. Variants that differ only in a parameter (precision@k, macro vs micro averaging) stay on the same page, and uses of the same computation in different fields go in section 3.1 (D5). A page can measure several constructs, as long as they sit under the same root (D6, D20).
@@ -95,7 +106,7 @@ Keeping the layers apart matters because the same data can be scored in differen
 
 ### 5. What the wiki deliberately does not model
 - **Instrument details.** Instruments are listed and compared on metric pages (D25), but they get no pages of their own. The exact wording and layout of a questionnaire, or the code of an evaluation tool, stay with their authors and are cited.
-- **Individual studies.** There are no records per paper and no map of construct-to-construct relationships; evidence is cited on metric pages and in the evidence tables of the sustained use and usability construct pages (D22, D35).
+- **Individual studies.** There are no records per paper. Relations between constructs are stated as claims with their sources (D37), not built from per-study records; other evidence is cited on metric pages and in the evidence tables of the sustained use and usability construct pages (D22, D35).
 - **Complete catalogs and individual runs.** Metric pages list representative instruments, not every benchmark (D27). Records of individual evaluation runs, with their scores and settings, belong to result repositories such as [Every Eval Ever](https://github.com/evaleval/every_eval_ever) [batzner2026].
 
 ### 6. Validity: light on the page, deep in conversation

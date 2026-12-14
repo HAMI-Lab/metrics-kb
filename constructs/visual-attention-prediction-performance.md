@@ -3,10 +3,11 @@ id: visual-attention-prediction-performance
 title: Visual attention prediction performance
 aliases: [saliency prediction performance, attention map prediction performance, map prediction performance]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [visualization, computer-vision]
 
 broader: [system-performance]
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -25,10 +26,17 @@ Output type (D23): the output is an attention (saliency) map, a value for every 
 ## 2. Boundaries
 Not [grounding](grounding-performance.md), which outputs one location for one instruction. Not about geographic maps.
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 <!-- generated:narrower:start -->
 - [Visual attention prediction performance: accuracy](attention-prediction-accuracy.md)
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+_None recorded yet._
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 Metrics attach to narrower constructs.

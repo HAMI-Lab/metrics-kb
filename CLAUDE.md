@@ -16,6 +16,7 @@ Read `README.md` first. This file adds the rules for AI edits.
 - Every metric links to at least one construct (`construct.measures`) and one strategy (`operationalization.route`). If no construct fits, add one (in `constructs/dag.yaml` or a new page) and say so in chat.
 - Set `validity_concern` honestly. Use `high` when the number is a proxy that is easy to game or when judges (human or model) go unchecked.
 - Never edit between `<!-- generated:...:start -->` and `<!-- generated:...:end -->` markers, `constructs/index.md`, `schema/page-guide.md`, or `docs/wiki-map.md`; run `python scripts/build.py` instead.
+- State relations between constructs other than broader and narrower in the `relations` front matter of the page the relation starts from (D37): influences (with a sign), enables, moderates (with `from`), trades-off-with (on one page only). Give the evidence strength honestly; a relation no source supports has evidence `none` and a note "Hypothesis: ... (further reference needed)." Never edit the generated list in section 3.2.
 - Change the construct DAG through `scripts/sync_constructs.py` (after editing `constructs/dag.yaml` or a page's `broader`). If sync reports a conflict or a removal, ask a person; do not delete construct pages yourself.
 - Record schema changes, with reasons and alternatives, in `schema/DECISIONS.md`.
 - Use only values from `schema/vocabulary.yaml`. If none fits, use `other: <description>` and flag it.

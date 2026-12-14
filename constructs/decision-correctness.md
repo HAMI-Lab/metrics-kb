@@ -3,10 +3,11 @@ id: decision-correctness
 title: "Task effectiveness: decision correctness"
 aliases: [decision accuracy, human-AI team accuracy]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [hci, xai, healthcare]
 
 broader: [task-effectiveness]
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -25,10 +26,17 @@ The correctness of decisions made by a person who uses a system's advice or outp
 ## 2. Boundaries
 It judges the person and system together. The system's own accuracy on the same cases is a component property; the team can be better or worse than either alone [bansal2021].
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 <!-- generated:narrower:start -->
 _None yet._
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+_None recorded yet._
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 <!-- generated:metrics:start -->

@@ -3,10 +3,12 @@ id: transcription-accuracy
 title: "Transcription performance: accuracy"
 aliases: [recognition accuracy]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [speech-processing]
 
 broader: [transcription-performance]
+relations:
+  - {type: influences, target: task-efficiency, sign: positive, evidence: none, note: "Hypothesis: fewer recognition errors mean less correction by the user (further reference needed)."}
 
 status: ai-draft
 last_reviewed: null
@@ -25,10 +27,17 @@ The match between the output text and the reference transcript, counted in word 
 ## 2. Boundaries
 Errors are counted alike regardless of meaning: a dropped "not" costs as much as a dropped "um".
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 <!-- generated:narrower:start -->
 _None yet._
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+- **Influences** [Task efficiency](task-efficiency.md) (+, none): Hypothesis: fewer recognition errors mean less correction by the user (further reference needed).
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 Word error rate is the standard metric.

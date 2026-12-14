@@ -3,10 +3,11 @@ id: timeliness
 title: "Retrieval effectiveness: timeliness"
 aliases: [currency, recency, freshness]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [information-retrieval]
 
 broader: [relevance]
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -25,10 +26,17 @@ How up to date an item is relative to what the user needs. Currency is one of th
 ## 2. Boundaries
 An item can be topically relevant and still outdated. Timeliness depends on the need: news needs fresh items; history does not.
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 <!-- generated:narrower:start -->
 _None yet._
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+_None recorded yet._
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 Gap: no metric page yet. Candidates include the age of returned items and freshness-weighted relevance.

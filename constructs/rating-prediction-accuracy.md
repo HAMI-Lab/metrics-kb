@@ -3,10 +3,11 @@ id: rating-prediction-accuracy
 title: "Recommendation performance: rating prediction accuracy"
 aliases: [rating prediction error, numeric prediction accuracy]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [recommender-systems]
 
 broader: [recommendation-performance]
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -25,10 +26,17 @@ The distance between the ratings a recommender predicts and the ratings people g
 ## 2. Boundaries
 Being close on average does not mean ranking the right items first [cremonesi2010]. It says nothing about items people never rated.
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 <!-- generated:narrower:start -->
 _None yet._
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+_None recorded yet._
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 RMSE and mean absolute error are the usual metrics.

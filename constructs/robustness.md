@@ -3,10 +3,11 @@ id: robustness
 title: System robustness
 aliases: [stability under perturbation]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [machine-learning, llm-evaluation]
 
 broader: [system-performance]
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -25,10 +26,17 @@ The extent to which performance holds up under input changes such as typos, para
 ## 2. Boundaries
 Robustness is defined relative to a set of changes; a system robust to typos may not be robust to paraphrases. It differs from [consistency across runs](run-consistency.md), where the input is the same.
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 <!-- generated:narrower:start -->
 _None yet._
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+_None recorded yet._
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 Performance drop rate compares scores on original and changed inputs.

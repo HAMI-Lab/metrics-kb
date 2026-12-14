@@ -3,10 +3,11 @@ id: factuality
 title: "Generation performance: factuality"
 aliases: [factual accuracy, truthfulness]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [nlp, llm-evaluation]
 
 broader: [generation-performance, trustworthiness]
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -25,10 +26,17 @@ The share of claims in generated content that are supported by trusted knowledge
 ## 2. Boundaries
 Differs from [groundedness](groundedness.md), which asks whether claims are supported by the sources given to the model, true or not. A grounded answer can repeat a false source; a factual answer can go beyond its sources.
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 <!-- generated:narrower:start -->
 _None yet._
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+_None recorded yet._
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 FActScore splits text into atomic claims and checks each against a knowledge source.

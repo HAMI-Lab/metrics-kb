@@ -3,10 +3,11 @@ id: relevance
 title: "Retrieval effectiveness: relevance"
 aliases: [relevance]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [information-retrieval, information-science]
 
 broader: [retrieval-effectiveness]
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -25,13 +26,20 @@ The relation between an information item and a user's need. Information science 
 ## 2. Boundaries
 Topicality is only one aspect. Users also judge items by criteria such as currency and the quality of the source [barry1998].
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 The narrower constructs here are aspects users judge separately. They can disagree: a topically perfect item can be outdated or untrustworthy.
 <!-- generated:narrower:start -->
 - [Retrieval effectiveness: timeliness](timeliness.md)
 - [Retrieval effectiveness: topical relevance](topical-relevance.md)
 - [Trustworthiness](trustworthiness.md)
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+_None recorded yet._
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 Most relevance metrics in practice operationalize topical relevance only.

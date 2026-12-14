@@ -3,10 +3,11 @@ id: trustworthiness
 title: Trustworthiness
 aliases: [credibility, reliability of information]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [information-retrieval, human-ai-interaction]
 
 broader: [relevance, output-quality]
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -25,11 +26,18 @@ The degree to which information or an output can be relied on: true, supported b
 ## 2. Boundaries
 Trustworthiness is a property of the information or system. [Trust in the system](trust-in-system.md) is the user's attitude toward it, measured with questionnaires such as the [Trust Score](../metrics/trust-score.md); it shows how trustworthy people *perceive* the system to be, not how trustworthy it is. The two are kept in separate places in the DAG because the gap between them is what good design closes: trust that matches trustworthiness (appropriate reliance) [lee2004]. Source quality is one of the criteria users apply when judging relevance [barry1998].
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 <!-- generated:narrower:start -->
 - [Generation performance: factuality](factuality.md)
 - [Generation performance: groundedness](groundedness.md)
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+_None recorded yet._
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 Measured through its facets: metrics attach to factuality and groundedness. Candidates for other facets include source credibility ratings and calibration of confidence.

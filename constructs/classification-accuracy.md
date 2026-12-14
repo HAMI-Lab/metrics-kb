@@ -3,10 +3,11 @@ id: classification-accuracy
 title: "Classification performance: accuracy"
 aliases: [classification accuracy]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [machine-learning]
 
 broader: [classification-performance]
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -25,10 +26,17 @@ The agreement between the classes a system assigns and the true classes [manning
 ## 2. Boundaries
 It treats the reference labels as truth; if they are wrong, so is the measure.
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 <!-- generated:narrower:start -->
 _None yet._
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+_None recorded yet._
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 Precision and recall per class, and their combinations, are the usual metrics.

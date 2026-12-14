@@ -3,10 +3,11 @@ id: user-characteristics
 title: User characteristics
 aliases: [user properties, user traits]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [hci, human-ai-interaction]
 
 broader: []
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -25,11 +26,18 @@ What a person brings to any task: knowledge, skills, literacies, expertise, and 
 ## 2. Boundaries
 Unlike [task characteristics](task-characteristics.md), they are measured without the system under evaluation, typically with tests or questionnaires. Unlike [system characteristics](system-characteristics.md), they belong to the person.
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 <!-- generated:narrower:start -->
 - [Literacy](literacy.md)
 - [User background](user-background.md)
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+_None recorded yet._
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 Tests and standardized questionnaires. In evaluations these numbers usually describe who the participants are (to check the sample, or to see whether a system works better for some users than others). They become outcomes when a system aims to change them, for example by teaching.

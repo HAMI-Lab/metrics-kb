@@ -153,6 +153,51 @@ def check_construct(cid, page, constructs):
             errors.append(f"{n}: broader construct '{b}' has no page")
         if b == cid:
             errors.append(f"{n}: lists itself as broader")
+    # D37: typed relations besides the hierarchy.
+    seen = set()
+    for i, r in enumerate(fm.get("relations") or []):
+        where = f"relations[{i}]"
+        if not isinstance(r, dict):
+            errors.append(f"{n}: {where} must be a mapping")
+            continue
+        t, tgt = r.get("type"), r.get("target")
+        if t not in VOCAB["construct_relation"]:
+            errors.append(f"{n}: {where}: bad type '{t}'")
+        if tgt not in constructs:
+            errors.append(f"{n}: {where}: target '{tgt}' has no page")
+        if tgt == cid:
+            errors.append(f"{n}: {where}: points at itself")
+        if t == "influences":
+            if r.get("sign") not in VOCAB["relation_sign"]:
+                errors.append(f"{n}: {where}: influences needs a sign ({', '.join(VOCAB['relation_sign'])})")
+        elif "sign" in r:
+            errors.append(f"{n}: {where}: only influences takes a sign")
+        if t == "moderates":
+            if r.get("from") not in constructs:
+                errors.append(f"{n}: {where}: moderates needs 'from', the construct the moderated link starts at")
+        elif "from" in r:
+            errors.append(f"{n}: {where}: only moderates takes 'from'")
+        ev = r.get("evidence")
+        if ev not in VOCAB["evidence_strength"]:
+            errors.append(f"{n}: {where}: bad evidence '{ev}'")
+        note = str(r.get("note") or "")
+        if ev == "none" and not (note.startswith("Hypothesis:") and note.rstrip().endswith("(further reference needed).")):
+            errors.append(f"{n}: {where}: evidence 'none' needs a note starting 'Hypothesis:' and ending '(further reference needed).'")
+        if ev in ("causal", "correlational") and not r.get("sources"):
+            errors.append(f"{n}: {where}: {ev} evidence needs sources")
+        for k in r.get("sources") or []:
+            if k not in BIB:
+                errors.append(f"{n}: {where}: source '{k}' not in bibliography")
+            elif k not in (fm.get("sources") or []):
+                warnings.append(f"{n}: {where}: source '{k}' is not in front matter sources")
+        key = (t, tgt, r.get("from"))
+        if key in seen:
+            errors.append(f"{n}: {where}: duplicate relation")
+        seen.add(key)
+        if t == "trades-off-with" and tgt in constructs and any(
+                isinstance(x, dict) and x.get("type") == t and x.get("target") == cid
+                for x in (constructs[tgt]["fm"] or {}).get("relations") or []):
+            errors.append(f"{n}: {where}: the trade-off with '{tgt}' is also written on its page; keep one")
     check_citations(n, fm, body)
     check_links(page["path"], body)
 

@@ -3,10 +3,11 @@ id: transcription-performance
 title: Transcription performance
 aliases: [speech recognition performance, ASR performance, OCR performance]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [speech-processing]
 
 broader: [system-performance]
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -25,10 +26,17 @@ Output type (D23): the input is speech or an image of text, and the output is te
 ## 2. Boundaries
 Not [closed-answer performance](closed-answer-performance.md), where the answer is short and checked whole. Not [content adequacy](content-adequacy.md), where many outputs can be good.
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 <!-- generated:narrower:start -->
 - [Transcription performance: accuracy](transcription-accuracy.md)
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+_None recorded yet._
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 Metrics attach to narrower constructs.

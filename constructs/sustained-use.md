@@ -3,10 +3,11 @@ id: sustained-use
 title: Sustained use
 aliases: [sustained use over time, continued use, continuance, retention, long-term use]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [hci, information-systems]
 
 broader: [task-characteristics]
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -32,11 +33,24 @@ Teams often name sustained use as a business objective. Many metrics are expecte
 
 It sits under [task characteristics](task-characteristics.md) because it needs a user, the system and a goal together.
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 None yet.
 <!-- generated:narrower:start -->
 _None yet._
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+- **Influenced by** [Mental workload](mental-workload.md) (−, none): Hypothesis: a tool that is tiring to use is dropped when people have an alternative (further reference needed).
+- **Influenced by** [Usability: perceived usability](perceived-usability.md) (+, theoretical): Perceived ease of use leads to intention to use (Technology Acceptance Model); satisfaction leads to intention to continue (expectation-confirmation model). Links to logged continued use are rarely tested.
+- **Influenced by** [Reliance on AI](reliance.md) (+, none): Hypothesis: people keep using a system whose outputs they act on without checking everything (further reference needed).
+- **Influenced by** [Resource cost](resource-cost.md) (−, none): Hypothesis: a costly system is harder to offer at a price or scale that lets people keep using it (further reference needed).
+- **Influenced by** [System responsiveness](responsiveness.md) (+, causal): Online experiments in web search found that added latency reduced engagement; whether this carries over to AI assistants, where users expect slower answers, is untested.
+- **Influenced by** [Task effectiveness](task-effectiveness.md) (+, none): Hypothesis: people keep using tools with which they get their tasks done (further reference needed).
+- **Influenced by** [User experience](user-experience.md) (+, none): Hypothesis: pleasant and stimulating products are chosen again (further reference needed).
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 No metric page measures sustained use directly yet. Direct measures would be retention and churn rates, active users over time, and frequency and recency of use. They need longitudinal logs from a deployed system, take months, and arrive too late to guide early design. So teams use earlier signals and assume they predict continued use. Longitudinal studies are recommended but rare [naveed2024; gambetti2025].

@@ -3,10 +3,11 @@ id: user-background
 title: User background
 aliases: [participant background, participant characteristics]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [hci]
 
 broader: [user-characteristics]
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -25,12 +26,19 @@ Facts about a person that a study records by asking, rather than measuring with 
 ## 2. Boundaries
 Unlike [literacy](literacy.md), background is not an ability shown by right answers; it is what the person reports about themselves. It is used to describe a sample and to explain differences in outcomes (D24).
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 Demographics and education answer different questions: who the participants are, and what schooling they have had.
 <!-- generated:narrower:start -->
 - [Background: demographics](demographics.md)
 - [Background: education](educational-background.md)
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+_None recorded yet._
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 Metrics attach to narrower constructs.

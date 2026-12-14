@@ -14,6 +14,7 @@ graph LR
   D["Methods<br/>(how data is gathered)"]
   I["Instruments<br/>(objects of a metric)"]
   C -- broader / narrower --> C
+  C -. influences / enables / moderates / trades off .-> C
   M -- measures --> C
   M -- uses --> R
   M -- uses --> D

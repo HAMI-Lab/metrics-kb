@@ -3,10 +3,11 @@ id: explanation-performance
 title: Explanation performance
 aliases: [explanation quality (algorithmic)]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [xai]
 
 broader: [system-performance]
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -25,11 +26,18 @@ Properties of explanations (feature attributions, highlighted regions, rationale
 ## 2. Boundaries
 Whether people understand or benefit from the explanations is a task characteristic: [explanation understanding](explanation-understanding.md).
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 Faithfulness is the main narrower construct; others proposed in the literature include robustness of explanations and their compactness [nauta2023; pawlicki2024].
 <!-- generated:narrower:start -->
 - [Explanation performance: faithfulness](explanation-faithfulness.md)
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+_None recorded yet._
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 <!-- generated:metrics:start -->

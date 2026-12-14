@@ -3,10 +3,11 @@ id: visualization-aesthetics
 title: "User experience: visualization aesthetics"
 aliases: [aesthetic pleasure]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [visualization, hci]
 
 broader: [user-experience]
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -25,10 +26,17 @@ The aesthetic pleasure a person feels when looking at a visual representation [h
 ## 2. Boundaries
 Distinct from readability (whether a person can read it) and from correctness of what it shows; pretty charts can mislead.
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 <!-- generated:narrower:start -->
 _None yet._
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+_None recorded yet._
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 <!-- generated:metrics:start -->

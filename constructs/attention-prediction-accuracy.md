@@ -3,10 +3,11 @@ id: attention-prediction-accuracy
 title: "Visual attention prediction performance: accuracy"
 aliases: [attention prediction accuracy]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [visualization, computer-vision]
 
 broader: [visual-attention-prediction-performance]
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -25,10 +26,17 @@ The agreement between a predicted saliency map and fixations recorded from peopl
 ## 2. Boundaries
 Where people look is not what they understand or remember; fixations come from a particular task and viewing time [borkin2016].
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 <!-- generated:narrower:start -->
 _None yet._
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+_None recorded yet._
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 Several metrics exist and they rank models differently [bylinskii2019].

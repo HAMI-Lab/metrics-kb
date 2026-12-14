@@ -3,10 +3,11 @@ id: educational-background
 title: "Background: education"
 aliases: [education, educational attainment, education level]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [hci]
 
 broader: [user-background]
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -25,11 +26,18 @@ The highest level of formal education a person has completed, and optionally the
 ## 2. Boundaries
 Not the same as [literacy](literacy.md) or [numeracy](numeracy.md): education is a record of schooling, while literacies are abilities shown on tests. One does not stand in for the other.
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 None yet.
 <!-- generated:narrower:start -->
 _None yet._
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+_None recorded yet._
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 Recorded with one or two questions on a questionnaire.

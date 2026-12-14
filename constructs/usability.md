@@ -3,10 +3,11 @@ id: usability
 title: Usability
 aliases: [usability (ISO 9241-11), improved usability]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [hci]
 
 broader: [task-characteristics]
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -29,13 +30,20 @@ Usability is a property of the system *for given users, goals, and context*, not
 
 It is also distinct from [sustained use](sustained-use.md): a usable system can still be abandoned if it is not useful, and a hard-to-use system can stay in use when people have no alternative.
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 The ISO definition splits usability into effectiveness, efficiency, and satisfaction. Here the first two are [task effectiveness](task-effectiveness.md) and [task efficiency](task-efficiency.md), which also sit under [task performance](task-performance.md); and satisfaction appears as [perceived usability](perceived-usability.md). The parts correlate only modestly, so improving one does not guarantee the others [hornbaek2007; sauro2009].
 <!-- generated:narrower:start -->
 - [Task effectiveness](task-effectiveness.md)
 - [Task efficiency](task-efficiency.md)
 - [Usability: perceived usability](perceived-usability.md)
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+- **Influenced by** [System responsiveness](responsiveness.md) (+, causal): Added interactive latency changed how people explored data in a controlled visual analytics study.
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 No single metric covers usability. Pick at least one metric per narrower construct:

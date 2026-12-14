@@ -3,10 +3,11 @@ id: task-characteristics
 title: Task characteristics
 aliases: [user-system-goal setting]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [hci]
 
 broader: []
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -25,7 +26,9 @@ Here a *task* is the combined setting in which a user uses a system to achieve a
 ## 2. Boundaries
 Unlike [system characteristics](system-characteristics.md) and [user characteristics](user-characteristics.md), they cannot be observed without a user (or a stand-in for one) pursuing a goal with the system. This matches the ISO 9241-11 view that usability is defined for specified users, goals, and context of use [iso9241-11].
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 [Task performance](task-performance.md) covers outcomes and the resources spent on them. [Usability](usability.md) adds how the user experiences the task. Task effectiveness and task efficiency sit under both.
 <!-- generated:narrower:start -->
 - [Explanation understanding](explanation-understanding.md)
@@ -36,6 +39,11 @@ Unlike [system characteristics](system-characteristics.md) and [user characteris
 - [Usability](usability.md)
 - [User experience](user-experience.md)
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+_None recorded yet._
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 Metrics attach to narrower constructs.

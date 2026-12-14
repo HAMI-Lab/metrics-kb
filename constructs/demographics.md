@@ -3,10 +3,11 @@ id: demographics
 title: "Background: demographics"
 aliases: [demographic attributes, demographic profile]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [hci]
 
 broader: [user-background]
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -25,11 +26,18 @@ Attributes such as age, gender, first language and country, as the person report
 ## 2. Boundaries
 Not a capability: demographics describe a person, not what the person can do. Comparing a system's outputs across groups of people is [fairness](fairness.md), a system characteristic.
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 None yet.
 <!-- generated:narrower:start -->
 _None yet._
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+_None recorded yet._
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 Recorded with a few questions on a questionnaire.

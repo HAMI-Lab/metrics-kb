@@ -3,10 +3,11 @@ id: image-generation-performance
 title: Image generation performance
 aliases: [text-to-image performance]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [computer-vision, generative-ai]
 
 broader: [system-performance]
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -25,10 +26,17 @@ Output type (D23): the output is an image, usually generated from a text prompt.
 ## 2. Boundaries
 Not text [generation](generation-performance.md). What users achieve with the images is a task characteristic.
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 <!-- generated:narrower:start -->
 - [Image generation performance: text-image alignment](text-image-alignment.md)
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+_None recorded yet._
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 Metrics attach to narrower constructs.

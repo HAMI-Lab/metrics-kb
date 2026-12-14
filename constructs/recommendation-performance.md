@@ -3,10 +3,11 @@ id: recommendation-performance
 title: Recommendation performance
 aliases: [recommender performance, numeric prediction performance]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [recommender-systems]
 
 broader: [system-performance]
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -25,10 +26,17 @@ The performance of a recommender: given a person and a set of items, it predicts
 ## 2. Boundaries
 Ranking items for a person overlaps with [retrieval](retrieval-performance.md), and ranking metrics such as nDCG are used for both. Predicting ratings well does not guarantee good ranked lists [cremonesi2010]. Whether people like and use the recommendations is a task characteristic.
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 <!-- generated:narrower:start -->
 - [Recommendation performance: rating prediction accuracy](rating-prediction-accuracy.md)
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+_None recorded yet._
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 Metrics attach to narrower constructs.

@@ -3,10 +3,11 @@ id: literacy
 title: Literacy
 aliases: [competence, skills]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [hci, information-science, visualization, human-ai-interaction]
 
 broader: [user-characteristics]
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -25,7 +26,9 @@ The knowledge and skills that let a person understand and work with a kind of re
 ## 2. Boundaries
 Literacy belongs to the person and holds across systems. How well the same person does with a particular system is a [task characteristic](task-characteristics.md).
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 Each kind of literacy has its own definition and tests. They overlap (reading a chart in an AI system's answer draws on both), so a person can be strong in one and weak in another.
 <!-- generated:narrower:start -->
 - [Literacy: AI literacy](ai-literacy.md)
@@ -33,6 +36,11 @@ Each kind of literacy has its own definition and tests. They overlap (reading a 
 - [Literacy: numeracy](numeracy.md)
 - [Literacy: visualization literacy](visualization-literacy.md)
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+_None recorded yet._
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 Usually measured with literacy tests: fixed items with right answers, sometimes scored with item response theory.

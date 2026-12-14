@@ -3,10 +3,12 @@ id: tool-call-correctness
 title: "Tool-use performance: call correctness"
 aliases: [tool selection accuracy, argument accuracy]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [llm-evaluation, agents]
 
 broader: [tool-use-performance]
+relations:
+  - {type: enables, target: autonomous-task-completion, evidence: none, note: "Hypothesis: an agent acts through its tool calls, so wrong calls block or derail the task (further reference needed)."}
 
 status: ai-draft
 last_reviewed: null
@@ -25,10 +27,17 @@ The match between the tool calls an agent made and the calls a reference says it
 ## 2. Boundaries
 Correct calls can still fail to reach the goal (the plan was wrong), and wrong calls can sometimes reach it by another route.
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 <!-- generated:narrower:start -->
 _None yet._
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+- **Enables** [Autonomous task completion](autonomous-task-completion.md) (none): Hypothesis: an agent acts through its tool calls, so wrong calls block or derail the task (further reference needed).
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 <!-- generated:metrics:start -->

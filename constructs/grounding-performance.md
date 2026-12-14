@@ -3,10 +3,11 @@ id: grounding-performance
 title: Grounding performance
 aliases: [visual grounding performance, GUI grounding performance]
 page_type: construct
-template_version: "0.2"
+template_version: "0.3"
 fields: [agents, human-ai-interaction]
 
 broader: [system-performance]
+relations: []
 
 status: ai-draft
 last_reviewed: null
@@ -25,10 +26,17 @@ Output type (D23): the input is an image or screen plus an instruction, and the 
 ## 2. Boundaries
 Not [visual attention prediction](visual-attention-prediction-performance.md), which outputs a value for every location. Whether an agent then completes the task is [autonomous task completion](autonomous-task-completion.md).
 
-## 3. Narrower constructs
+## 3. Related constructs
+
+### 3.1 Narrower constructs
 <!-- generated:narrower:start -->
 - [Grounding performance: localization accuracy](grounding-accuracy.md)
 <!-- generated:narrower:end -->
+
+### 3.2 Other relations
+<!-- generated:relations:start -->
+_None recorded yet._
+<!-- generated:relations:end -->
 
 ## 4. Metrics
 Metrics attach to narrower constructs.
