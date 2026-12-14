@@ -103,7 +103,9 @@ sources: []                      # keys in references/bibliography.yaml
 
 ### 2.4 Computation
 <!-- Data selection, transformation, aggregation. The formula for the family, with its parameters (e.g. @k,
-     macro vs micro). Scoring rules specific to one instrument go in 2.6. -->
+     macro vs micro). Scoring rules specific to one instrument go in 2.6. Many formulas for one construct
+     (a library's measures) are variants here, grouped by what they check. Name libraries that compute the
+     formula under "**Implementations.**", with defaults that change the number; they are not instruments (D39). -->
 
 ### 2.5 Unit and scale
 <!-- Scale type (ratio / interval / ordinal) and direction for the family; the unit and range when every
@@ -117,7 +119,7 @@ sources: []                      # keys in references/bibliography.yaml
      List representative instruments, not all of them: the best-known, ones that show a distinct
      demand or answer format, and ones with known problems worth knowing (saturation, contamination).
      Point to an external catalog for the rest. Instruments are of three kinds (D30): content (items,
-     benchmarks), scorer (a learned metric, classifier or LLM judge) and suite (an aggregate over
+     benchmarks), scorer (a learned metric, classifier, LLM judge, or a rule set such as an accessibility checker, D39) and suite (an aggregate over
      benchmarks). For a suite, state in bold that the aggregate measures no single construct.
      List them in operationalization.instruments too.
      Write "None listed." when the computation in 2.4 is the whole operationalization. -->

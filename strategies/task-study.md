@@ -60,11 +60,14 @@ High per data point: recruiting, paying and running participants, and designing 
 <!-- generated:metrics:start -->
 - [Decision Accuracy with AI Assistance](../metrics/decision-accuracy-with-ai.md)
 - [Forward-Prediction Accuracy](../metrics/forward-prediction-accuracy.md)
+- [Insight Count (insight-based evaluation)](../metrics/insight-count.md)
 - [Over-reliance Rate](../metrics/over-reliance-rate.md)
 - [Precision (user on task)](../metrics/precision-user-task.md)
 - [Task Completion Time](../metrics/task-completion-time.md)
 - [Task Success Rate (user on task)](../metrics/task-success-rate-user.md)
+- [Time to Proficiency (learning curve)](../metrics/time-to-proficiency.md)
 - [Under-reliance Rate](../metrics/under-reliance-rate.md)
+- [User Error Rate](../metrics/user-error-rate.md)
 <!-- generated:metrics:end -->
 
 ## 6. Sources

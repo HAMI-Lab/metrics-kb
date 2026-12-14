@@ -59,6 +59,7 @@ High to build: inputs, references, licensing and documentation. Once built, a re
 
 ## 5. Metrics using this strategy
 <!-- generated:metrics:start -->
+- [Accessibility Violations (automated check)](../metrics/accessibility-violations.md)
 - [Accuracy](../metrics/accuracy.md)
 - [Action Efficiency Relative to Humans](../metrics/action-efficiency-vs-humans.md)
 - [Answer Faithfulness](../metrics/answer-faithfulness.md)
@@ -70,6 +71,7 @@ High to build: inputs, references, licensing and documentation. Once built, a re
 - [Expected Calibration Error (ECE)](../metrics/expected-calibration-error.md)
 - [F1 Score](../metrics/f1-score.md)
 - [Factual Precision in Atomicity Score (FActScore)](../metrics/factscore.md)
+- [Graph Layout Readability Score](../metrics/graph-layout-readability-score.md)
 - [Grounding Accuracy](../metrics/grounding-accuracy.md)
 - [Instruction-Following Accuracy](../metrics/instruction-following-accuracy.md)
 - [Judge Rating (model judge)](../metrics/judge-rating.md)
@@ -81,6 +83,7 @@ High to build: inputs, references, licensing and documentation. Once built, a re
 - [pass^k](../metrics/pass-hat-k.md)
 - [Performance Drop Rate (PDR)](../metrics/performance-drop-rate.md)
 - [Precision (benchmark)](../metrics/precision-benchmark.md)
+- [Projection Distortion Score](../metrics/projection-distortion-score.md)
 - [Recall (benchmark)](../metrics/recall-benchmark.md)
 - [Recall-Oriented Understudy for Gisting Evaluation (ROUGE)](../metrics/rouge.md)
 - [Root Mean Squared Error (RMSE)](../metrics/root-mean-squared-error.md)

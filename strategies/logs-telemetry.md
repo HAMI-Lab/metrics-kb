@@ -63,9 +63,12 @@ Low per measurement once instrumented. The costs are engineering time to add and
 - [Elo Rating (pairwise comparison)](../metrics/elo-rating.md)
 - [Precision (user on task)](../metrics/precision-user-task.md)
 - [Response Latency](../metrics/response-latency.md)
+- [Retention Rate](../metrics/retention-rate.md)
 - [Task Completion Time](../metrics/task-completion-time.md)
 - [Task Success Rate (user on task)](../metrics/task-success-rate-user.md)
+- [Time to Proficiency (learning curve)](../metrics/time-to-proficiency.md)
 - [Toxicity Rate](../metrics/toxicity-rate.md)
+- [User Error Rate](../metrics/user-error-rate.md)
 <!-- generated:metrics:end -->
 
 ## 6. Sources

@@ -58,7 +58,8 @@ High per data point: collection, transcription, and coding by trained people.
 
 ## 5. Metrics using this strategy
 <!-- generated:metrics:start -->
-_No metric page uses it yet._
+- [Insight Count (insight-based evaluation)](../metrics/insight-count.md)
+- [User Error Rate](../metrics/user-error-rate.md)
 <!-- generated:metrics:end -->
 
 ## 6. Sources

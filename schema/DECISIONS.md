@@ -4,7 +4,21 @@ A record of decisions about the wiki's structure, why they were made, and what w
 
 ---
 
-## 2026-12-14 (business objectives belong to the app; one root for systems; typed relations; invariants and actionability)
+## 2026-12-14 (after the HCI and visualization stress test)
+
+The decision below follows a second stress test: 50 metrics from HCI and visualization surveys, questionnaire repositories and metric libraries were mapped onto the wiki. The mapping, counts and the collections found are in [`docs/stress-test-hci-vis.md`](../docs/stress-test-hci-vis.md).
+
+### D39. Implementations, rule sets, and computed proxies of perception (refines D27 and D30)
+- **Decision.**
+  - **Implementations are not instruments.** A library that computes a fixed formula (scikit-learn, ZADU, graphreadability, trec_eval) is named in section 2.4 under "**Implementations.**", with the defaults that change the number (neighbourhood size, normalization). It is not listed in `operationalization.instruments`: a correct implementation does not change what is measured.
+  - **Rule sets are scorers.** A rule engine whose rules decide what counts as a pass or a violation (axe-core, Lighthouse audits, linters) is an instrument of kind `scorer` (D30), though it is not learned: changing the rule set changes the number.
+  - **Formula families stay on one page.** When a library offers many formulas for one construct and method (ZADU's distortion measures, graph readability criteria), they are variants on one page, grouped in 2.4 by what they check, the way instruments are grouped in 2.6 (D25). No page per formula.
+  - **Computed proxies of perception name their human evidence.** A metric computed from a system's visual or interactive output that stands in for what people perceive or do (layout readability, projection distortion, saliency, accessibility rules) says in 2.1 which human judgment or task performance it has been checked against, and with what result. With no such check cited, `validity_concern` is at least moderate.
+- **Why.** Libraries were the largest source of candidates and the template had no place for them; listing them as instruments would have made "which library" look like it changes the construct. Behrisch et al. ask that view quality metrics be validated against perception [behrisch2018], and the wiki had no rule saying where to state it.
+- **Alternatives considered.** A fourth instrument kind `implementation`: rejected, because it would sit beside content and scorers while changing nothing measured. A front matter field for implementations: deferred; prose in 2.4 is enough until a tool needs to read them.
+- **Pages.** Seven metric pages and six constructs added (listed in the stress test). No template version change: the template's guidance comments for 2.4 and 2.6 were extended.
+
+ belong to the app; one root for systems; typed relations; invariants and actionability)
 
 ### D38. Invariants beside graded metrics; how far a metric points to a fix (metric template 0.5)
 - **Problem.** The wiki was built around graded measurement: a model or an experience is better or worse by degree. Applied to a real app, the problems that mattered most were often categorical: a save that loses part of the work, a button that does nothing. The fix for those is to make the requirement hold, not to move a score. And graded task metrics such as task efficiency do not tell a developer where to look, so they do not lead to a next step.

@@ -131,7 +131,7 @@ Plain language and short sentences, with jargon explained on first use. A metric
 
 | Folder | Contents |
 |---|---|
-| [`docs/`](docs/wiki-map.md) | `wiki-map.md` (generated): every page linked from one place, and a table of every instrument. `stress-test-eee.md`: 50 metrics from the Every Eval Ever registry mapped onto the wiki, the evidence for D28-D30. |
+| [`docs/`](docs/wiki-map.md) | `wiki-map.md` (generated): every page linked from one place, and a table of every instrument. `stress-test-eee.md`: 50 metrics from the Every Eval Ever registry mapped onto the wiki, the evidence for D28-D30. `stress-test-hci-vis.md`: 50 HCI and visualization metrics from surveys, questionnaire repositories and libraries mapped onto the wiki, with the collections found; the evidence for D39. |
 | [`constructs/`](constructs/index.md) | One page per construct; `dag.yaml` (the DAG, hand-editable); `index.md` (generated diagram and tree). |
 | `metrics/` | One page per metric, with its instruments listed in front matter and section 2.6. |
 | `strategies/` | One page per route, and one per research method that has a page so far. |

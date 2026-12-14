@@ -58,6 +58,7 @@ Needs statistical expertise and data to fit; cheap to apply once fitted.
 <!-- generated:metrics:start -->
 - [Elo Rating (pairwise comparison)](../metrics/elo-rating.md)
 - [Precision (user on task)](../metrics/precision-user-task.md)
+- [Time to Proficiency (learning curve)](../metrics/time-to-proficiency.md)
 - [Visualization Literacy Score (ability test)](../metrics/visualization-literacy-score.md)
 <!-- generated:metrics:end -->
 

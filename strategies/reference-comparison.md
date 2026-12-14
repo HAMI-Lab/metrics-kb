@@ -77,6 +77,7 @@ High to build the reference (usually by [external judgment](external-judgment.md
 - [pass@k](../metrics/pass-at-k.md)
 - [pass^k](../metrics/pass-hat-k.md)
 - [Precision (benchmark)](../metrics/precision-benchmark.md)
+- [Projection Distortion Score](../metrics/projection-distortion-score.md)
 - [Recall (benchmark)](../metrics/recall-benchmark.md)
 - [Recall-Oriented Understudy for Gisting Evaluation (ROUGE)](../metrics/rouge.md)
 - [Root Mean Squared Error (RMSE)](../metrics/root-mean-squared-error.md)

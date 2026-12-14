@@ -57,10 +57,15 @@ Low per measurement once instrumented; the cost is engineering time to add and m
 
 ## 5. Metrics using this strategy
 <!-- generated:metrics:start -->
+- [Accessibility Violations (automated check)](../metrics/accessibility-violations.md)
 - [Action Efficiency Relative to Humans](../metrics/action-efficiency-vs-humans.md)
 - [Cost per Task](../metrics/cost-per-task.md)
+- [Graph Layout Readability Score](../metrics/graph-layout-readability-score.md)
 - [Response Latency](../metrics/response-latency.md)
+- [Retention Rate](../metrics/retention-rate.md)
 - [Task Completion Time](../metrics/task-completion-time.md)
+- [Time to Proficiency (learning curve)](../metrics/time-to-proficiency.md)
+- [User Error Rate](../metrics/user-error-rate.md)
 <!-- generated:metrics:end -->
 
 ## 6. Sources
