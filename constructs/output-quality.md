@@ -33,6 +33,7 @@ It judges outputs, not the user's outcome ([task effectiveness](task-effectivene
 Narrower constructs are qualities of end-to-end output. Trustworthiness, safety and fairness so far; correctness, completeness and faithfulness of end-to-end outputs are candidates.
 <!-- generated:narrower:start -->
 - [Output quality: fairness](fairness.md)
+- [Output quality: layout readability](layout-readability.md)
 - [Output quality: safety](safety.md)
 - [Trustworthiness](trustworthiness.md)
 <!-- generated:narrower:end -->

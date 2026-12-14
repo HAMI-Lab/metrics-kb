@@ -33,6 +33,7 @@ It judges the *outcome* of the user and system together, unlike [output quality]
 Narrower constructs are field-specific forms of outcome quality, such as how relevant search results are to the user's own task.
 <!-- generated:narrower:start -->
 - [Task effectiveness: decision correctness](decision-correctness.md)
+- [Task effectiveness: insight generation](insight-generation.md)
 - [Task effectiveness: situational relevance](situational-relevance.md)
 <!-- generated:narrower:end -->
 
@@ -49,6 +50,7 @@ Narrower constructs are field-specific forms of outcome quality, such as how rel
 Gap: there is no general task-success-rate page yet, although task success is the most common effectiveness metric in usability studies.
 <!-- generated:metrics:start -->
 - [Task Success Rate (user on task)](../metrics/task-success-rate-user.md)
+- [User Error Rate](../metrics/user-error-rate.md)
 <!-- generated:metrics:end -->
 
 ## 5. How it is identified

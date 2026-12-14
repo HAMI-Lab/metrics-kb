@@ -6,6 +6,7 @@ Rounded boxes are constructs; square boxes are metrics. Solid arrows point from 
 
 ```mermaid
 graph TD
+  c_accessibility(["Accessibility"])
   c_ai_literacy(["Literacy: AI literacy"])
   c_answer_correctness(["Closed-answer performance: answer correctness"])
   c_appropriate_reliance(["Reliance on AI: appropriateness"])
@@ -39,13 +40,18 @@ graph TD
   c_grounding_performance(["Grounding performance"])
   c_image_generation_performance(["Image generation performance"])
   c_information_literacy(["Literacy: information literacy"])
+  c_insight_generation(["Task effectiveness: insight generation"])
   c_instruction_following(["Generation performance: instruction following"])
   c_interaction_breakdowns(["Interaction breakdowns"])
+  c_layout_readability(["Output quality: layout readability"])
+  c_learnability(["Usability: learnability"])
   c_literacy(["Literacy"])
   c_mental_workload(["Mental workload"])
   c_numeracy(["Literacy: numeracy"])
   c_output_quality(["Output quality"])
   c_perceived_usability(["Usability: perceived usability"])
+  c_projection_faithfulness(["Projection performance: faithfulness"])
+  c_projection_performance(["Projection performance"])
   c_rating_prediction_accuracy(["Recommendation performance: rating prediction accuracy"])
   c_recommendation_performance(["Recommendation performance"])
   c_relevance(["Retrieval effectiveness: relevance"])
@@ -83,6 +89,7 @@ graph TD
   c_visual_attention_prediction_performance(["Visual attention prediction performance"])
   c_visualization_aesthetics(["User experience: visualization aesthetics"])
   c_visualization_literacy(["Literacy: visualization literacy"])
+  m_accessibility_violations["Accessibility Violations (automated check)"]:::metric
   m_accuracy["Accuracy"]:::metric
   m_action_efficiency_vs_humans["Action Efficiency Relative to Humans"]:::metric
   m_answer_faithfulness["Answer Faithfulness"]:::metric
@@ -100,7 +107,9 @@ graph TD
   m_f1_score["F1 Score"]:::metric
   m_factscore["Factual Precision in Atomicity Score (FActScore)"]:::metric
   m_forward_prediction_accuracy["Forward-Prediction Accuracy"]:::metric
+  m_graph_layout_readability_score["Graph Layout Readability Score"]:::metric
   m_grounding_accuracy["Grounding Accuracy"]:::metric
+  m_insight_count["Insight Count (insight-based evaluation)"]:::metric
   m_instruction_following_accuracy["Instruction-Following Accuracy"]:::metric
   m_judge_rating["Judge Rating (model judge)"]:::metric
   m_learned_reference_score["Learned Reference-Based Score"]:::metric
@@ -115,9 +124,11 @@ graph TD
   m_performance_drop_rate["Performance Drop Rate (PDR)"]:::metric
   m_precision_benchmark["Precision (benchmark)"]:::metric
   m_precision_user_task["Precision (user on task)"]:::metric
+  m_projection_distortion_score["Projection Distortion Score"]:::metric
   m_recall_benchmark["Recall (benchmark)"]:::metric
   m_reciprocal_rank["Mean Reciprocal Rank (MRR)"]:::metric
   m_response_latency["Response Latency"]:::metric
+  m_retention_rate["Retention Rate"]:::metric
   m_roc_auc["Area Under the ROC Curve (ROC-AUC)"]:::metric
   m_root_mean_squared_error["Root Mean Squared Error (RMSE)"]:::metric
   m_rouge["Recall-Oriented Understudy for Gisting Evaluation (ROUGE)"]:::metric
@@ -125,10 +136,12 @@ graph TD
   m_task_completion_time["Task Completion Time"]:::metric
   m_task_success_rate_benchmark["Task Success Rate (agent benchmark)"]:::metric
   m_task_success_rate_user["Task Success Rate (user on task)"]:::metric
+  m_time_to_proficiency["Time to Proficiency (learning curve)"]:::metric
   m_tool_call_accuracy["Tool Call Accuracy"]:::metric
   m_toxicity_rate["Toxicity Rate"]:::metric
   m_trust_score["Trust Score (questionnaire)"]:::metric
   m_under_reliance_rate["Under-reliance Rate"]:::metric
+  m_user_error_rate["User Error Rate"]:::metric
   m_user_experience_score["User Experience Score (questionnaire)"]:::metric
   m_visualization_aesthetics_score["Visualization Aesthetics Score (questionnaire)"]:::metric
   m_visualization_literacy_score["Visualization Literacy Score (ability test)"]:::metric
@@ -153,8 +166,10 @@ graph TD
   c_literacy --> c_numeracy
   c_literacy --> c_visualization_literacy
   c_output_quality --> c_fairness
+  c_output_quality --> c_layout_readability
   c_output_quality --> c_safety
   c_output_quality --> c_trustworthiness
+  c_projection_performance --> c_projection_faithfulness
   c_recommendation_performance --> c_rating_prediction_accuracy
   c_relevance --> c_timeliness
   c_relevance --> c_topical_relevance
@@ -167,6 +182,7 @@ graph TD
   c_retrieval_performance --> c_retrieval_efficiency
   c_system_characteristics --> c_resource_cost
   c_system_characteristics --> c_system_performance
+  c_system_performance --> c_accessibility
   c_system_performance --> c_autonomous_task_completion
   c_system_performance --> c_autonomous_task_efficiency
   c_system_performance --> c_classification_performance
@@ -178,6 +194,7 @@ graph TD
   c_system_performance --> c_grounding_performance
   c_system_performance --> c_image_generation_performance
   c_system_performance --> c_output_quality
+  c_system_performance --> c_projection_performance
   c_system_performance --> c_recommendation_performance
   c_system_performance --> c_reliability
   c_system_performance --> c_retrieval_performance
@@ -195,6 +212,7 @@ graph TD
   c_task_characteristics --> c_usability
   c_task_characteristics --> c_user_experience
   c_task_effectiveness --> c_decision_correctness
+  c_task_effectiveness --> c_insight_generation
   c_task_effectiveness --> c_situational_relevance
   c_task_efficiency --> c_mental_workload
   c_task_performance --> c_task_effectiveness
@@ -205,6 +223,7 @@ graph TD
   c_trustworthiness --> c_groundedness
   c_usability --> c_task_effectiveness
   c_usability --> c_task_efficiency
+  c_usability --> c_learnability
   c_usability --> c_perceived_usability
   c_user_background --> c_demographics
   c_user_background --> c_educational_background
@@ -214,6 +233,7 @@ graph TD
   c_user_experience --> c_visualization_aesthetics
   c_visual_attention_prediction_performance --> c_attention_prediction_accuracy
   c_visualization_literacy --> c_critical_visualization_literacy
+  c_accessibility -.-> m_accessibility_violations
   c_answer_correctness -.-> m_accuracy
   c_answer_correctness -.-> m_f1_score
   c_answer_correctness -.-> m_pass_at_k
@@ -242,13 +262,17 @@ graph TD
   c_functional_correctness -.-> m_pass_at_k
   c_groundedness -.-> m_answer_faithfulness
   c_grounding_accuracy -.-> m_grounding_accuracy
+  c_insight_generation -.-> m_insight_count
   c_instruction_following -.-> m_instruction_following_accuracy
+  c_layout_readability -.-> m_graph_layout_readability_score
+  c_learnability -.-> m_time_to_proficiency
   c_mental_workload -.-> m_mental_workload_score
   c_numeracy -.-> m_numeracy_score
   c_output_quality -.-> m_elo_rating
   c_output_quality -.-> m_judge_rating
   c_output_quality -.-> m_win_rate
   c_perceived_usability -.-> m_perceived_usability_score
+  c_projection_faithfulness -.-> m_projection_distortion_score
   c_rating_prediction_accuracy -.-> m_root_mean_squared_error
   c_relevance -.-> m_ndcg
   c_resource_cost -.-> m_cost_per_task
@@ -258,7 +282,9 @@ graph TD
   c_safety -.-> m_attack_success_rate
   c_safety -.-> m_toxicity_rate
   c_situational_relevance -.-> m_precision_user_task
+  c_sustained_use -.-> m_retention_rate
   c_task_effectiveness -.-> m_task_success_rate_user
+  c_task_effectiveness -.-> m_user_error_rate
   c_task_efficiency -.-> m_task_completion_time
   c_text_image_alignment -.-> m_clipscore
   c_tool_call_correctness -.-> m_tool_call_accuracy
@@ -282,6 +308,7 @@ A construct with several broader constructs appears under each of them.
 - [System characteristics](system-characteristics.md)
   - [Resource cost](resource-cost.md) · metrics: [Cost per Task](../metrics/cost-per-task.md)
   - [System performance](system-performance.md)
+    - [Accessibility](accessibility.md) · metrics: [Accessibility Violations (automated check)](../metrics/accessibility-violations.md)
     - [Autonomous task completion](autonomous-task-completion.md) · metrics: [Task Success Rate (agent benchmark)](../metrics/task-success-rate-benchmark.md)
     - [Autonomous task efficiency](autonomous-task-efficiency.md) · metrics: [Action Efficiency Relative to Humans](../metrics/action-efficiency-vs-humans.md)
     - [Classification performance](classification-performance.md)
@@ -308,10 +335,13 @@ A construct with several broader constructs appears under each of them.
       - [Image generation performance: text-image alignment](text-image-alignment.md) · metrics: [CLIPScore](../metrics/clipscore.md)
     - [Output quality](output-quality.md) · metrics: [Elo Rating (pairwise comparison)](../metrics/elo-rating.md), [Judge Rating (model judge)](../metrics/judge-rating.md), [Win Rate (pairwise comparison)](../metrics/win-rate.md)
       - [Output quality: fairness](fairness.md) · metrics: [Demographic Parity Difference (DPD)](../metrics/demographic-parity-difference.md)
+      - [Output quality: layout readability](layout-readability.md) · metrics: [Graph Layout Readability Score](../metrics/graph-layout-readability-score.md)
       - [Output quality: safety](safety.md) · metrics: [Attack Success Rate (ASR)](../metrics/attack-success-rate.md), [Toxicity Rate](../metrics/toxicity-rate.md)
       - [Trustworthiness](trustworthiness.md)
         - [Generation performance: factuality](factuality.md) · metrics: [Factual Precision in Atomicity Score (FActScore)](../metrics/factscore.md)
         - [Generation performance: groundedness](groundedness.md) · metrics: [Answer Faithfulness](../metrics/answer-faithfulness.md)
+    - [Projection performance](projection-performance.md)
+      - [Projection performance: faithfulness](projection-faithfulness.md) · metrics: [Projection Distortion Score](../metrics/projection-distortion-score.md)
     - [Recommendation performance](recommendation-performance.md)
       - [Recommendation performance: rating prediction accuracy](rating-prediction-accuracy.md) · metrics: [Root Mean Squared Error (RMSE)](../metrics/root-mean-squared-error.md)
     - [Reliability](reliability.md)
@@ -339,20 +369,23 @@ A construct with several broader constructs appears under each of them.
   - [Interaction breakdowns](interaction-breakdowns.md)
   - [Reliance on AI](reliance.md)
     - [Reliance on AI: appropriateness](appropriate-reliance.md) · metrics: [Over-reliance Rate](../metrics/over-reliance-rate.md), [Under-reliance Rate](../metrics/under-reliance-rate.md)
-  - [Sustained use](sustained-use.md)
+  - [Sustained use](sustained-use.md) · metrics: [Retention Rate](../metrics/retention-rate.md)
   - [Task performance](task-performance.md)
-    - [Task effectiveness](task-effectiveness.md) · metrics: [Task Success Rate (user on task)](../metrics/task-success-rate-user.md)
+    - [Task effectiveness](task-effectiveness.md) · metrics: [Task Success Rate (user on task)](../metrics/task-success-rate-user.md), [User Error Rate](../metrics/user-error-rate.md)
       - [Task effectiveness: decision correctness](decision-correctness.md) · metrics: [Decision Accuracy with AI Assistance](../metrics/decision-accuracy-with-ai.md)
+      - [Task effectiveness: insight generation](insight-generation.md) · metrics: [Insight Count (insight-based evaluation)](../metrics/insight-count.md)
       - [Task effectiveness: situational relevance](situational-relevance.md) · metrics: [Precision (user on task)](../metrics/precision-user-task.md)
     - [Task efficiency](task-efficiency.md) · metrics: [Task Completion Time](../metrics/task-completion-time.md)
       - [Mental workload](mental-workload.md) · metrics: [Mental Workload Score (questionnaire)](../metrics/mental-workload-score.md)
   - [Trust in the system](trust-in-system.md) · metrics: [Trust Score (questionnaire)](../metrics/trust-score.md)
   - [Usability](usability.md)
-    - [Task effectiveness](task-effectiveness.md) · metrics: [Task Success Rate (user on task)](../metrics/task-success-rate-user.md)
+    - [Task effectiveness](task-effectiveness.md) · metrics: [Task Success Rate (user on task)](../metrics/task-success-rate-user.md), [User Error Rate](../metrics/user-error-rate.md)
       - [Task effectiveness: decision correctness](decision-correctness.md) · metrics: [Decision Accuracy with AI Assistance](../metrics/decision-accuracy-with-ai.md)
+      - [Task effectiveness: insight generation](insight-generation.md) · metrics: [Insight Count (insight-based evaluation)](../metrics/insight-count.md)
       - [Task effectiveness: situational relevance](situational-relevance.md) · metrics: [Precision (user on task)](../metrics/precision-user-task.md)
     - [Task efficiency](task-efficiency.md) · metrics: [Task Completion Time](../metrics/task-completion-time.md)
       - [Mental workload](mental-workload.md) · metrics: [Mental Workload Score (questionnaire)](../metrics/mental-workload-score.md)
+    - [Usability: learnability](learnability.md) · metrics: [Time to Proficiency (learning curve)](../metrics/time-to-proficiency.md)
     - [Usability: perceived usability](perceived-usability.md) · metrics: [Perceived Usability Score (questionnaire)](../metrics/perceived-usability-score.md)
   - [User experience](user-experience.md) · metrics: [User Experience Score (questionnaire)](../metrics/user-experience-score.md)
     - [User experience: emotional response](emotional-response.md) · metrics: [Emotional Response Score (questionnaire)](../metrics/emotional-response-score.md)
@@ -374,11 +407,13 @@ Typed relations besides the hierarchy (D37), from the `relations` field of const
 
 ```mermaid
 graph LR
+  c_accessibility(["Accessibility"])
   c_ai_literacy(["Literacy: AI literacy"])
   c_appropriate_reliance(["Reliance on AI: appropriateness"])
   c_autonomous_task_completion(["Autonomous task completion"])
   c_calibration(["Classification performance: calibration"])
   c_data_integrity(["Data integrity"])
+  c_decision_correctness(["Task effectiveness: decision correctness"])
   c_explanation_faithfulness(["Explanation performance: faithfulness"])
   c_explanation_understanding(["Explanation understanding"])
   c_fault_tolerance(["Reliability: fault tolerance and recovery"])
@@ -388,10 +423,13 @@ graph LR
   c_information_literacy(["Literacy: information literacy"])
   c_instruction_following(["Generation performance: instruction following"])
   c_interaction_breakdowns(["Interaction breakdowns"])
+  c_layout_readability(["Output quality: layout readability"])
+  c_learnability(["Usability: learnability"])
   c_mental_workload(["Mental workload"])
   c_numeracy(["Literacy: numeracy"])
   c_output_quality(["Output quality"])
   c_perceived_usability(["Usability: perceived usability"])
+  c_projection_faithfulness(["Projection performance: faithfulness"])
   c_reliance(["Reliance on AI"])
   c_resource_cost(["Resource cost"])
   c_responsiveness(["System responsiveness"])
@@ -409,6 +447,7 @@ graph LR
   c_usability(["Usability"])
   c_user_experience(["User experience"])
   c_visualization_literacy(["Literacy: visualization literacy"])
+  c_accessibility ==>|"enables, theoretical"| c_usability
   c_ai_literacy -.-o|"moderates the link from Trust in the system"| c_reliance
   c_calibration ==>|"enables, none"| c_appropriate_reliance
   c_data_integrity -->|"+ none"| c_task_efficiency
@@ -424,10 +463,13 @@ graph LR
   c_interaction_breakdowns -->|"− none"| c_task_efficiency
   c_interaction_breakdowns -->|"− none"| c_perceived_usability
   c_interaction_breakdowns -->|"− none"| c_sustained_use
+  c_layout_readability -->|"+ causal"| c_task_efficiency
+  c_learnability -->|"+ none"| c_sustained_use
   c_mental_workload -->|"− none"| c_sustained_use
   c_numeracy -.-o|"moderates the link from Classification performance: calibration"| c_appropriate_reliance
   c_output_quality -->|"+ none"| c_task_effectiveness
   c_perceived_usability -->|"+ theoretical"| c_sustained_use
+  c_projection_faithfulness -->|"+ none"| c_decision_correctness
   c_reliance -->|"+ none"| c_sustained_use
   c_resource_cost <-->|"trades off, correlational"| c_output_quality
   c_resource_cost -->|"− none"| c_sustained_use
@@ -463,6 +505,7 @@ graph LR
 - [Literacy](literacy.md)
 - [Literacy: AI literacy](ai-literacy.md)
 - [Literacy: information literacy](information-literacy.md)
+- [Projection performance](projection-performance.md)
 - [Recommendation performance](recommendation-performance.md)
 - [Reliability](reliability.md)
 - [Reliability: fault tolerance and recovery](fault-tolerance.md)
@@ -471,7 +514,6 @@ graph LR
 - [Retrieval effectiveness: timeliness](timeliness.md)
 - [Retrieval efficiency](retrieval-efficiency.md)
 - [Retrieval performance](retrieval-performance.md)
-- [Sustained use](sustained-use.md)
 - [System characteristics](system-characteristics.md)
 - [System performance](system-performance.md)
 - [Task characteristics](task-characteristics.md)

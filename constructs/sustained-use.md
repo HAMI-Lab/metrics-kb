@@ -45,6 +45,7 @@ _None yet._
 <!-- generated:relations:start -->
 - **Influenced by** [Data integrity](data-integrity.md) (+, none): Hypothesis: people stop trusting, and then stop using, a tool that has lost their work (further reference needed).
 - **Influenced by** [Interaction breakdowns](interaction-breakdowns.md) (−, none): Hypothesis: repeated breakdowns push people toward other tools when they have a choice (further reference needed).
+- **Influenced by** [Usability: learnability](learnability.md) (+, none): Hypothesis: people who reach proficiency quickly are less likely to give up on a system early (further reference needed).
 - **Influenced by** [Mental workload](mental-workload.md) (−, none): Hypothesis: a tool that is tiring to use is dropped when people have an alternative (further reference needed).
 - **Influenced by** [Usability: perceived usability](perceived-usability.md) (+, theoretical): Perceived ease of use leads to intention to use (Technology Acceptance Model); satisfaction leads to intention to continue (expectation-confirmation model). Links to logged continued use are rarely tested.
 - **Influenced by** [Reliance on AI](reliance.md) (+, none): Hypothesis: people keep using a system whose outputs they act on without checking everything (further reference needed).
@@ -57,7 +58,7 @@ _None yet._
 ## 4. Metrics
 No metric page measures sustained use directly yet. Direct measures would be retention and churn rates, active users over time, and frequency and recency of use. They need longitudinal logs from a deployed system, take months, and arrive too late to guide early design. So teams use earlier signals and assume they predict continued use. Longitudinal studies are recommended but rare [naveed2024; gambetti2025].
 <!-- generated:metrics:start -->
-_No metric page yet._
+- [Retention Rate](../metrics/retention-rate.md)
 <!-- generated:metrics:end -->
 
 ### Theoretical paths
@@ -72,6 +73,7 @@ The table gives, for every metric page, the direction of the expected effect on 
 
 | Metric | Direction | Evidence | Note |
 |---|---|---|---|
+| [Accessibility Violations (automated check)](../metrics/accessibility-violations.md) | negative | theoretical | People who meet barriers cannot keep using a system; passing the checks does not show they can. |
 | [Accuracy](../metrics/accuracy.md) | positive | theoretical | Long causal chain through output quality. |
 | [Action Efficiency Relative to Humans](../metrics/action-efficiency-vs-humans.md) | positive | theoretical | Efficient agents finish sooner and cost less. |
 | [Answer Faithfulness](../metrics/answer-faithfulness.md) | positive | theoretical | Grounded answers are expected to keep trust. |
@@ -85,6 +87,7 @@ The table gives, for every metric page, the direction of the expected effect on 
 | [Expected Calibration Error (ECE)](../metrics/expected-calibration-error.md) | positive | theoretical | Users who are misled by confident errors may stop relying on the system. |
 | [F1 Score](../metrics/f1-score.md) | positive | theoretical | Long causal chain. |
 | [Factual Precision in Atomicity Score (FActScore)](../metrics/factscore.md) | positive | theoretical | False content erodes trust. |
+| [Graph Layout Readability Score](../metrics/graph-layout-readability-score.md) | unknown | none | Too far from what users experience to say. |
 | [Grounding Accuracy](../metrics/grounding-accuracy.md) | unknown | none | Too far from what users experience to say. |
 | [Instruction-Following Accuracy](../metrics/instruction-following-accuracy.md) | positive | theoretical | Outputs that follow instructions need less rework. |
 | [Judge Rating (model judge)](../metrics/judge-rating.md) | positive | theoretical | Better-rated responses are assumed to keep users coming back; depends on the judge matching users' taste. |
@@ -96,6 +99,7 @@ The table gives, for every metric page, the direction of the expected effect on 
 | [pass^k](../metrics/pass-hat-k.md) | positive | theoretical | Users stop relying on systems whose success they cannot predict. |
 | [Performance Drop Rate (PDR)](../metrics/performance-drop-rate.md) | negative | theoretical | Systems that break on small input changes frustrate users. |
 | [Precision (benchmark)](../metrics/precision-benchmark.md) | positive | theoretical | Relevant results are assumed to make the system worth returning to; long causal chain. |
+| [Projection Distortion Score](../metrics/projection-distortion-score.md) | unknown | none | Too far from what users experience to say. |
 | [Recall (benchmark)](../metrics/recall-benchmark.md) | positive | theoretical | Matters mainly where users need to find everything (e.g. systematic reviews); users rarely notice what is missing. |
 | [Recall-Oriented Understudy for Gisting Evaluation (ROUGE)](../metrics/rouge.md) | unknown | none | Too far from what users experience to say. |
 | [Response Latency](../metrics/response-latency.md) | negative | causal | Controlled online experiments in web search show added latency reduces engagement; transfer to AI assistants, where users expect slower answers, is untested here [arapakis2014; kohavi2020]. |
@@ -114,14 +118,18 @@ The table gives, for every metric page, the direction of the expected effect on 
 | [Decision Accuracy with AI Assistance](../metrics/decision-accuracy-with-ai.md) | positive | theoretical | Decision support is kept if it improves decisions. |
 | [Emotional Response Score (questionnaire)](../metrics/emotional-response-score.md) | unknown | none |  |
 | [Forward-Prediction Accuracy](../metrics/forward-prediction-accuracy.md) | unknown | none |  |
+| [Insight Count (insight-based evaluation)](../metrics/insight-count.md) | positive | none | Hypothesis: analysts return to tools that lead them to findings (further reference needed). |
 | [Mental Workload Score (questionnaire)](../metrics/mental-workload-score.md) | negative | theoretical | High workload is assumed to discourage continued use; not established with retention data here. Reviews note that human-centered XAI studies rarely follow up on continued use [rong2022]. |
 | [Over-reliance Rate](../metrics/over-reliance-rate.md) | unknown | none | Over-reliance may keep people using a system they should question; under-reliance wastes it. |
 | [Perceived Usability Score (questionnaire)](../metrics/perceived-usability-score.md) | positive | theoretical | Via perceived ease of use -> intention to use (TAM) [davis1989], and satisfaction -> continuance (expectation-confirmation model) [bhattacherjee2001]. Links to logged retention are not established here. |
 | [Precision (user on task)](../metrics/precision-user-task.md) | positive | theoretical | Results that help with real tasks make the system worth returning to. |
+| [Retention Rate](../metrics/retention-rate.md) | positive | theoretical | Measures sustained use directly when use is voluntary; the link is by definition, not evidence. |
 | [Task Completion Time](../metrics/task-completion-time.md) | unknown | none | Shorter task time could mean a better tool or a less engaging one; depends on the task. |
 | [Task Success Rate (user on task)](../metrics/task-success-rate-user.md) | positive | theoretical | People keep using systems with which they get their tasks done. |
+| [Time to Proficiency (learning curve)](../metrics/time-to-proficiency.md) | negative | none | Hypothesis: people who take long to become proficient give up early (further reference needed). |
 | [Trust Score (questionnaire)](../metrics/trust-score.md) | positive | theoretical | Trust affects whether people keep relying on a system. |
 | [Under-reliance Rate](../metrics/under-reliance-rate.md) | unknown | none | Over-reliance may keep people using a system they should question; under-reliance wastes it. |
+| [User Error Rate](../metrics/user-error-rate.md) | negative | none | Hypothesis: frequent errors frustrate people and push them to other tools (further reference needed). |
 | [User Experience Score (questionnaire)](../metrics/user-experience-score.md) | positive | theoretical | Attractive, stimulating products are expected to be used more. |
 | [Visualization Aesthetics Score (questionnaire)](../metrics/visualization-aesthetics-score.md) | unknown | none |  |
 

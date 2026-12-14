@@ -1024,3 +1024,117 @@ winograd1986:
   citation: 'Winograd, T., & Flores, F. (1986). Understanding Computers and Cognition: A New Foundation for Design. Ablex.'
   origin: added by AI (Dec 2026)
   verified: false
+behrisch2018:
+  citation: 'Behrisch, M., Blumenschein, M., Kim, N. W., Shao, L., El-Assady, M., Fuchs, J., Seebacher, D., Diehl, A., Brandes, U., Pfister, H., Schreck, T., Weiskopf, D., & Keim, D. A. (2018). Quality Metrics for Information Visualization. Computer Graphics Forum, 37(3), 625-662. (check against the paper for the author list)'
+  url: https://doi.org/10.1111/cgf.13446
+  note: Survey (EuroVis STAR) of computed quality metrics for views of multi- and high-dimensional, relational, sequential, geospatial and text data; asks that metrics be validated against human perception.
+  origin: added by AI in the HCI and visualization stress test (2026-12-14)
+  verified: false
+jeon2023:
+  citation: 'Jeon, H., Cho, A., Jang, J., Lee, S., Hyun, J., Ko, H.-K., Jo, J., & Seo, J. (2023). ZADU: A Python Library for Evaluating the Reliability of Dimensionality Reduction Embeddings. IEEE VIS 2023 (short papers), 196-200. (check against the paper for the author list)'
+  url: https://github.com/hj-n/zadu
+  note: Library of distortion measures for dimensionality reduction embeddings, grouped as local, cluster-level and global, with per-point contributions.
+  origin: added by AI in the HCI and visualization stress test (2026-12-14)
+  verified: false
+venna2001:
+  citation: 'Venna, J., & Kaski, S. (2001). Neighborhood Preservation in Nonlinear Projection Methods: An Experimental Study. ICANN 2001. (check against the paper)'
+  url: null
+  note: Trustworthiness and continuity of projections.
+  origin: added by AI in the HCI and visualization stress test (2026-12-14)
+  verified: false
+pedregosa2011:
+  citation: 'Pedregosa, F., et al. (2011). Scikit-learn: Machine Learning in Python. Journal of Machine Learning Research, 12, 2825-2830. (check against the paper)'
+  url: https://scikit-learn.org/stable/modules/generated/sklearn.manifold.trustworthiness.html
+  note: scikit-learn; sklearn.manifold.trustworthiness implements the trustworthiness of an embedding.
+  origin: added by AI in the HCI and visualization stress test (2026-12-14)
+  verified: false
+purchase2002:
+  citation: 'Purchase, H. C. (2002). Metrics for Graph Drawing Aesthetics. Journal of Visual Languages and Computing, 13(5), 501-516. (check against the paper)'
+  url: null
+  note: Formal metrics for graph drawing aesthetics such as edge crossings, bends and angles.
+  origin: added by AI in the HCI and visualization stress test (2026-12-14)
+  verified: false
+purchase1997:
+  citation: 'Purchase, H. C. (1997). Which Aesthetic Has the Greatest Effect on Human Understanding? Graph Drawing (GD 1997), LNCS 1353. (check against the paper)'
+  url: null
+  note: User experiment on graph drawing aesthetics; reported edge crossings as the aesthetic with the largest effect on understanding (check against the paper).
+  origin: added by AI in the HCI and visualization stress test (2026-12-14)
+  verified: false
+mooney2024:
+  citation: 'Mooney, G. J., Purchase, H. C., Wybrow, M., & Kobourov, S. G. (2024). The Multi-Dimensional Landscape of Graph Drawing Metrics. IEEE PacificVis 2024. (check against the paper for the author list)'
+  url: https://github.com/PhilipMathieu/graphreadability
+  note: Compares graph drawing readability metrics; code base reused by the graphreadability Python package.
+  origin: added by AI in the HCI and visualization stress test (2026-12-14)
+  verified: false
+saraiya2005:
+  citation: 'Saraiya, P., North, C., & Duca, K. (2005). An Insight-Based Methodology for Evaluating Bioinformatics Visualizations. IEEE Transactions on Visualization and Computer Graphics, 11(4), 443-456.'
+  url: null
+  note: Insight-based evaluation; insights coded and counted from open-ended sessions.
+  origin: added by AI in the HCI and visualization stress test (2026-12-14)
+  verified: false
+north2006:
+  citation: 'North, C. (2006). Toward Measuring Visualization Insight. IEEE Computer Graphics and Applications, 26(3), 6-9.'
+  url: https://doi.org/10.1109/MCG.2006.70
+  note: Argues for measuring insight directly rather than through benchmark tasks.
+  origin: added by AI in the HCI and visualization stress test (2026-12-14)
+  verified: false
+lam2012:
+  citation: 'Lam, H., Bertini, E., Isenberg, P., Plaisant, C., & Carpendale, S. (2012). Empirical Studies in Information Visualization: Seven Scenarios. IEEE Transactions on Visualization and Computer Graphics, 18(9), 1520-1536.'
+  url: https://doi.org/10.1109/TVCG.2011.279
+  note: Seven evaluation scenarios derived from over 800 visualization papers.
+  origin: added by AI in the HCI and visualization stress test (2026-12-14)
+  verified: false
+isenberg2013:
+  citation: 'Isenberg, T., Isenberg, P., Chen, J., Sedlmair, M., & Möller, T. (2013). A Systematic Review on the Practice of Evaluating Visualization. IEEE Transactions on Visualization and Computer Graphics, 19(12). (check against the paper)'
+  url: null
+  note: Review of evaluation practice in IEEE Visualization papers.
+  origin: added by AI in the HCI and visualization stress test (2026-12-14)
+  verified: false
+saket2016:
+  citation: 'Saket, B., Endert, A., & Stasko, J. (2016). Beyond Usability and Performance: A Review of User Experience-focused Evaluations in Visualization. BELIV 2016, 133-142.'
+  url: https://faculty.cc.gatech.edu/~john.stasko/papers/beliv16-ux.pdf
+  note: Reviews visualization evaluations of memorability, enjoyment and engagement.
+  origin: added by AI in the HCI and visualization stress test (2026-12-14)
+  verified: false
+rodden2010:
+  citation: 'Rodden, K., Hutchinson, H., & Fu, X. (2010). Measuring the User Experience on a Large Scale: User-Centered Metrics for Web Applications. CHI 2010, 2395-2398.'
+  url: https://doi.org/10.1145/1753326.1753687
+  note: HEART framework (Happiness, Engagement, Adoption, Retention, Task success) and the Goals-Signals-Metrics process.
+  origin: added by AI in the HCI and visualization stress test (2026-12-14)
+  verified: false
+webvitals2024:
+  citation: 'Google (2024). Web Vitals. web.dev. (check against the page for current metrics and thresholds)'
+  url: https://web.dev/articles/vitals
+  note: Core Web Vitals LCP, INP and CLS, judged at the 75th percentile of page loads; INP replaced FID in 2024.
+  origin: added by AI in the HCI and visualization stress test (2026-12-14)
+  verified: false
+wcag22:
+  citation: 'W3C (2023). Web Content Accessibility Guidelines (WCAG) 2.2. W3C Recommendation. (check against the standard)'
+  url: https://www.w3.org/TR/WCAG22/
+  note: Success criteria at levels A, AA and AAA.
+  origin: added by AI in the HCI and visualization stress test (2026-12-14)
+  verified: false
+kosch2023:
+  citation: 'Kosch, T., Karolus, J., Zagermann, J., Reiterer, H., Schmidt, A., & Woźniak, P. W. (2023). A Survey on Measuring Cognitive Workload in Human-Computer Interaction. ACM Computing Surveys, 55(13s), Article 283.'
+  url: https://doi.org/10.1145/3582272
+  note: Categorizes workload measures (self-report, performance, physiological) used in HCI.
+  origin: added by AI in the HCI and visualization stress test (2026-12-14)
+  verified: false
+hoffman2018:
+  citation: 'Hoffman, R. R., Mueller, S. T., Klein, G., & Litman, J. (2018). Metrics for Explainable AI: Challenges and Prospects. arXiv:1812.04608. Published 2023 as "Measures for explainable AI" in Frontiers in Computer Science. (check against the paper)'
+  url: https://arxiv.org/abs/1812.04608
+  note: Explanation satisfaction scale, trust scale, mental model elicitation, curiosity checklist.
+  origin: added by AI in the HCI and visualization stress test (2026-12-14)
+  verified: false
+perrig2024:
+  citation: 'Perrig, S. A. C., Aeschbach, L. F., Scharowski, N., von Felten, N., Opwis, K., & Brühlmann, F. (2024). Measurement practices in user experience (UX) research: a systematic quantitative literature review. Frontiers in Computer Science. (check against the paper for authors and figures)'
+  url: https://doi.org/10.3389/fcomp.2024.1368860
+  note: Review of scale use in CHI papers; reports that scale quality is rarely examined.
+  origin: added by AI in the HCI and visualization stress test (2026-12-14)
+  verified: false
+grossman2009:
+  citation: 'Grossman, T., Fitzmaurice, G., & Attar, R. (2009). A Survey of Software Learnability: Metrics, Methodologies and Guidelines. CHI 2009. (check against the paper)'
+  url: null
+  note: Collects learnability definitions and metrics, initial and extended learnability.
+  origin: added by AI in the HCI and visualization stress test (2026-12-14)
+  verified: false

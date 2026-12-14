@@ -36,6 +36,7 @@ Two kinds of narrower construct sit here side by side:
 
 Before D36 the first kind sat under a separate component root. A retriever or a classifier is now evaluated here whether it is a part of a larger app or the app itself.
 <!-- generated:narrower:start -->
+- [Accessibility](accessibility.md)
 - [Autonomous task completion](autonomous-task-completion.md)
 - [Autonomous task efficiency](autonomous-task-efficiency.md)
 - [Classification performance](classification-performance.md)
@@ -47,6 +48,7 @@ Before D36 the first kind sat under a separate component root. A retriever or a 
 - [Grounding performance](grounding-performance.md)
 - [Image generation performance](image-generation-performance.md)
 - [Output quality](output-quality.md)
+- [Projection performance](projection-performance.md)
 - [Recommendation performance](recommendation-performance.md)
 - [Reliability](reliability.md)
 - [Retrieval performance](retrieval-performance.md)

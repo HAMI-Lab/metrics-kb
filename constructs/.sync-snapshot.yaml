@@ -12,6 +12,10 @@ system-performance:
   title: System performance
   broader: [system-characteristics]
 
+accessibility:
+  title: Accessibility
+  broader: [system-performance]
+
 autonomous-task-completion:
   title: Autonomous task completion
   broader: [system-performance]
@@ -104,9 +108,21 @@ fairness:
   title: "Output quality: fairness"
   broader: [output-quality]
 
+layout-readability:
+  title: "Output quality: layout readability"
+  broader: [output-quality]
+
 safety:
   title: "Output quality: safety"
   broader: [output-quality]
+
+projection-performance:
+  title: Projection performance
+  broader: [system-performance]
+
+projection-faithfulness:
+  title: "Projection performance: faithfulness"
+  broader: [projection-performance]
 
 recommendation-performance:
   title: Recommendation performance
@@ -240,6 +256,10 @@ decision-correctness:
   title: "Task effectiveness: decision correctness"
   broader: [task-effectiveness]
 
+insight-generation:
+  title: "Task effectiveness: insight generation"
+  broader: [task-effectiveness]
+
 situational-relevance:
   title: "Task effectiveness: situational relevance"
   broader: [task-effectiveness]
@@ -251,6 +271,10 @@ task-efficiency:
 mental-workload:
   title: Mental workload
   broader: [task-efficiency]
+
+learnability:
+  title: "Usability: learnability"
+  broader: [usability]
 
 perceived-usability:
   title: "Usability: perceived usability"

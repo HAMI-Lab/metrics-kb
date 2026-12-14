@@ -35,7 +35,7 @@ _None yet._
 
 ### 3.2 Other relations
 <!-- generated:relations:start -->
-_None recorded yet._
+- **Influenced by** [Projection performance: faithfulness](projection-faithfulness.md) (+, none): Hypothesis: people judge clusters, outliers and neighbours from a projection, so a distorted layout leads to wrong judgments about the data (further reference needed).
 <!-- generated:relations:end -->
 
 ## 4. Metrics

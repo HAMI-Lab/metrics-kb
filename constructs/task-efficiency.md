@@ -39,6 +39,7 @@ The person's effort is split out as [mental workload](mental-workload.md). The s
 - **Influenced by** [Data integrity](data-integrity.md) (+, none): Hypothesis: lost work has to be redone, which adds time and effort (further reference needed).
 - **Influenced by** [Generation performance: instruction following](instruction-following.md) (+, none): Hypothesis: outputs that follow the request need fewer retries and corrections (further reference needed).
 - **Influenced by** [Interaction breakdowns](interaction-breakdowns.md) (−, none): Hypothesis: each breakdown costs time to notice, diagnose and work around (further reference needed).
+- **Influenced by** [Output quality: layout readability](layout-readability.md) (+, causal): In user experiments on graph drawings, fewer edge crossings improved people's performance on path and connectivity tasks (check against the paper).
 - **Influenced by** [Transcription performance: accuracy](transcription-accuracy.md) (+, none): Hypothesis: fewer recognition errors mean less correction by the user (further reference needed).
 <!-- generated:relations:end -->
 
