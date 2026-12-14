@@ -126,7 +126,7 @@ UEQ-S is a short form on this page.
 
 <!-- generated:neighbours:start -->
 - Narrower construct: [Emotional Response Score (questionnaire)](emotional-response-score.md) (User experience: emotional response), [Visualization Aesthetics Score (questionnaire)](visualization-aesthetics-score.md) (User experience: visualization aesthetics)
-- Sibling construct: [Forward-Prediction Accuracy](forward-prediction-accuracy.md) (Explanation understanding), [Trust Score (questionnaire)](trust-score.md) (Trust in the system)
+- Sibling construct: [Forward-Prediction Accuracy](forward-prediction-accuracy.md) (Explanation understanding), [Retention Rate](retention-rate.md) (Sustained use), [Trust Score (questionnaire)](trust-score.md) (Trust in the system)
 <!-- generated:neighbours:end -->
 
 ### 5.3 Empirical co-movements

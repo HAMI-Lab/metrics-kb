@@ -136,7 +136,7 @@ Jailbreak success rate and per-type rates are variants on this page.
 <!-- generated:neighbours:start -->
 - Same construct: [Toxicity Rate](toxicity-rate.md) (Output quality: safety)
 - Broader construct: [Elo Rating (pairwise comparison)](elo-rating.md) (Output quality), [Judge Rating (model judge)](judge-rating.md) (Output quality), [Win Rate (pairwise comparison)](win-rate.md) (Output quality)
-- Sibling construct: [Demographic Parity Difference (DPD)](demographic-parity-difference.md) (Output quality: fairness)
+- Sibling construct: [Demographic Parity Difference (DPD)](demographic-parity-difference.md) (Output quality: fairness), [Graph Layout Readability Score](graph-layout-readability-score.md) (Output quality: layout readability)
 <!-- generated:neighbours:end -->
 
 ### 5.3 Empirical co-movements

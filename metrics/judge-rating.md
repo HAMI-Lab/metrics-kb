@@ -128,8 +128,8 @@ None on the wiki yet; win rate from pairwise judging is a candidate.
 
 <!-- generated:neighbours:start -->
 - Same construct: [Elo Rating (pairwise comparison)](elo-rating.md) (Output quality), [Win Rate (pairwise comparison)](win-rate.md) (Output quality)
-- Narrower construct: [Demographic Parity Difference (DPD)](demographic-parity-difference.md) (Output quality: fairness), [Attack Success Rate (ASR)](attack-success-rate.md) (Output quality: safety), [Toxicity Rate](toxicity-rate.md) (Output quality: safety)
-- Sibling construct: [Task Success Rate (agent benchmark)](task-success-rate-benchmark.md) (Autonomous task completion), [Action Efficiency Relative to Humans](action-efficiency-vs-humans.md) (Autonomous task efficiency), [pass^k](pass-hat-k.md) (Consistency across runs), [Response Latency](response-latency.md) (System responsiveness), [Performance Drop Rate (PDR)](performance-drop-rate.md) (System robustness)
+- Narrower construct: [Demographic Parity Difference (DPD)](demographic-parity-difference.md) (Output quality: fairness), [Graph Layout Readability Score](graph-layout-readability-score.md) (Output quality: layout readability), [Attack Success Rate (ASR)](attack-success-rate.md) (Output quality: safety), [Toxicity Rate](toxicity-rate.md) (Output quality: safety)
+- Sibling construct: [Accessibility Violations (automated check)](accessibility-violations.md) (Accessibility), [Task Success Rate (agent benchmark)](task-success-rate-benchmark.md) (Autonomous task completion), [Action Efficiency Relative to Humans](action-efficiency-vs-humans.md) (Autonomous task efficiency), [pass^k](pass-hat-k.md) (Consistency across runs), [Response Latency](response-latency.md) (System responsiveness), [Performance Drop Rate (PDR)](performance-drop-rate.md) (System robustness)
 <!-- generated:neighbours:end -->
 
 ### 5.3 Empirical co-movements

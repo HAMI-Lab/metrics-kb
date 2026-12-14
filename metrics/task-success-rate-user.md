@@ -123,8 +123,9 @@ The same computation at the system level is [Task Success Rate (agent benchmark)
 [Task Completion Time](task-completion-time.md) is the efficiency counterpart; [SUS](perceived-usability-score.md) the perceived one.
 
 <!-- generated:neighbours:start -->
-- Narrower construct: [Decision Accuracy with AI Assistance](decision-accuracy-with-ai.md) (Task effectiveness: decision correctness), [Precision (user on task)](precision-user-task.md) (Task effectiveness: situational relevance)
-- Sibling construct: [Task Completion Time](task-completion-time.md) (Task efficiency), [Perceived Usability Score (questionnaire)](perceived-usability-score.md) (Usability: perceived usability)
+- Same construct: [User Error Rate](user-error-rate.md) (Task effectiveness)
+- Narrower construct: [Decision Accuracy with AI Assistance](decision-accuracy-with-ai.md) (Task effectiveness: decision correctness), [Insight Count (insight-based evaluation)](insight-count.md) (Task effectiveness: insight generation), [Precision (user on task)](precision-user-task.md) (Task effectiveness: situational relevance)
+- Sibling construct: [Task Completion Time](task-completion-time.md) (Task efficiency), [Time to Proficiency (learning curve)](time-to-proficiency.md) (Usability: learnability), [Perceived Usability Score (questionnaire)](perceived-usability-score.md) (Usability: perceived usability)
 <!-- generated:neighbours:end -->
 
 ### 5.3 Empirical co-movements

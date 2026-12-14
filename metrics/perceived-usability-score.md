@@ -140,7 +140,7 @@ The SUS "usable" and "learnable" subscores (1.2) are computed from subsets of th
 [Mental Workload Score (questionnaire)](mental-workload-score.md) is complementary: it asks about demand on the person rather than qualities of the system. [User Experience Score (questionnaire)](user-experience-score.md) adds hedonic qualities. [Task Completion Time](task-completion-time.md) and task success are complementary objective measures; a questionnaire is cheaper to add to a study than careful timing, but it says nothing about actual performance.
 
 <!-- generated:neighbours:start -->
-- Sibling construct: [Task Success Rate (user on task)](task-success-rate-user.md) (Task effectiveness), [Task Completion Time](task-completion-time.md) (Task efficiency)
+- Sibling construct: [Task Success Rate (user on task)](task-success-rate-user.md) (Task effectiveness), [User Error Rate](user-error-rate.md) (Task effectiveness), [Task Completion Time](task-completion-time.md) (Task efficiency), [Time to Proficiency (learning curve)](time-to-proficiency.md) (Usability: learnability)
 <!-- generated:neighbours:end -->
 
 ### 5.3 Empirical co-movements

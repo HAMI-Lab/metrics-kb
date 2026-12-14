@@ -124,7 +124,7 @@ The ratio variant is on this page. Equalized odds difference applies the same su
 
 <!-- generated:neighbours:start -->
 - Broader construct: [Elo Rating (pairwise comparison)](elo-rating.md) (Output quality), [Judge Rating (model judge)](judge-rating.md) (Output quality), [Win Rate (pairwise comparison)](win-rate.md) (Output quality)
-- Sibling construct: [Attack Success Rate (ASR)](attack-success-rate.md) (Output quality: safety), [Toxicity Rate](toxicity-rate.md) (Output quality: safety)
+- Sibling construct: [Graph Layout Readability Score](graph-layout-readability-score.md) (Output quality: layout readability), [Attack Success Rate (ASR)](attack-success-rate.md) (Output quality: safety), [Toxicity Rate](toxicity-rate.md) (Output quality: safety)
 <!-- generated:neighbours:end -->
 
 ### 5.3 Empirical co-movements

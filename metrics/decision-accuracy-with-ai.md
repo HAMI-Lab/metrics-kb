@@ -122,8 +122,8 @@ Complementarity (team minus best single) is a variant on this page.
 [Accuracy](accuracy.md) of the AI alone is the component counterpart. [Over-reliance Rate](over-reliance-rate.md) and [Under-reliance Rate](under-reliance-rate.md) explain where team errors come from.
 
 <!-- generated:neighbours:start -->
-- Broader construct: [Task Success Rate (user on task)](task-success-rate-user.md) (Task effectiveness)
-- Sibling construct: [Precision (user on task)](precision-user-task.md) (Task effectiveness: situational relevance)
+- Broader construct: [Task Success Rate (user on task)](task-success-rate-user.md) (Task effectiveness), [User Error Rate](user-error-rate.md) (Task effectiveness)
+- Sibling construct: [Insight Count (insight-based evaluation)](insight-count.md) (Task effectiveness: insight generation), [Precision (user on task)](precision-user-task.md) (Task effectiveness: situational relevance)
 <!-- generated:neighbours:end -->
 
 ### 5.3 Empirical co-movements

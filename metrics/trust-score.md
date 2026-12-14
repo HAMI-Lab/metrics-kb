@@ -120,7 +120,7 @@ Separate trust and distrust subscores are a variant on this page.
 Reliance behaviour is on [Over-reliance Rate](over-reliance-rate.md) and [Under-reliance Rate](under-reliance-rate.md).
 
 <!-- generated:neighbours:start -->
-- Sibling construct: [Forward-Prediction Accuracy](forward-prediction-accuracy.md) (Explanation understanding), [User Experience Score (questionnaire)](user-experience-score.md) (User experience)
+- Sibling construct: [Forward-Prediction Accuracy](forward-prediction-accuracy.md) (Explanation understanding), [Retention Rate](retention-rate.md) (Sustained use), [User Experience Score (questionnaire)](user-experience-score.md) (User experience)
 <!-- generated:neighbours:end -->
 
 ### 5.3 Empirical co-movements

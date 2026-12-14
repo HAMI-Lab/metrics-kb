@@ -32,7 +32,8 @@ operationalization:
   target_form: threshold
   diagnostic_reach: narrows
   validity_concern: {level: low, note: "Direct for system waiting time; perceived speed can differ from measured latency."}
-  instruments: []
+  instruments:
+    - {name: "Core Web Vitals: Largest Contentful Paint (LCP) and Interaction to Next Paint (INP)", kind: content, sources: [webvitals2024, webvitals2024], probes: "loading and input responsiveness of web pages as real visitors experience them", scale: "milliseconds at the 75th percentile of page loads", note: "Threshold targets: LCP good at 2.5 s or less, INP good at 200 ms or less; measured in the field from browsers."}
 
 cost:
   level: low
@@ -43,7 +44,7 @@ related:
   - {metric: task-completion-time, kind: operational, note: "Latency is part of the time users spend on a task."}
   - {metric: perceived-usability-score, kind: empirical, note: "Delays plausibly lower perceived usability."}
 
-sources: [miller1968, card1983, nielsen1993, dean2013, arapakis2014, liu2014, kohavi2020, liang2022, chang2024, mohammadi2025, kapoor2025]
+sources: [webvitals2024, miller1968, card1983, nielsen1993, dean2013, arapakis2014, liu2014, kohavi2020, liang2022, chang2024, mohammadi2025, kapoor2025]
 ---
 
 # Response Latency
@@ -87,7 +88,7 @@ Variants on this page: time to first token (TTFT) and end-to-end latency for str
 Milliseconds or seconds (ratio scale). Classic rules of thumb for interactive systems: about 0.1 s feels instantaneous, about 1 s keeps the flow of thought, and about 10 s is the limit for holding attention [miller1968; card1983; nielsen1993]. These predate AI assistants and should be treated as guidance, not thresholds.
 
 ### 2.6 Instruments
-None listed.
+- **Core Web Vitals** [webvitals2024]: field measurements from visitors' browsers, judged at the 75th percentile of page loads. Largest Contentful Paint (LCP) is the time until the largest content element is drawn; Interaction to Next Paint (INP) is the delay from a user input to the next frame, and replaced First Input Delay in 2024. Each comes with thresholds for good and poor (check against the page for current values). The third vital, Cumulative Layout Shift, measures visual stability rather than latency and has no page yet. Read as a threshold target (D38): the share of page loads meeting it matters more than the mean.
 
 ## 3. Why it is measured
 
@@ -123,7 +124,7 @@ Component of [Task Completion Time](task-completion-time.md).
 Complementary: perceived speed ratings, [SUS](perceived-usability-score.md).
 
 <!-- generated:neighbours:start -->
-- Sibling construct: [Task Success Rate (agent benchmark)](task-success-rate-benchmark.md) (Autonomous task completion), [Action Efficiency Relative to Humans](action-efficiency-vs-humans.md) (Autonomous task efficiency), [pass^k](pass-hat-k.md) (Consistency across runs), [Elo Rating (pairwise comparison)](elo-rating.md) (Output quality), [Judge Rating (model judge)](judge-rating.md) (Output quality), [Win Rate (pairwise comparison)](win-rate.md) (Output quality), [Performance Drop Rate (PDR)](performance-drop-rate.md) (System robustness)
+- Sibling construct: [Accessibility Violations (automated check)](accessibility-violations.md) (Accessibility), [Task Success Rate (agent benchmark)](task-success-rate-benchmark.md) (Autonomous task completion), [Action Efficiency Relative to Humans](action-efficiency-vs-humans.md) (Autonomous task efficiency), [pass^k](pass-hat-k.md) (Consistency across runs), [Elo Rating (pairwise comparison)](elo-rating.md) (Output quality), [Judge Rating (model judge)](judge-rating.md) (Output quality), [Win Rate (pairwise comparison)](win-rate.md) (Output quality), [Performance Drop Rate (PDR)](performance-drop-rate.md) (System robustness)
 <!-- generated:neighbours:end -->
 
 ### 5.3 Empirical co-movements

@@ -127,7 +127,7 @@ Same aspect, other resource: [NASA-TLX](mental-workload-score.md) (effort). Comp
 
 <!-- generated:neighbours:start -->
 - Narrower construct: [Mental Workload Score (questionnaire)](mental-workload-score.md) (Mental workload)
-- Sibling construct: [Task Success Rate (user on task)](task-success-rate-user.md) (Task effectiveness), [Perceived Usability Score (questionnaire)](perceived-usability-score.md) (Usability: perceived usability)
+- Sibling construct: [Task Success Rate (user on task)](task-success-rate-user.md) (Task effectiveness), [User Error Rate](user-error-rate.md) (Task effectiveness), [Time to Proficiency (learning curve)](time-to-proficiency.md) (Usability: learnability), [Perceived Usability Score (questionnaire)](perceived-usability-score.md) (Usability: perceived usability)
 <!-- generated:neighbours:end -->
 
 ### 5.3 Empirical co-movements

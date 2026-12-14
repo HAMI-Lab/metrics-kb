@@ -122,7 +122,7 @@ The gain from explanations is a variant on this page.
 [AOPC](aopc.md) judges faithfulness without people.
 
 <!-- generated:neighbours:start -->
-- Sibling construct: [Trust Score (questionnaire)](trust-score.md) (Trust in the system), [User Experience Score (questionnaire)](user-experience-score.md) (User experience)
+- Sibling construct: [Retention Rate](retention-rate.md) (Sustained use), [Trust Score (questionnaire)](trust-score.md) (Trust in the system), [User Experience Score (questionnaire)](user-experience-score.md) (User experience)
 <!-- generated:neighbours:end -->
 
 ### 5.3 Empirical co-movements
