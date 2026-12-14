@@ -13,7 +13,7 @@ reviewers: []
 construct:
   statement: "Of all the cases a component answers or labels, the share it gets exactly right."
   measures: [classification-accuracy, answer-correctness]
-  subject: [system-component]
+  subject: [system]
   aspect: [effectiveness]
   perspective: [objective]
   quantity_form: [proportion]
@@ -67,8 +67,8 @@ The property is correctness of single outputs. The subject is a component such a
 <!-- generated:constructs:start -->
 Measures, in the [construct DAG](../constructs/index.md):
 
-- [Classification performance: accuracy](../constructs/classification-accuracy.md) (under Component characteristics → Component performance → Classification performance)
-- [Closed-answer performance: answer correctness](../constructs/answer-correctness.md) (under Component characteristics → Component performance → Closed-answer performance)
+- [Classification performance: accuracy](../constructs/classification-accuracy.md) (under System characteristics → System performance → Classification performance)
+- [Closed-answer performance: answer correctness](../constructs/answer-correctness.md) (under System characteristics → System performance → Closed-answer performance)
 <!-- generated:constructs:end -->
 
 ### 1.3 What it does not measure

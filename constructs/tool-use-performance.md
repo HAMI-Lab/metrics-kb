@@ -6,7 +6,7 @@ page_type: construct
 template_version: "0.2"
 fields: [llm-evaluation, agents]
 
-broader: [component-performance]
+broader: [system-performance]
 
 status: ai-draft
 last_reviewed: null
@@ -17,7 +17,7 @@ sources: [mohammadi2025]
 
 # Tool-use performance
 
-> How well an agent component chooses and calls tools.
+> How well an agent chooses and calls tools.
 
 ## 1. Definition
 Properties of the tool calls an agent makes: which tools it picks, with what arguments, in what order [mohammadi2025].

@@ -48,4 +48,4 @@ Code-generation benchmarks [chen2021; kulal2019].
 - [yue2025]: correctness at large sample budgets.
 
 ## Open questions and review notes
-- Code generation may deserve its own type under component performance (output: an executable program), next to open-ended generation. Not done yet.
+- Code generation may deserve its own type under system performance (output: an executable program), next to open-ended generation. Not done yet.

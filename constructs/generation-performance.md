@@ -6,7 +6,7 @@ page_type: construct
 template_version: "0.2"
 fields: [nlp, llm-evaluation]
 
-broader: [component-performance]
+broader: [system-performance]
 
 status: ai-draft
 last_reviewed: null
@@ -17,13 +17,13 @@ sources: [liang2022, chang2024]
 
 # Generation performance
 
-> How good the content a generative component produces is, judged on its own.
+> How good the content a generative model or system produces is, judged on its own.
 
 ## 1. Definition
-Properties of text (or other content) produced by a generative component, such as a language model, judged without a user doing a task with it [liang2022; chang2024]. Generation is a component because it can come from a backend without fixing how the interface renders it (D15).
+Properties of text (or other content) produced by a generative model or system, such as a language model, judged without a user doing a task with it [liang2022; chang2024]. The generator may be a step inside a larger app or the whole system, as a chatbot is; the construct is the same at either scope (D36).
 
 ## 2. Boundaries
-It judges the component's output. The end-to-end quality of what the whole system delivers is [output quality](output-quality.md); what users achieve with it is [task effectiveness](task-effectiveness.md).
+It judges the generated content itself. The end-to-end quality of what the whole system delivers is [output quality](output-quality.md); what users achieve with it is [task effectiveness](task-effectiveness.md).
 
 ## 3. Narrower constructs
 The narrower constructs cover different questions about generated output: does it carry the right content, is it true, is it supported by the given sources, and, for code, does it run correctly. Short answers checked against a key are a separate type, [closed-answer performance](closed-answer-performance.md) (D23).

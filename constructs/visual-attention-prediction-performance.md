@@ -6,7 +6,7 @@ page_type: construct
 template_version: "0.2"
 fields: [visualization, computer-vision]
 
-broader: [component-performance]
+broader: [system-performance]
 
 status: ai-draft
 last_reviewed: null
@@ -17,7 +17,7 @@ sources: [bylinskii2019]
 
 # Visual attention prediction performance
 
-> How well a component predicts where people will look in an image or display.
+> How well a model or system predicts where people will look in an image or display.
 
 ## 1. Definition
 Output type (D23): the output is an attention (saliency) map, a value for every location of an image or display giving how likely people are to look there [bylinskii2019]. Named for what is predicted, since "map" alone could be read as a geographic map.

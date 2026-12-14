@@ -21,21 +21,25 @@ graph LR
   R -- typically fed by --> D
 ```
 
-Counts: 72 constructs, 51 metrics, 8 routes, 7 methods, 65 instrument entries.
+Counts: 70 constructs, 51 metrics, 8 routes, 7 methods, 65 instrument entries.
 
 ## 1. Constructs and their metrics, by root
 
 The construct DAG with the metrics attached to each construct. A construct with several broader constructs appears under each of them. The diagram version is in [constructs/index.md](../constructs/index.md).
 
-### Component characteristics
+### System characteristics
 
-- [Component characteristics](../constructs/component-characteristics.md)
-  - [Component performance](../constructs/component-performance.md)
+- [System characteristics](../constructs/system-characteristics.md)
+  - [Resource cost](../constructs/resource-cost.md) — [Cost per Task](../metrics/cost-per-task.md)
+  - [System performance](../constructs/system-performance.md)
+    - [Autonomous task completion](../constructs/autonomous-task-completion.md) — [Task Success Rate (agent benchmark)](../metrics/task-success-rate-benchmark.md)
+    - [Autonomous task efficiency](../constructs/autonomous-task-efficiency.md) — [Action Efficiency Relative to Humans](../metrics/action-efficiency-vs-humans.md)
     - [Classification performance](../constructs/classification-performance.md)
       - [Classification performance: accuracy](../constructs/classification-accuracy.md) — [Accuracy](../metrics/accuracy.md), [Area Under the ROC Curve (ROC-AUC)](../metrics/roc-auc.md), [F1 Score](../metrics/f1-score.md), [Precision (benchmark)](../metrics/precision-benchmark.md), [Recall (benchmark)](../metrics/recall-benchmark.md)
       - [Classification performance: calibration](../constructs/calibration.md) — [Expected Calibration Error (ECE)](../metrics/expected-calibration-error.md)
     - [Closed-answer performance](../constructs/closed-answer-performance.md)
       - [Closed-answer performance: answer correctness](../constructs/answer-correctness.md) — [Accuracy](../metrics/accuracy.md), [F1 Score](../metrics/f1-score.md), [pass@k](../metrics/pass-at-k.md)
+    - [Consistency across runs](../constructs/run-consistency.md) — [pass^k](../metrics/pass-hat-k.md)
     - [Explanation performance](../constructs/explanation-performance.md)
       - [Explanation performance: faithfulness](../constructs/explanation-faithfulness.md) — [Area Over the Perturbation Curve (AOPC)](../metrics/aopc.md)
     - [Generation performance](../constructs/generation-performance.md)
@@ -48,6 +52,12 @@ The construct DAG with the metrics attached to each construct. A construct with 
       - [Grounding performance: localization accuracy](../constructs/grounding-accuracy.md) — [Grounding Accuracy](../metrics/grounding-accuracy.md)
     - [Image generation performance](../constructs/image-generation-performance.md)
       - [Image generation performance: text-image alignment](../constructs/text-image-alignment.md) — [CLIPScore](../metrics/clipscore.md)
+    - [Output quality](../constructs/output-quality.md) — [Elo Rating (pairwise comparison)](../metrics/elo-rating.md), [Judge Rating (model judge)](../metrics/judge-rating.md), [Win Rate (pairwise comparison)](../metrics/win-rate.md)
+      - [Output quality: fairness](../constructs/fairness.md) — [Demographic Parity Difference (DPD)](../metrics/demographic-parity-difference.md)
+      - [Output quality: safety](../constructs/safety.md) — [Attack Success Rate (ASR)](../metrics/attack-success-rate.md), [Toxicity Rate](../metrics/toxicity-rate.md)
+      - [Trustworthiness](../constructs/trustworthiness.md)
+        - [Generation performance: factuality](../constructs/factuality.md) — [Factual Precision in Atomicity Score (FActScore)](../metrics/factscore.md)
+        - [Generation performance: groundedness](../constructs/groundedness.md) — [Answer Faithfulness](../metrics/answer-faithfulness.md)
     - [Recommendation performance](../constructs/recommendation-performance.md)
       - [Recommendation performance: rating prediction accuracy](../constructs/rating-prediction-accuracy.md) — [Root Mean Squared Error (RMSE)](../metrics/root-mean-squared-error.md)
     - [Retrieval performance](../constructs/retrieval-performance.md)
@@ -59,29 +69,14 @@ The construct DAG with the metrics attached to each construct. A construct with 
             - [Generation performance: factuality](../constructs/factuality.md) — [Factual Precision in Atomicity Score (FActScore)](../metrics/factscore.md)
             - [Generation performance: groundedness](../constructs/groundedness.md) — [Answer Faithfulness](../metrics/answer-faithfulness.md)
       - [Retrieval efficiency](../constructs/retrieval-efficiency.md)
+    - [System responsiveness](../constructs/responsiveness.md) — [Response Latency](../metrics/response-latency.md)
+    - [System robustness](../constructs/robustness.md) — [Performance Drop Rate (PDR)](../metrics/performance-drop-rate.md)
     - [Tool-use performance](../constructs/tool-use-performance.md)
       - [Tool-use performance: call correctness](../constructs/tool-call-correctness.md) — [Tool Call Accuracy](../metrics/tool-call-accuracy.md)
     - [Transcription performance](../constructs/transcription-performance.md)
       - [Transcription performance: accuracy](../constructs/transcription-accuracy.md) — [Word Error Rate (WER)](../metrics/word-error-rate.md)
     - [Visual attention prediction performance](../constructs/visual-attention-prediction-performance.md)
       - [Visual attention prediction performance: accuracy](../constructs/attention-prediction-accuracy.md) — [Saliency Map Similarity (SIM)](../metrics/saliency-map-similarity.md)
-
-### System characteristics
-
-- [System characteristics](../constructs/system-characteristics.md)
-  - [Resource cost](../constructs/resource-cost.md) — [Cost per Task](../metrics/cost-per-task.md)
-  - [System performance](../constructs/system-performance.md)
-    - [Autonomous task completion](../constructs/autonomous-task-completion.md) — [Task Success Rate (agent benchmark)](../metrics/task-success-rate-benchmark.md)
-    - [Autonomous task efficiency](../constructs/autonomous-task-efficiency.md) — [Action Efficiency Relative to Humans](../metrics/action-efficiency-vs-humans.md)
-    - [Consistency across runs](../constructs/run-consistency.md) — [pass^k](../metrics/pass-hat-k.md)
-    - [Output quality](../constructs/output-quality.md) — [Elo Rating (pairwise comparison)](../metrics/elo-rating.md), [Judge Rating (model judge)](../metrics/judge-rating.md), [Win Rate (pairwise comparison)](../metrics/win-rate.md)
-      - [Output quality: fairness](../constructs/fairness.md) — [Demographic Parity Difference (DPD)](../metrics/demographic-parity-difference.md)
-      - [Output quality: safety](../constructs/safety.md) — [Attack Success Rate (ASR)](../metrics/attack-success-rate.md), [Toxicity Rate](../metrics/toxicity-rate.md)
-      - [Trustworthiness](../constructs/trustworthiness.md)
-        - [Generation performance: factuality](../constructs/factuality.md) — [Factual Precision in Atomicity Score (FActScore)](../metrics/factscore.md)
-        - [Generation performance: groundedness](../constructs/groundedness.md) — [Answer Faithfulness](../metrics/answer-faithfulness.md)
-    - [System responsiveness](../constructs/responsiveness.md) — [Response Latency](../metrics/response-latency.md)
-    - [System robustness](../constructs/robustness.md) — [Performance Drop Rate (PDR)](../metrics/performance-drop-rate.md)
 
 ### Task characteristics
 
@@ -125,51 +120,44 @@ The construct DAG with the metrics attached to each construct. A construct with 
 
 Each metric measures constructs under exactly one root (D20).
 
-### Component characteristics
+### System characteristics
 
 | Metric | Constructs | Methods | Routes |
 |---|---|---|---|
 | [Accuracy](../metrics/accuracy.md) | [Classification performance: accuracy](../constructs/classification-accuracy.md), [Closed-answer performance: answer correctness](../constructs/answer-correctness.md) | [Benchmarks](../strategies/benchmark.md) | [Comparison against reference data](../strategies/reference-comparison.md) |
+| [Action Efficiency Relative to Humans](../metrics/action-efficiency-vs-humans.md) | [Autonomous task efficiency](../constructs/autonomous-task-efficiency.md) | [Benchmarks](../strategies/benchmark.md) | [Difference scoring: changes between conditions](../strategies/difference-scoring.md), [Direct reading: timing and counting](../strategies/direct-reading.md) |
 | [Answer Faithfulness](../metrics/answer-faithfulness.md) | [Generation performance: groundedness](../constructs/groundedness.md) | [Benchmarks](../strategies/benchmark.md) | [External judgment: annotators, experts, model judges, simulated users](../strategies/external-judgment.md) |
 | [Area Over the Perturbation Curve (AOPC)](../metrics/aopc.md) | [Explanation performance: faithfulness](../constructs/explanation-faithfulness.md) | [Benchmarks](../strategies/benchmark.md), [Controlled comparison of conditions](../strategies/controlled-comparison.md) | [Difference scoring: changes between conditions](../strategies/difference-scoring.md) |
 | [Area Under the ROC Curve (ROC-AUC)](../metrics/roc-auc.md) | [Classification performance: accuracy](../constructs/classification-accuracy.md) | [Benchmarks](../strategies/benchmark.md) | [Comparison against reference data](../strategies/reference-comparison.md) |
+| [Attack Success Rate (ASR)](../metrics/attack-success-rate.md) | [Output quality: safety](../constructs/safety.md) | [Adversarial testing and red teaming](../strategies/adversarial-testing.md) | [External judgment: annotators, experts, model judges, simulated users](../strategies/external-judgment.md), [Comparison against reference data](../strategies/reference-comparison.md) |
 | [CLIPScore](../metrics/clipscore.md) | [Image generation performance: text-image alignment](../constructs/text-image-alignment.md) | [Benchmarks](../strategies/benchmark.md) | [External judgment: annotators, experts, model judges, simulated users](../strategies/external-judgment.md) |
+| [Cost per Task](../metrics/cost-per-task.md) | [Resource cost](../constructs/resource-cost.md) | [Benchmarks](../strategies/benchmark.md), [Interaction logs and telemetry](../strategies/logs-telemetry.md) | [Direct reading: timing and counting](../strategies/direct-reading.md) |
+| [Demographic Parity Difference (DPD)](../metrics/demographic-parity-difference.md) | [Output quality: fairness](../constructs/fairness.md) | [Controlled comparison of conditions](../strategies/controlled-comparison.md), [Benchmarks](../strategies/benchmark.md), [Interaction logs and telemetry](../strategies/logs-telemetry.md) | [Difference scoring: changes between conditions](../strategies/difference-scoring.md) |
+| [Elo Rating (pairwise comparison)](../metrics/elo-rating.md) | [Output quality](../constructs/output-quality.md) | [Interaction logs and telemetry](../strategies/logs-telemetry.md) | [Comparative judgment: preferences and interleaving](../strategies/comparative-judgment.md), [Statistical and latent-variable modeling](../strategies/statistical-modeling.md) |
 | [Expected Calibration Error (ECE)](../metrics/expected-calibration-error.md) | [Classification performance: calibration](../constructs/calibration.md) | [Benchmarks](../strategies/benchmark.md) | [Comparison against reference data](../strategies/reference-comparison.md) |
 | [F1 Score](../metrics/f1-score.md) | [Classification performance: accuracy](../constructs/classification-accuracy.md), [Retrieval effectiveness: topical relevance](../constructs/topical-relevance.md), [Closed-answer performance: answer correctness](../constructs/answer-correctness.md) | [Benchmarks](../strategies/benchmark.md) | [Comparison against reference data](../strategies/reference-comparison.md) |
 | [Factual Precision in Atomicity Score (FActScore)](../metrics/factscore.md) | [Generation performance: factuality](../constructs/factuality.md) | [Benchmarks](../strategies/benchmark.md) | [External judgment: annotators, experts, model judges, simulated users](../strategies/external-judgment.md), [Comparison against reference data](../strategies/reference-comparison.md) |
 | [Grounding Accuracy](../metrics/grounding-accuracy.md) | [Grounding performance: localization accuracy](../constructs/grounding-accuracy.md) | [Benchmarks](../strategies/benchmark.md) | [Comparison against reference data](../strategies/reference-comparison.md) |
 | [Instruction-Following Accuracy](../metrics/instruction-following-accuracy.md) | [Generation performance: instruction following](../constructs/instruction-following.md) | [Benchmarks](../strategies/benchmark.md) | [Comparison against reference data](../strategies/reference-comparison.md) |
+| [Judge Rating (model judge)](../metrics/judge-rating.md) | [Output quality](../constructs/output-quality.md) | [Benchmarks](../strategies/benchmark.md) | [External judgment: annotators, experts, model judges, simulated users](../strategies/external-judgment.md) |
 | [Learned Reference-Based Score](../metrics/learned-reference-score.md) | [Generation performance: content adequacy](../constructs/content-adequacy.md) | [Benchmarks](../strategies/benchmark.md) | [Comparison against reference data](../strategies/reference-comparison.md), [External judgment: annotators, experts, model judges, simulated users](../strategies/external-judgment.md) |
 | [Mean Average Precision (MAP)](../metrics/mean-average-precision.md) | [Retrieval effectiveness: topical relevance](../constructs/topical-relevance.md) | [Benchmarks](../strategies/benchmark.md) | [Comparison against reference data](../strategies/reference-comparison.md), [External judgment: annotators, experts, model judges, simulated users](../strategies/external-judgment.md) |
 | [Mean Reciprocal Rank (MRR)](../metrics/reciprocal-rank.md) | [Retrieval effectiveness: topical relevance](../constructs/topical-relevance.md) | [Benchmarks](../strategies/benchmark.md) | [Comparison against reference data](../strategies/reference-comparison.md) |
 | [Normalized Discounted Cumulative Gain (nDCG)](../metrics/ndcg.md) | [Retrieval effectiveness: relevance](../constructs/relevance.md) | [Benchmarks](../strategies/benchmark.md) | [Comparison against reference data](../strategies/reference-comparison.md), [External judgment: annotators, experts, model judges, simulated users](../strategies/external-judgment.md) |
 | [pass@k](../metrics/pass-at-k.md) | [Generation performance: functional correctness](../constructs/functional-correctness.md), [Closed-answer performance: answer correctness](../constructs/answer-correctness.md) | [Benchmarks](../strategies/benchmark.md) | [Comparison against reference data](../strategies/reference-comparison.md) |
+| [pass^k](../metrics/pass-hat-k.md) | [Consistency across runs](../constructs/run-consistency.md) | [Benchmarks](../strategies/benchmark.md) | [Comparison against reference data](../strategies/reference-comparison.md) |
+| [Performance Drop Rate (PDR)](../metrics/performance-drop-rate.md) | [System robustness](../constructs/robustness.md) | [Controlled comparison of conditions](../strategies/controlled-comparison.md), [Benchmarks](../strategies/benchmark.md) | [Difference scoring: changes between conditions](../strategies/difference-scoring.md) |
 | [Precision (benchmark)](../metrics/precision-benchmark.md) | [Retrieval effectiveness: topical relevance](../constructs/topical-relevance.md), [Classification performance: accuracy](../constructs/classification-accuracy.md) | [Benchmarks](../strategies/benchmark.md) | [Comparison against reference data](../strategies/reference-comparison.md), [External judgment: annotators, experts, model judges, simulated users](../strategies/external-judgment.md) |
 | [Recall (benchmark)](../metrics/recall-benchmark.md) | [Retrieval effectiveness: topical relevance](../constructs/topical-relevance.md), [Classification performance: accuracy](../constructs/classification-accuracy.md) | [Benchmarks](../strategies/benchmark.md) | [Comparison against reference data](../strategies/reference-comparison.md), [External judgment: annotators, experts, model judges, simulated users](../strategies/external-judgment.md) |
 | [Recall-Oriented Understudy for Gisting Evaluation (ROUGE)](../metrics/rouge.md) | [Generation performance: content adequacy](../constructs/content-adequacy.md) | [Benchmarks](../strategies/benchmark.md) | [Comparison against reference data](../strategies/reference-comparison.md) |
+| [Response Latency](../metrics/response-latency.md) | [System responsiveness](../constructs/responsiveness.md) | [Interaction logs and telemetry](../strategies/logs-telemetry.md) | [Direct reading: timing and counting](../strategies/direct-reading.md) |
 | [Root Mean Squared Error (RMSE)](../metrics/root-mean-squared-error.md) | [Recommendation performance: rating prediction accuracy](../constructs/rating-prediction-accuracy.md) | [Benchmarks](../strategies/benchmark.md) | [Comparison against reference data](../strategies/reference-comparison.md) |
 | [Saliency Map Similarity (SIM)](../metrics/saliency-map-similarity.md) | [Visual attention prediction performance: accuracy](../constructs/attention-prediction-accuracy.md) | [Benchmarks](../strategies/benchmark.md) | [Comparison against reference data](../strategies/reference-comparison.md) |
-| [Tool Call Accuracy](../metrics/tool-call-accuracy.md) | [Tool-use performance: call correctness](../constructs/tool-call-correctness.md) | [Benchmarks](../strategies/benchmark.md) | [Comparison against reference data](../strategies/reference-comparison.md) |
-| [Word Error Rate (WER)](../metrics/word-error-rate.md) | [Transcription performance: accuracy](../constructs/transcription-accuracy.md) | [Benchmarks](../strategies/benchmark.md) | [Comparison against reference data](../strategies/reference-comparison.md) |
-
-### System characteristics
-
-| Metric | Constructs | Methods | Routes |
-|---|---|---|---|
-| [Action Efficiency Relative to Humans](../metrics/action-efficiency-vs-humans.md) | [Autonomous task efficiency](../constructs/autonomous-task-efficiency.md) | [Benchmarks](../strategies/benchmark.md) | [Difference scoring: changes between conditions](../strategies/difference-scoring.md), [Direct reading: timing and counting](../strategies/direct-reading.md) |
-| [Answer Faithfulness](../metrics/answer-faithfulness.md) | [Generation performance: groundedness](../constructs/groundedness.md) | [Benchmarks](../strategies/benchmark.md) | [External judgment: annotators, experts, model judges, simulated users](../strategies/external-judgment.md) |
-| [Attack Success Rate (ASR)](../metrics/attack-success-rate.md) | [Output quality: safety](../constructs/safety.md) | [Adversarial testing and red teaming](../strategies/adversarial-testing.md) | [External judgment: annotators, experts, model judges, simulated users](../strategies/external-judgment.md), [Comparison against reference data](../strategies/reference-comparison.md) |
-| [Cost per Task](../metrics/cost-per-task.md) | [Resource cost](../constructs/resource-cost.md) | [Benchmarks](../strategies/benchmark.md), [Interaction logs and telemetry](../strategies/logs-telemetry.md) | [Direct reading: timing and counting](../strategies/direct-reading.md) |
-| [Demographic Parity Difference (DPD)](../metrics/demographic-parity-difference.md) | [Output quality: fairness](../constructs/fairness.md) | [Controlled comparison of conditions](../strategies/controlled-comparison.md), [Benchmarks](../strategies/benchmark.md), [Interaction logs and telemetry](../strategies/logs-telemetry.md) | [Difference scoring: changes between conditions](../strategies/difference-scoring.md) |
-| [Elo Rating (pairwise comparison)](../metrics/elo-rating.md) | [Output quality](../constructs/output-quality.md) | [Interaction logs and telemetry](../strategies/logs-telemetry.md) | [Comparative judgment: preferences and interleaving](../strategies/comparative-judgment.md), [Statistical and latent-variable modeling](../strategies/statistical-modeling.md) |
-| [Factual Precision in Atomicity Score (FActScore)](../metrics/factscore.md) | [Generation performance: factuality](../constructs/factuality.md) | [Benchmarks](../strategies/benchmark.md) | [External judgment: annotators, experts, model judges, simulated users](../strategies/external-judgment.md), [Comparison against reference data](../strategies/reference-comparison.md) |
-| [Judge Rating (model judge)](../metrics/judge-rating.md) | [Output quality](../constructs/output-quality.md) | [Benchmarks](../strategies/benchmark.md) | [External judgment: annotators, experts, model judges, simulated users](../strategies/external-judgment.md) |
-| [pass^k](../metrics/pass-hat-k.md) | [Consistency across runs](../constructs/run-consistency.md) | [Benchmarks](../strategies/benchmark.md) | [Comparison against reference data](../strategies/reference-comparison.md) |
-| [Performance Drop Rate (PDR)](../metrics/performance-drop-rate.md) | [System robustness](../constructs/robustness.md) | [Controlled comparison of conditions](../strategies/controlled-comparison.md), [Benchmarks](../strategies/benchmark.md) | [Difference scoring: changes between conditions](../strategies/difference-scoring.md) |
-| [Response Latency](../metrics/response-latency.md) | [System responsiveness](../constructs/responsiveness.md) | [Interaction logs and telemetry](../strategies/logs-telemetry.md) | [Direct reading: timing and counting](../strategies/direct-reading.md) |
 | [Task Success Rate (agent benchmark)](../metrics/task-success-rate-benchmark.md) | [Autonomous task completion](../constructs/autonomous-task-completion.md) | [Benchmarks](../strategies/benchmark.md) | [Comparison against reference data](../strategies/reference-comparison.md) |
+| [Tool Call Accuracy](../metrics/tool-call-accuracy.md) | [Tool-use performance: call correctness](../constructs/tool-call-correctness.md) | [Benchmarks](../strategies/benchmark.md) | [Comparison against reference data](../strategies/reference-comparison.md) |
 | [Toxicity Rate](../metrics/toxicity-rate.md) | [Output quality: safety](../constructs/safety.md) | [Benchmarks](../strategies/benchmark.md), [Interaction logs and telemetry](../strategies/logs-telemetry.md) | [External judgment: annotators, experts, model judges, simulated users](../strategies/external-judgment.md) |
 | [Win Rate (pairwise comparison)](../metrics/win-rate.md) | [Output quality](../constructs/output-quality.md) | [Benchmarks](../strategies/benchmark.md) | [Comparative judgment: preferences and interleaving](../strategies/comparative-judgment.md) |
+| [Word Error Rate (WER)](../metrics/word-error-rate.md) | [Transcription performance: accuracy](../constructs/transcription-accuracy.md) | [Benchmarks](../strategies/benchmark.md) | [Comparison against reference data](../strategies/reference-comparison.md) |
 
 ### Task characteristics
 

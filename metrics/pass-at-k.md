@@ -13,7 +13,7 @@ reviewers: []
 construct:
   statement: "How likely it is that at least one of k outputs a model generates for a problem passes an automatic check."
   measures: [functional-correctness, answer-correctness]
-  subject: [system-component]
+  subject: [system]
   aspect: [effectiveness]
   perspective: [objective]
   quantity_form: [proportion]
@@ -62,8 +62,8 @@ The property is correctness checked automatically: functional correctness for co
 <!-- generated:constructs:start -->
 Measures, in the [construct DAG](../constructs/index.md):
 
-- [Generation performance: functional correctness](../constructs/functional-correctness.md) (under Component characteristics → Component performance → Generation performance)
-- [Closed-answer performance: answer correctness](../constructs/answer-correctness.md) (under Component characteristics → Component performance → Closed-answer performance)
+- [Generation performance: functional correctness](../constructs/functional-correctness.md) (under System characteristics → System performance → Generation performance)
+- [Closed-answer performance: answer correctness](../constructs/answer-correctness.md) (under System characteristics → System performance → Closed-answer performance)
 <!-- generated:constructs:end -->
 
 ### 1.3 What it does not measure

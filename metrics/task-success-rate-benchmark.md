@@ -87,7 +87,7 @@ Run the agent on the benchmark tasks and apply the success checks.
 - Success rate = tasks completed ÷ tasks attempted.
 - Resolution rate (SWE-bench): issues whose tests pass after the agent's patch ÷ issues [jimenez2023].
 - Quasi-exact match of final answers (GAIA) [mialon2023].
-- pass@k: share of tasks solved by at least one of k samples [chen2021]. For a model generating code or answers without an agent loop, pass@k is component level and has its own page: [pass@k](pass-at-k.md) (D20).
+- pass@k: share of tasks solved by at least one of k samples [chen2021]. For a model generating code or answers without an agent loop, pass@k measures generation performance and has its own page: [pass@k](pass-at-k.md) (D20).
 
 ### 2.5 Unit and scale
 0 to 1.

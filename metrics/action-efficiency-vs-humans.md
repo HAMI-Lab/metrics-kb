@@ -55,7 +55,7 @@ sources: [arcprize2026]
 For each task or level the agent completes, its number of actions is compared with a human baseline, the number of actions people needed. The ratio of human to agent actions gives the score; uncompleted tasks score zero [arcprize2026].
 
 ### 1.2 Construct: property of subject in context
-The property is the efficiency of an autonomous system acting without a user (D28). The subject is the agent as a whole. The context is a set of interactive tasks with a human baseline.
+The property is the efficiency of an autonomous system acting without a user. The subject is the agent as a whole. The context is a set of interactive tasks with a human baseline.
 
 <!-- generated:constructs:start -->
 Measures, in the [construct DAG](../constructs/index.md):

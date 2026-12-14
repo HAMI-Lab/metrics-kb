@@ -13,7 +13,7 @@ reviewers: []
 construct:
   statement: "How much useful material a ranking puts near the top, compared with the best possible ranking."
   measures: [relevance]
-  subject: [system-component]
+  subject: [system]
   aspect: [effectiveness]
   perspective: [objective]
   quantity_form: [proportion]
@@ -62,7 +62,7 @@ The property is graded relevance of a ranking, weighted toward the top. The subj
 <!-- generated:constructs:start -->
 Measures, in the [construct DAG](../constructs/index.md):
 
-- [Retrieval effectiveness: relevance](../constructs/relevance.md) (under Component characteristics → Component performance → Retrieval performance → Retrieval effectiveness)
+- [Retrieval effectiveness: relevance](../constructs/relevance.md) (under System characteristics → System performance → Retrieval performance → Retrieval effectiveness)
 <!-- generated:constructs:end -->
 
 ### 1.3 What it does not measure

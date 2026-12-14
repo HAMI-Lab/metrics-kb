@@ -13,7 +13,7 @@ reviewers: []
 construct:
   statement: "Of all the items that are actually relevant or correct, the share that the system returns or labels as positive."
   measures: [topical-relevance, classification-accuracy]
-  subject: [system-component]
+  subject: [system]
   aspect: [effectiveness]
   perspective: [objective]
   quantity_form: [proportion]
@@ -60,8 +60,8 @@ The property is **output completeness** (the absence of misses, or false negativ
 <!-- generated:constructs:start -->
 Measures, in the [construct DAG](../constructs/index.md):
 
-- [Retrieval effectiveness: topical relevance](../constructs/topical-relevance.md) (under Component characteristics → Component performance → Retrieval performance → Retrieval effectiveness → Retrieval effectiveness: relevance)
-- [Classification performance: accuracy](../constructs/classification-accuracy.md) (under Component characteristics → Component performance → Classification performance)
+- [Retrieval effectiveness: topical relevance](../constructs/topical-relevance.md) (under System characteristics → System performance → Retrieval performance → Retrieval effectiveness → Retrieval effectiveness: relevance)
+- [Classification performance: accuracy](../constructs/classification-accuracy.md) (under System characteristics → System performance → Classification performance)
 <!-- generated:constructs:end -->
 
 ### 1.3 What it does not measure

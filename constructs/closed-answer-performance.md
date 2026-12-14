@@ -6,7 +6,7 @@ page_type: construct
 template_version: "0.2"
 fields: [nlp, llm-evaluation]
 
-broader: [component-performance]
+broader: [system-performance]
 
 status: ai-draft
 last_reviewed: null
@@ -17,7 +17,7 @@ sources: [rajpurkar2016, liang2022]
 
 # Closed-answer performance
 
-> How well a component answers questions that each have one correct answer.
+> How well a model or system answers questions that each have one correct answer.
 
 ## 1. Definition
 The performance of a component that takes a question and returns one answer that can be checked against a key: an option picked from those given with the question, a number, or a short span of text [rajpurkar2016; liang2022]. The output is short and constrained, but the set of possible answers changes from item to item.

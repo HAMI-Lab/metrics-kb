@@ -6,7 +6,7 @@ page_type: construct
 template_version: "0.2"
 fields: [xai]
 
-broader: [component-performance]
+broader: [system-performance]
 
 status: ai-draft
 last_reviewed: null
@@ -17,7 +17,7 @@ sources: [nauta2023, pawlicki2024]
 
 # Explanation performance
 
-> How good the explanations an explanation component produces are, judged without users.
+> How good the explanations an explanation method produces are, judged without users.
 
 ## 1. Definition
 Properties of explanations (feature attributions, highlighted regions, rationales) computed against the model they explain, without asking people [nauta2023].

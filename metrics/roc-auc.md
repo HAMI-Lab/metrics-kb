@@ -13,7 +13,7 @@ reviewers: []
 construct:
   statement: "How well a component's scores separate positive cases from negative ones, across all decision thresholds."
   measures: [classification-accuracy]
-  subject: [system-component]
+  subject: [system]
   aspect: [effectiveness]
   perspective: [objective]
   quantity_form: [proportion]
@@ -60,7 +60,7 @@ The property is how well the component's scores rank positives above negatives. 
 <!-- generated:constructs:start -->
 Measures, in the [construct DAG](../constructs/index.md):
 
-- [Classification performance: accuracy](../constructs/classification-accuracy.md) (under Component characteristics → Component performance → Classification performance)
+- [Classification performance: accuracy](../constructs/classification-accuracy.md) (under System characteristics → System performance → Classification performance)
 <!-- generated:constructs:end -->
 
 ### 1.3 What it does not measure

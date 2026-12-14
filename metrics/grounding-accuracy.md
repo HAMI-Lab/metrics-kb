@@ -13,7 +13,7 @@ reviewers: []
 construct:
   statement: "Of the instructions given, the share for which the component points at the right element or region."
   measures: [grounding-accuracy]
-  subject: [system-component]
+  subject: [system]
   aspect: [effectiveness]
   perspective: [objective]
   quantity_form: [proportion]
@@ -59,7 +59,7 @@ The property is localization accuracy. The subject is a grounding component, oft
 <!-- generated:constructs:start -->
 Measures, in the [construct DAG](../constructs/index.md):
 
-- [Grounding performance: localization accuracy](../constructs/grounding-accuracy.md) (under Component characteristics → Component performance → Grounding performance)
+- [Grounding performance: localization accuracy](../constructs/grounding-accuracy.md) (under System characteristics → System performance → Grounding performance)
 <!-- generated:constructs:end -->
 
 ### 1.3 What it does not measure

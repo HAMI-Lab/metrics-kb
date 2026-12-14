@@ -6,7 +6,7 @@ page_type: construct
 template_version: "0.2"
 fields: [computer-vision, generative-ai]
 
-broader: [component-performance]
+broader: [system-performance]
 
 status: ai-draft
 last_reviewed: null

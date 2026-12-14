@@ -26,7 +26,7 @@ Three quick checks tell you whether something is a construct (D32, D33):
 2. **Something that varies.** Things can have more or less of it, or a different kind of it: a part of a system, the whole system, a person using the system, or the person alone. Perceived usability varies by degree; a person's first language varies by kind.
 3. **Measurable in more than one way.** More than one method could measure it, at least in principle. Relevance can be measured with judged test queries or with people's own searches.
 
-Some entries in the construct tree are headings that group constructs rather than constructs themselves, such as the four top-level groups (component, system, task and user characteristics) and *User background*. The wiki does not treat these as constructs either: what one particular test happens to cover (GSM8K tests math, which is described with the test itself), the goals of one specific product, and how much judges agree with each other (that is about the measurement, not the thing measured).
+Some entries in the construct tree are headings that group constructs rather than constructs themselves, such as the three top-level groups (system, task and user characteristics) and *User background*. The wiki does not treat these as constructs either: what one particular test happens to cover (GSM8K tests math, which is described with the test itself), the goals of one specific product, and how much judges agree with each other (that is about the measurement, not the thing measured).
 
 A construct can have several facets measured in different ways. Trustworthiness, for example, covers factuality and groundedness, which are measured on outputs; how trustworthy people *perceive* a system to be is a separate construct, trust in the system, measured with questionnaires.
 
@@ -48,25 +48,24 @@ What follows from the cardinalities:
 - **Metric pages should be cheap to write**, because they lean on the other two.
 - **Instrument lists stay short.** Complete catalogs, such as benchmark registries, live elsewhere and are cited.
 
-### 2. Constructs form a DAG with four roots
+### 2. Constructs form a DAG with three roots
 Constructs are arranged from broad to narrow. A construct can have several broader constructs (a DAG, not a tree), so a concept like trustworthiness can sit under both retrieval relevance and output quality without being duplicated (D3). Metrics have no hierarchy of their own: what looks like one is usually variants, parts or derivations, which the metric pages record as relations (D4).
 
-The four roots are sorted by **what you need in order to measure the construct** (D12–D15):
+The three roots are sorted by **what you need in order to measure the construct** (D12–D15):
 
 | Root | What it covers | Measured with |
 |---|---|---|
-| [Component characteristics](constructs/component-characteristics.md) | One component judged on its own: a retriever, a classifier, a generator, a tool-calling module, an explanation method | Test data, no user |
-| [System characteristics](constructs/system-characteristics.md) | What the whole system delivers: output quality, safety, fairness, robustness, responsiveness, cost | The system, no user pursuing a goal |
+| [System characteristics](constructs/system-characteristics.md) | What builders design, at any scope (a model, a module such as a retriever or classifier, or the whole app): output quality, safety, fairness, robustness, responsiveness, cost | Test data or telemetry, no user pursuing a goal |
 | [Task characteristics](constructs/task-characteristics.md) | A user using the system to reach a goal: effectiveness, efficiency, usability, experience, trust, reliance | People doing tasks |
 | [User characteristics](constructs/user-characteristics.md) | The person alone, independent of any system: literacy, numeracy, background such as education | Tests of the person, or questions about them |
 
-The roots also differ in **who controls the variable** (D24). Builders design and change components and systems. Task characteristics are outcomes of use. User characteristics are attributes no one controls: a study can only select or sample people, and uses these variables to explain differences in outcomes. That is why latent abilities such as numeracy are constructs for people, while machine capabilities such as math or reasoning are not (D23).
+The roots also differ in **who controls the variable** (D24). Builders design and change systems. Task characteristics are outcomes of use. User characteristics are attributes no one controls: a study can only select or sample people, and uses these variables to explain differences in outcomes. That is why latent abilities such as numeracy are constructs for people, while machine capabilities such as math or reasoning are not (D23).
 
-**Inside the component root**, constructs are typed by what the component takes in and puts out: classification (a label from a fixed set), closed answers (one correct answer per item), retrieval and recommendation (items for a query or a person), text generation, image generation, transcription (speech or images of text to text), grounding (a location for an instruction), visual attention prediction (where people will look), tool use and explanation. What the test data probes, such as knowledge or reasoning, is not a construct in the DAG; it belongs to the test data and is named in prose (D23).
+**Inside the system root**, system performance has two kinds of narrower constructs. Some are typed by what the system takes in and puts out: classification (a label from a fixed set), closed answers (one correct answer per item), retrieval and recommendation (items for a query or a person), text generation, image generation, transcription (speech or images of text to text), grounding (a location for an instruction), visual attention prediction (where people will look), tool use and explanation. What the test data probes, such as knowledge or reasoning, is not a construct in the DAG; it belongs to the test data and is named in prose (D23). The others are qualities of what is delivered: output quality, responsiveness, robustness, consistency across runs.
 
-**A model's root depends on its role** (D28). An LLM that implements part of a larger system, such as a summary step in a business-workflow application, is a component; an LLM that fulfils the whole function, such as a chatbot, is the system. A construct that applies in both roles can sit under both roots, and its metric pages stay as they are.
+**Scope is not a root** (D36). A module is a system in its own right, and most systems are parts of larger systems: a retriever is a component of a question-answering app, which is one tool in an analyst's workflow. So the wiki has no separate component root; a model is evaluated under system characteristics whether it is a step inside an app or the whole app. The scope of a measurement is stated on the metric page and in the evaluation plan.
 
-The split exists because **gains at one level do not automatically carry over to the next**. Errors pile up between components, and a better system does not guarantee better outcomes for users. Effects that cross levels, such as faster responses shortening tasks, are recorded as empirical links on metric pages, not as edges in the DAG.
+The split between roots matters because **gains do not automatically carry over**: from a part to the whole, where errors pile up between parts, or from the system to its users. Effects that cross levels, such as faster responses shortening tasks, are recorded as empirical links on metric pages, not as edges in the DAG.
 
 ### 3. One metric page per computation per root
 A page describes one operationalization. Variants that differ only in a parameter (precision@k, macro vs micro averaging) stay on the same page, and uses of the same computation in different fields go in section 3.1 (D5). A page can measure several constructs, as long as they sit under the same root (D6, D20).

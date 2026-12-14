@@ -57,7 +57,7 @@ sources: [dubois2024, li2024b, zheng2023, li2024]
 For each prompt, the system and a reference system both respond, and a judge, usually a strong LLM and sometimes people, says which response is better. The win rate is the share of comparisons the system wins, with ties counted as half or set aside [dubois2024].
 
 ### 1.2 Construct: property of subject in context
-The property is the quality of a system's responses relative to a reference system, as the judge sees it. The subject is the system used end to end (D28). The context is the prompt set, the reference system and the judge.
+The property is the quality of a system's responses relative to a reference system, as the judge sees it. The subject is the system used end to end. The context is the prompt set, the reference system and the judge.
 
 <!-- generated:constructs:start -->
 Measures, in the [construct DAG](../constructs/index.md):

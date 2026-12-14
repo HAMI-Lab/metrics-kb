@@ -6,7 +6,7 @@ page_type: construct
 template_version: "0.2"
 fields: [speech-processing]
 
-broader: [component-performance]
+broader: [system-performance]
 
 status: ai-draft
 last_reviewed: null
@@ -17,7 +17,7 @@ sources: [jurafsky2025]
 
 # Transcription performance
 
-> How well a component turns speech or images of text into the text they contain.
+> How well a model or system turns speech or images of text into the text they contain.
 
 ## 1. Definition
 Output type (D23): the input is speech or an image of text, and the output is text with one correct form per item, the transcript [jurafsky2025]. Unlike short closed answers, the output is long, so errors are counted per word or character.

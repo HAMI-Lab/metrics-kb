@@ -13,7 +13,7 @@ reviewers: []
 construct:
   statement: "How far a component's stated confidence is from how often it is actually right."
   measures: [calibration]
-  subject: [system-component]
+  subject: [system]
   aspect: [effectiveness, trust]
   perspective: [objective]
   quantity_form: [proportion]
@@ -59,7 +59,7 @@ The property is calibration: whether confidence can be taken at face value. The 
 <!-- generated:constructs:start -->
 Measures, in the [construct DAG](../constructs/index.md):
 
-- [Classification performance: calibration](../constructs/calibration.md) (under Component characteristics → Component performance → Classification performance)
+- [Classification performance: calibration](../constructs/calibration.md) (under System characteristics → System performance → Classification performance)
 <!-- generated:constructs:end -->
 
 ### 1.3 What it does not measure

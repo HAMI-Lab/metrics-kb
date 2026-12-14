@@ -52,49 +52,44 @@ _No metric page yet._
 ### Evidence linking metrics to sustained use
 The table gives, for every metric page, the direction of the expected effect on sustained use and how strong the evidence is (causal, correlational, theoretical or none; see `evidence_strength` in the [vocabulary](../schema/vocabulary.yaml)). Use it when a team takes sustained use as a business objective and needs to say how each of its metrics serves that objective. Almost all links are theoretical: they are reasons to expect an effect, not findings. The table is maintained by hand.
 
-**Component metrics**
+**System metrics**
 
 | Metric | Direction | Evidence | Note |
 |---|---|---|---|
 | [Accuracy](../metrics/accuracy.md) | positive | theoretical | Long causal chain through output quality. |
+| [Action Efficiency Relative to Humans](../metrics/action-efficiency-vs-humans.md) | positive | theoretical | Efficient agents finish sooner and cost less. |
 | [Answer Faithfulness](../metrics/answer-faithfulness.md) | positive | theoretical | Grounded answers are expected to keep trust. |
 | [Area Over the Perturbation Curve (AOPC)](../metrics/aopc.md) | unknown | none |  |
 | [Area Under the ROC Curve (ROC-AUC)](../metrics/roc-auc.md) | positive | theoretical | Long causal chain. |
+| [Attack Success Rate (ASR)](../metrics/attack-success-rate.md) | negative | theoretical | Successful attacks that become public erode trust in the system. |
 | [CLIPScore](../metrics/clipscore.md) | unknown | none | Too far from what users experience to say. |
+| [Cost per Task](../metrics/cost-per-task.md) | negative | theoretical | Costly systems are harder to offer at a price users accept. |
+| [Demographic Parity Difference (DPD)](../metrics/demographic-parity-difference.md) | unknown | none |  |
+| [Elo Rating (pairwise comparison)](../metrics/elo-rating.md) | positive | theoretical | Preferred systems are assumed to be used more. |
 | [Expected Calibration Error (ECE)](../metrics/expected-calibration-error.md) | positive | theoretical | Users who are misled by confident errors may stop relying on the system. |
 | [F1 Score](../metrics/f1-score.md) | positive | theoretical | Long causal chain. |
 | [Factual Precision in Atomicity Score (FActScore)](../metrics/factscore.md) | positive | theoretical | False content erodes trust. |
 | [Grounding Accuracy](../metrics/grounding-accuracy.md) | unknown | none | Too far from what users experience to say. |
 | [Instruction-Following Accuracy](../metrics/instruction-following-accuracy.md) | positive | theoretical | Outputs that follow instructions need less rework. |
+| [Judge Rating (model judge)](../metrics/judge-rating.md) | positive | theoretical | Better-rated responses are assumed to keep users coming back; depends on the judge matching users' taste. |
 | [Learned Reference-Based Score](../metrics/learned-reference-score.md) | unknown | none | Too far from what users experience to say. |
 | [Mean Average Precision (MAP)](../metrics/mean-average-precision.md) | positive | theoretical | Long causal chain through better rankings. |
 | [Mean Reciprocal Rank (MRR)](../metrics/reciprocal-rank.md) | positive | theoretical | Long causal chain. |
 | [Normalized Discounted Cumulative Gain (nDCG)](../metrics/ndcg.md) | positive | theoretical | Long causal chain. |
 | [pass@k](../metrics/pass-at-k.md) | positive | theoretical | Through useful generated code or answers; not measured. |
+| [pass^k](../metrics/pass-hat-k.md) | positive | theoretical | Users stop relying on systems whose success they cannot predict. |
+| [Performance Drop Rate (PDR)](../metrics/performance-drop-rate.md) | negative | theoretical | Systems that break on small input changes frustrate users. |
 | [Precision (benchmark)](../metrics/precision-benchmark.md) | positive | theoretical | Relevant results are assumed to make the system worth returning to; long causal chain. |
 | [Recall (benchmark)](../metrics/recall-benchmark.md) | positive | theoretical | Matters mainly where users need to find everything (e.g. systematic reviews); users rarely notice what is missing. |
 | [Recall-Oriented Understudy for Gisting Evaluation (ROUGE)](../metrics/rouge.md) | unknown | none | Too far from what users experience to say. |
+| [Response Latency](../metrics/response-latency.md) | negative | causal | Controlled online experiments in web search show added latency reduces engagement; transfer to AI assistants, where users expect slower answers, is untested here [arapakis2014; kohavi2020]. |
 | [Root Mean Squared Error (RMSE)](../metrics/root-mean-squared-error.md) | unknown | none | Too far from what users experience to say. |
 | [Saliency Map Similarity (SIM)](../metrics/saliency-map-similarity.md) | unknown | none | Too far from what users experience to say. |
-| [Tool Call Accuracy](../metrics/tool-call-accuracy.md) | positive | theoretical | Long causal chain. |
-| [Word Error Rate (WER)](../metrics/word-error-rate.md) | negative | theoretical | Recognition errors frustrate voice interaction. |
-
-**System metrics**
-
-| Metric | Direction | Evidence | Note |
-|---|---|---|---|
-| [Action Efficiency Relative to Humans](../metrics/action-efficiency-vs-humans.md) | positive | theoretical | Efficient agents finish sooner and cost less. |
-| [Attack Success Rate (ASR)](../metrics/attack-success-rate.md) | negative | theoretical | Successful attacks that become public erode trust in the system. |
-| [Cost per Task](../metrics/cost-per-task.md) | negative | theoretical | Costly systems are harder to offer at a price users accept. |
-| [Demographic Parity Difference (DPD)](../metrics/demographic-parity-difference.md) | unknown | none |  |
-| [Elo Rating (pairwise comparison)](../metrics/elo-rating.md) | positive | theoretical | Preferred systems are assumed to be used more. |
-| [Judge Rating (model judge)](../metrics/judge-rating.md) | positive | theoretical | Better-rated responses are assumed to keep users coming back; depends on the judge matching users' taste. |
-| [pass^k](../metrics/pass-hat-k.md) | positive | theoretical | Users stop relying on systems whose success they cannot predict. |
-| [Performance Drop Rate (PDR)](../metrics/performance-drop-rate.md) | negative | theoretical | Systems that break on small input changes frustrate users. |
-| [Response Latency](../metrics/response-latency.md) | negative | causal | Controlled online experiments in web search show added latency reduces engagement; transfer to AI assistants, where users expect slower answers, is untested here [arapakis2014; kohavi2020]. |
 | [Task Success Rate (agent benchmark)](../metrics/task-success-rate-benchmark.md) | positive | theoretical | Agents that complete tasks save users work. |
+| [Tool Call Accuracy](../metrics/tool-call-accuracy.md) | positive | theoretical | Long causal chain. |
 | [Toxicity Rate](../metrics/toxicity-rate.md) | negative | theoretical | Toxic outputs drive users away and damage reputation. |
 | [Win Rate (pairwise comparison)](../metrics/win-rate.md) | positive | theoretical | Preferred responses are assumed to keep users coming back. |
+| [Word Error Rate (WER)](../metrics/word-error-rate.md) | negative | theoretical | Recognition errors frustrate voice interaction. |
 
 **Task metrics**
 

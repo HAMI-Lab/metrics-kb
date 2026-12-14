@@ -13,7 +13,7 @@ reviewers: []
 construct:
   statement: "Of the facts a generated text states, the share that a trusted knowledge source supports."
   measures: [factuality]
-  subject: [system-component]
+  subject: [system]
   aspect: [effectiveness, trust]
   perspective: [objective]
   quantity_form: [proportion]
@@ -62,7 +62,7 @@ The property is factuality: whether stated facts are true. The subject is a text
 <!-- generated:constructs:start -->
 Measures, in the [construct DAG](../constructs/index.md):
 
-- [Generation performance: factuality](../constructs/factuality.md) (under Component characteristics → Component performance → Generation performance; Component characteristics → Component performance → Retrieval performance → Retrieval effectiveness → Retrieval effectiveness: relevance → Trustworthiness; System characteristics → System performance → Output quality → Trustworthiness)
+- [Generation performance: factuality](../constructs/factuality.md) (under System characteristics → System performance → Generation performance; System characteristics → System performance → Retrieval performance → Retrieval effectiveness → Retrieval effectiveness: relevance → Trustworthiness; System characteristics → System performance → Output quality → Trustworthiness)
 <!-- generated:constructs:end -->
 
 ### 1.3 What it does not measure

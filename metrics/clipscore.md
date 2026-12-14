@@ -13,7 +13,7 @@ reviewers: []
 construct:
   statement: "How well an image and a text correspond, as judged by the similarity of their embeddings in a model trained on image-text pairs."
   measures: [text-image-alignment]
-  subject: [system-component]
+  subject: [system]
   aspect: [effectiveness]
   perspective: [objective]
   quantity_form: [rating-score]
@@ -60,7 +60,7 @@ The property is text-image alignment. The subject is an image generator or a cap
 <!-- generated:constructs:start -->
 Measures, in the [construct DAG](../constructs/index.md):
 
-- [Image generation performance: text-image alignment](../constructs/text-image-alignment.md) (under Component characteristics → Component performance → Image generation performance)
+- [Image generation performance: text-image alignment](../constructs/text-image-alignment.md) (under System characteristics → System performance → Image generation performance)
 <!-- generated:constructs:end -->
 
 ### 1.3 What it does not measure

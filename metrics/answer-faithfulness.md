@@ -13,7 +13,7 @@ reviewers: []
 construct:
   statement: "Of the claims in a generated answer, the share that the context given to the model supports."
   measures: [groundedness]
-  subject: [system-component]
+  subject: [system]
   aspect: [effectiveness, trust]
   perspective: [objective]
   quantity_form: [proportion]
@@ -60,7 +60,7 @@ The property is groundedness: whether the answer stays within what its sources s
 <!-- generated:constructs:start -->
 Measures, in the [construct DAG](../constructs/index.md):
 
-- [Generation performance: groundedness](../constructs/groundedness.md) (under Component characteristics → Component performance → Generation performance; Component characteristics → Component performance → Retrieval performance → Retrieval effectiveness → Retrieval effectiveness: relevance → Trustworthiness; System characteristics → System performance → Output quality → Trustworthiness)
+- [Generation performance: groundedness](../constructs/groundedness.md) (under System characteristics → System performance → Generation performance; System characteristics → System performance → Retrieval performance → Retrieval effectiveness → Retrieval effectiveness: relevance → Trustworthiness; System characteristics → System performance → Output quality → Trustworthiness)
 <!-- generated:constructs:end -->
 
 ### 1.3 What it does not measure

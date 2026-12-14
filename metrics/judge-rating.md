@@ -56,7 +56,7 @@ sources: [zheng2023, li2024]
 A judge model reads a question and a system's response, and rates the response on a scale defined by its prompt or rubric, such as 1 to 10. The ratings are averaged over the questions [zheng2023]. Pairwise comparison by a judge is a different computation and gives a win rate, not a rating.
 
 ### 1.2 Construct: property of subject in context
-The property is the quality of the system's responses as the judge understands quality. The subject is the system, such as a chatbot answering end to end (D28). The context is the question set and the rubric.
+The property is the quality of the system's responses as the judge understands quality. The subject is the system, such as a chatbot answering end to end. The context is the question set and the rubric.
 
 <!-- generated:constructs:start -->
 Measures, in the [construct DAG](../constructs/index.md):
@@ -138,4 +138,4 @@ None recorded.
 - [li2024]: survey of LLM judges.
 
 ## Open questions and review notes
-- The page sits at the system root because judged benchmarks usually evaluate a model used end to end (D28). A judged component output, such as a summary step, would measure a component construct; does output quality need a component-root parent?
+- Judged benchmarks usually evaluate a model used end to end. Since D36 a judged step inside a larger system, such as a summary step, sits under the same root, so this page covers both scopes.

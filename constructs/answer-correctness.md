@@ -17,7 +17,7 @@ sources: [rajpurkar2016, liang2022]
 
 # Closed-answer performance: answer correctness
 
-> Whether the component's answer matches the correct answer.
+> Whether the model's answer matches the correct answer.
 
 ## 1. Definition
 An answer is correct when it equals the key after the stated normalization, such as lower-casing or removing punctuation, or, with partial credit, by how much it overlaps the key [rajpurkar2016; liang2022].

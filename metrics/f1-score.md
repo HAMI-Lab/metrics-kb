@@ -13,7 +13,7 @@ reviewers: []
 construct:
   statement: "A single score that is high only when a component's positive outputs are both correct and complete."
   measures: [classification-accuracy, topical-relevance, answer-correctness]
-  subject: [system-component]
+  subject: [system]
   aspect: [effectiveness]
   perspective: [objective]
   quantity_form: [proportion]
@@ -62,9 +62,9 @@ The property is correctness and completeness of a component's positive outputs t
 <!-- generated:constructs:start -->
 Measures, in the [construct DAG](../constructs/index.md):
 
-- [Classification performance: accuracy](../constructs/classification-accuracy.md) (under Component characteristics → Component performance → Classification performance)
-- [Retrieval effectiveness: topical relevance](../constructs/topical-relevance.md) (under Component characteristics → Component performance → Retrieval performance → Retrieval effectiveness → Retrieval effectiveness: relevance)
-- [Closed-answer performance: answer correctness](../constructs/answer-correctness.md) (under Component characteristics → Component performance → Closed-answer performance)
+- [Classification performance: accuracy](../constructs/classification-accuracy.md) (under System characteristics → System performance → Classification performance)
+- [Retrieval effectiveness: topical relevance](../constructs/topical-relevance.md) (under System characteristics → System performance → Retrieval performance → Retrieval effectiveness → Retrieval effectiveness: relevance)
+- [Closed-answer performance: answer correctness](../constructs/answer-correctness.md) (under System characteristics → System performance → Closed-answer performance)
 <!-- generated:constructs:end -->
 
 ### 1.3 What it does not measure
@@ -144,4 +144,4 @@ Moves with whichever of precision or recall is lower, because the harmonic mean 
 - [guo2023]: F1 in classification surveys.
 
 ## Open questions and review notes
-- Token-overlap F1 gives partial credit for closed answers (answer correctness), while classification F1 measures label correctness. Both are component level, so D20 keeps them on one page. Is that the right call, or does the unit change enough to split (D5)?
+- Token-overlap F1 gives partial credit for closed answers (answer correctness), while classification F1 measures label correctness. Both are at the system root, so D20 keeps them on one page. Is that the right call, or does the unit change enough to split (D5)?

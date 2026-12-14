@@ -8,8 +8,7 @@
 # PERSPECTIVE says whether the property is observed (objective) or reported (perceived).
 
 subject:            # whose property is it?
-  system-component: A module inside a system (retriever, ranker, classifier, explanation module, UI widget).
-  system: The system as a whole, as delivered to users.
+  system: "The system under evaluation, at whatever scope: a model, a module inside a larger system (retriever, ranker, classifier, explanation module, UI widget), or the whole app as delivered (D36)."
   user: An individual person using the system.
   user-system-team: A person and the system working together on a task (joint performance).
   user-population: A group of users or an organization, e.g. adoption, retention, churn.

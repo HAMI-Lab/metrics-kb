@@ -16,8 +16,6 @@ graph TD
   c_classification_accuracy(["Classification performance: accuracy"])
   c_classification_performance(["Classification performance"])
   c_closed_answer_performance(["Closed-answer performance"])
-  c_component_characteristics(["Component characteristics"])
-  c_component_performance(["Component performance"])
   c_content_adequacy(["Generation performance: content adequacy"])
   c_critical_visualization_literacy(["Literacy: critical visualization literacy"])
   c_decision_correctness(["Task effectiveness: decision correctness"])
@@ -132,18 +130,6 @@ graph TD
   c_classification_performance --> c_classification_accuracy
   c_classification_performance --> c_calibration
   c_closed_answer_performance --> c_answer_correctness
-  c_component_characteristics --> c_component_performance
-  c_component_performance --> c_classification_performance
-  c_component_performance --> c_closed_answer_performance
-  c_component_performance --> c_explanation_performance
-  c_component_performance --> c_generation_performance
-  c_component_performance --> c_grounding_performance
-  c_component_performance --> c_image_generation_performance
-  c_component_performance --> c_recommendation_performance
-  c_component_performance --> c_retrieval_performance
-  c_component_performance --> c_tool_use_performance
-  c_component_performance --> c_transcription_performance
-  c_component_performance --> c_visual_attention_prediction_performance
   c_explanation_performance --> c_explanation_faithfulness
   c_generation_performance --> c_content_adequacy
   c_generation_performance --> c_factuality
@@ -171,10 +157,21 @@ graph TD
   c_system_characteristics --> c_system_performance
   c_system_performance --> c_autonomous_task_completion
   c_system_performance --> c_autonomous_task_efficiency
+  c_system_performance --> c_classification_performance
+  c_system_performance --> c_closed_answer_performance
   c_system_performance --> c_run_consistency
+  c_system_performance --> c_explanation_performance
+  c_system_performance --> c_generation_performance
+  c_system_performance --> c_grounding_performance
+  c_system_performance --> c_image_generation_performance
   c_system_performance --> c_output_quality
+  c_system_performance --> c_recommendation_performance
+  c_system_performance --> c_retrieval_performance
   c_system_performance --> c_responsiveness
   c_system_performance --> c_robustness
+  c_system_performance --> c_tool_use_performance
+  c_system_performance --> c_transcription_performance
+  c_system_performance --> c_visual_attention_prediction_performance
   c_task_characteristics --> c_explanation_understanding
   c_task_characteristics --> c_reliance
   c_task_characteristics --> c_sustained_use
@@ -267,13 +264,17 @@ graph TD
 
 A construct with several broader constructs appears under each of them.
 
-- [Component characteristics](component-characteristics.md)
-  - [Component performance](component-performance.md)
+- [System characteristics](system-characteristics.md)
+  - [Resource cost](resource-cost.md) · metrics: [Cost per Task](../metrics/cost-per-task.md)
+  - [System performance](system-performance.md)
+    - [Autonomous task completion](autonomous-task-completion.md) · metrics: [Task Success Rate (agent benchmark)](../metrics/task-success-rate-benchmark.md)
+    - [Autonomous task efficiency](autonomous-task-efficiency.md) · metrics: [Action Efficiency Relative to Humans](../metrics/action-efficiency-vs-humans.md)
     - [Classification performance](classification-performance.md)
       - [Classification performance: accuracy](classification-accuracy.md) · metrics: [Accuracy](../metrics/accuracy.md), [Area Under the ROC Curve (ROC-AUC)](../metrics/roc-auc.md), [F1 Score](../metrics/f1-score.md), [Precision (benchmark)](../metrics/precision-benchmark.md), [Recall (benchmark)](../metrics/recall-benchmark.md)
       - [Classification performance: calibration](calibration.md) · metrics: [Expected Calibration Error (ECE)](../metrics/expected-calibration-error.md)
     - [Closed-answer performance](closed-answer-performance.md)
       - [Closed-answer performance: answer correctness](answer-correctness.md) · metrics: [Accuracy](../metrics/accuracy.md), [F1 Score](../metrics/f1-score.md), [pass@k](../metrics/pass-at-k.md)
+    - [Consistency across runs](run-consistency.md) · metrics: [pass^k](../metrics/pass-hat-k.md)
     - [Explanation performance](explanation-performance.md)
       - [Explanation performance: faithfulness](explanation-faithfulness.md) · metrics: [Area Over the Perturbation Curve (AOPC)](../metrics/aopc.md)
     - [Generation performance](generation-performance.md)
@@ -286,6 +287,12 @@ A construct with several broader constructs appears under each of them.
       - [Grounding performance: localization accuracy](grounding-accuracy.md) · metrics: [Grounding Accuracy](../metrics/grounding-accuracy.md)
     - [Image generation performance](image-generation-performance.md)
       - [Image generation performance: text-image alignment](text-image-alignment.md) · metrics: [CLIPScore](../metrics/clipscore.md)
+    - [Output quality](output-quality.md) · metrics: [Elo Rating (pairwise comparison)](../metrics/elo-rating.md), [Judge Rating (model judge)](../metrics/judge-rating.md), [Win Rate (pairwise comparison)](../metrics/win-rate.md)
+      - [Output quality: fairness](fairness.md) · metrics: [Demographic Parity Difference (DPD)](../metrics/demographic-parity-difference.md)
+      - [Output quality: safety](safety.md) · metrics: [Attack Success Rate (ASR)](../metrics/attack-success-rate.md), [Toxicity Rate](../metrics/toxicity-rate.md)
+      - [Trustworthiness](trustworthiness.md)
+        - [Generation performance: factuality](factuality.md) · metrics: [Factual Precision in Atomicity Score (FActScore)](../metrics/factscore.md)
+        - [Generation performance: groundedness](groundedness.md) · metrics: [Answer Faithfulness](../metrics/answer-faithfulness.md)
     - [Recommendation performance](recommendation-performance.md)
       - [Recommendation performance: rating prediction accuracy](rating-prediction-accuracy.md) · metrics: [Root Mean Squared Error (RMSE)](../metrics/root-mean-squared-error.md)
     - [Retrieval performance](retrieval-performance.md)
@@ -297,26 +304,14 @@ A construct with several broader constructs appears under each of them.
             - [Generation performance: factuality](factuality.md) · metrics: [Factual Precision in Atomicity Score (FActScore)](../metrics/factscore.md)
             - [Generation performance: groundedness](groundedness.md) · metrics: [Answer Faithfulness](../metrics/answer-faithfulness.md)
       - [Retrieval efficiency](retrieval-efficiency.md)
+    - [System responsiveness](responsiveness.md) · metrics: [Response Latency](../metrics/response-latency.md)
+    - [System robustness](robustness.md) · metrics: [Performance Drop Rate (PDR)](../metrics/performance-drop-rate.md)
     - [Tool-use performance](tool-use-performance.md)
       - [Tool-use performance: call correctness](tool-call-correctness.md) · metrics: [Tool Call Accuracy](../metrics/tool-call-accuracy.md)
     - [Transcription performance](transcription-performance.md)
       - [Transcription performance: accuracy](transcription-accuracy.md) · metrics: [Word Error Rate (WER)](../metrics/word-error-rate.md)
     - [Visual attention prediction performance](visual-attention-prediction-performance.md)
       - [Visual attention prediction performance: accuracy](attention-prediction-accuracy.md) · metrics: [Saliency Map Similarity (SIM)](../metrics/saliency-map-similarity.md)
-- [System characteristics](system-characteristics.md)
-  - [Resource cost](resource-cost.md) · metrics: [Cost per Task](../metrics/cost-per-task.md)
-  - [System performance](system-performance.md)
-    - [Autonomous task completion](autonomous-task-completion.md) · metrics: [Task Success Rate (agent benchmark)](../metrics/task-success-rate-benchmark.md)
-    - [Autonomous task efficiency](autonomous-task-efficiency.md) · metrics: [Action Efficiency Relative to Humans](../metrics/action-efficiency-vs-humans.md)
-    - [Consistency across runs](run-consistency.md) · metrics: [pass^k](../metrics/pass-hat-k.md)
-    - [Output quality](output-quality.md) · metrics: [Elo Rating (pairwise comparison)](../metrics/elo-rating.md), [Judge Rating (model judge)](../metrics/judge-rating.md), [Win Rate (pairwise comparison)](../metrics/win-rate.md)
-      - [Output quality: fairness](fairness.md) · metrics: [Demographic Parity Difference (DPD)](../metrics/demographic-parity-difference.md)
-      - [Output quality: safety](safety.md) · metrics: [Attack Success Rate (ASR)](../metrics/attack-success-rate.md), [Toxicity Rate](../metrics/toxicity-rate.md)
-      - [Trustworthiness](trustworthiness.md)
-        - [Generation performance: factuality](factuality.md) · metrics: [Factual Precision in Atomicity Score (FActScore)](../metrics/factscore.md)
-        - [Generation performance: groundedness](groundedness.md) · metrics: [Answer Faithfulness](../metrics/answer-faithfulness.md)
-    - [System responsiveness](responsiveness.md) · metrics: [Response Latency](../metrics/response-latency.md)
-    - [System robustness](robustness.md) · metrics: [Performance Drop Rate (PDR)](../metrics/performance-drop-rate.md)
 - [Task characteristics](task-characteristics.md)
   - [Explanation understanding](explanation-understanding.md) · metrics: [Forward-Prediction Accuracy](../metrics/forward-prediction-accuracy.md)
   - [Reliance on AI](reliance.md)
@@ -354,8 +349,6 @@ A construct with several broader constructs appears under each of them.
 
 - [Classification performance](classification-performance.md)
 - [Closed-answer performance](closed-answer-performance.md)
-- [Component characteristics](component-characteristics.md)
-- [Component performance](component-performance.md)
 - [Explanation performance](explanation-performance.md)
 - [Generation performance](generation-performance.md)
 - [Grounding performance](grounding-performance.md)

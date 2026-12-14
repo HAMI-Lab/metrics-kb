@@ -13,7 +13,7 @@ reviewers: []
 construct:
   statement: "How far a recommender's predicted ratings are from the ratings people gave, with large errors weighted more."
   measures: [rating-prediction-accuracy]
-  subject: [system-component]
+  subject: [system]
   aspect: [effectiveness]
   perspective: [objective]
   quantity_form: ["other: error in the target's units"]
@@ -60,7 +60,7 @@ The property is rating prediction accuracy. The subject is a recommender compone
 <!-- generated:constructs:start -->
 Measures, in the [construct DAG](../constructs/index.md):
 
-- [Recommendation performance: rating prediction accuracy](../constructs/rating-prediction-accuracy.md) (under Component characteristics → Component performance → Recommendation performance)
+- [Recommendation performance: rating prediction accuracy](../constructs/rating-prediction-accuracy.md) (under System characteristics → System performance → Recommendation performance)
 <!-- generated:constructs:end -->
 
 ### 1.3 What it does not measure

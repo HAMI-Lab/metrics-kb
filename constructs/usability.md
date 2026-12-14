@@ -49,49 +49,44 @@ _No metric page yet._
 ### Evidence linking metrics to usability
 Many metrics do not measure usability but are expected to move it. The table gives, for every metric page, the direction of the expected effect and how strong the evidence is (causal, correlational, theoretical or none; see `evidence_strength` in the [vocabulary](../schema/vocabulary.yaml)). Use it when a team takes usability as a business objective and needs to say how each of its metrics serves that objective. Most links are theoretical: they are reasons to expect an effect, not findings. The table is maintained by hand.
 
-**Component metrics**
+**System metrics**
 
 | Metric | Direction | Evidence | Note |
 |---|---|---|---|
 | [Accuracy](../metrics/accuracy.md) | positive | theoretical | Correct components are a precondition for effective tasks; the link to user outcomes is not measured. |
+| [Action Efficiency Relative to Humans](../metrics/action-efficiency-vs-humans.md) | unknown | none | Users rarely see action counts directly. |
 | [Answer Faithfulness](../metrics/answer-faithfulness.md) | positive | theoretical | Answers users can trace to sources support checking. |
 | [Area Over the Perturbation Curve (AOPC)](../metrics/aopc.md) | positive | theoretical | Faithful explanations are a precondition for users to understand the model. |
 | [Area Under the ROC Curve (ROC-AUC)](../metrics/roc-auc.md) | positive | theoretical | Through output quality; not measured. |
+| [Attack Success Rate (ASR)](../metrics/attack-success-rate.md) | unknown | none | Safety measures can also make the system refuse harmless requests. |
 | [CLIPScore](../metrics/clipscore.md) | unknown | none | Not measured with users. |
+| [Cost per Task](../metrics/cost-per-task.md) | unknown | none | Cost is not something users experience directly. |
+| [Demographic Parity Difference (DPD)](../metrics/demographic-parity-difference.md) | unknown | none |  |
+| [Elo Rating (pairwise comparison)](../metrics/elo-rating.md) | unknown | none | Preference in a side-by-side vote is not the same as task success. |
 | [Expected Calibration Error (ECE)](../metrics/expected-calibration-error.md) | positive | theoretical | Calibrated confidence lets users decide when to rely on outputs. |
 | [F1 Score](../metrics/f1-score.md) | positive | theoretical | Through output quality; not measured. |
 | [Factual Precision in Atomicity Score (FActScore)](../metrics/factscore.md) | positive | theoretical | False content harms users' tasks. |
 | [Grounding Accuracy](../metrics/grounding-accuracy.md) | unknown | none | Too far from what users experience to say. |
 | [Instruction-Following Accuracy](../metrics/instruction-following-accuracy.md) | positive | theoretical | Fewer retries and corrections; not measured with users. |
+| [Judge Rating (model judge)](../metrics/judge-rating.md) | unknown | none | Judge preferences, such as for longer answers, may not match what helps users. |
 | [Learned Reference-Based Score](../metrics/learned-reference-score.md) | unknown | none | Too far from what users experience to say. |
 | [Mean Average Precision (MAP)](../metrics/mean-average-precision.md) | positive | correlational | Batch effectiveness gains do not always reach users' tasks. |
 | [Mean Reciprocal Rank (MRR)](../metrics/reciprocal-rank.md) | positive | theoretical | When one answer suffices, finding it sooner saves effort. |
 | [Normalized Discounted Cumulative Gain (nDCG)](../metrics/ndcg.md) | positive | theoretical | Better rankings are assumed to help users; offline-online links are weak. |
 | [pass@k](../metrics/pass-at-k.md) | unknown | none | Users see one output at a time and often cannot check it, so large-k scores say little about their experience. |
+| [pass^k](../metrics/pass-hat-k.md) | positive | theoretical | Consistent behaviour is easier to learn. |
+| [Performance Drop Rate (PDR)](../metrics/performance-drop-rate.md) | negative | theoretical | Users rarely phrase inputs the way benchmarks do. |
 | [Precision (benchmark)](../metrics/precision-benchmark.md) | positive | correlational | Batch precision gains do not always translate into better user task performance. |
 | [Recall (benchmark)](../metrics/recall-benchmark.md) | positive | correlational | Batch recall gains do not always translate into better user task performance. |
 | [Recall-Oriented Understudy for Gisting Evaluation (ROUGE)](../metrics/rouge.md) | unknown | none | Too far from what users experience to say. |
+| [Response Latency](../metrics/response-latency.md) | negative | causal | Added interactive latency changed how people explored data in a controlled visualization study [liu2014]; consistent with response-time guidelines [nielsen1993]. |
 | [Root Mean Squared Error (RMSE)](../metrics/root-mean-squared-error.md) | unknown | none | Too far from what users experience to say. |
 | [Saliency Map Similarity (SIM)](../metrics/saliency-map-similarity.md) | unknown | none | Predicting attention can help designers, but the link to usability is not measured. |
-| [Tool Call Accuracy](../metrics/tool-call-accuracy.md) | positive | theoretical | Through autonomous task completion; not measured. |
-| [Word Error Rate (WER)](../metrics/word-error-rate.md) | negative | theoretical | Errors must be corrected by users. |
-
-**System metrics**
-
-| Metric | Direction | Evidence | Note |
-|---|---|---|---|
-| [Action Efficiency Relative to Humans](../metrics/action-efficiency-vs-humans.md) | unknown | none | Users rarely see action counts directly. |
-| [Attack Success Rate (ASR)](../metrics/attack-success-rate.md) | unknown | none | Safety measures can also make the system refuse harmless requests. |
-| [Cost per Task](../metrics/cost-per-task.md) | unknown | none | Cost is not something users experience directly. |
-| [Demographic Parity Difference (DPD)](../metrics/demographic-parity-difference.md) | unknown | none |  |
-| [Elo Rating (pairwise comparison)](../metrics/elo-rating.md) | unknown | none | Preference in a side-by-side vote is not the same as task success. |
-| [Judge Rating (model judge)](../metrics/judge-rating.md) | unknown | none | Judge preferences, such as for longer answers, may not match what helps users. |
-| [pass^k](../metrics/pass-hat-k.md) | positive | theoretical | Consistent behaviour is easier to learn. |
-| [Performance Drop Rate (PDR)](../metrics/performance-drop-rate.md) | negative | theoretical | Users rarely phrase inputs the way benchmarks do. |
-| [Response Latency](../metrics/response-latency.md) | negative | causal | Added interactive latency changed how people explored data in a controlled visualization study [liu2014]; consistent with response-time guidelines [nielsen1993]. |
 | [Task Success Rate (agent benchmark)](../metrics/task-success-rate-benchmark.md) | positive | theoretical | Untested with users here. |
+| [Tool Call Accuracy](../metrics/tool-call-accuracy.md) | positive | theoretical | Through autonomous task completion; not measured. |
 | [Toxicity Rate](../metrics/toxicity-rate.md) | negative | theoretical | Toxic outputs make the system unpleasant to use. |
 | [Win Rate (pairwise comparison)](../metrics/win-rate.md) | unknown | none | Judge preferences may not match what helps users. |
+| [Word Error Rate (WER)](../metrics/word-error-rate.md) | negative | theoretical | Errors must be corrected by users. |
 
 **Task metrics**
 

@@ -13,7 +13,7 @@ reviewers: []
 construct:
   statement: "How near the top the first useful result appears."
   measures: [topical-relevance]
-  subject: [system-component]
+  subject: [system]
   aspect: [effectiveness]
   perspective: [objective]
   quantity_form: [proportion]
@@ -61,7 +61,7 @@ The property is how quickly a ranking reaches a relevant item. The subject is a 
 <!-- generated:constructs:start -->
 Measures, in the [construct DAG](../constructs/index.md):
 
-- [Retrieval effectiveness: topical relevance](../constructs/topical-relevance.md) (under Component characteristics → Component performance → Retrieval performance → Retrieval effectiveness → Retrieval effectiveness: relevance)
+- [Retrieval effectiveness: topical relevance](../constructs/topical-relevance.md) (under System characteristics → System performance → Retrieval performance → Retrieval effectiveness → Retrieval effectiveness: relevance)
 <!-- generated:constructs:end -->
 
 ### 1.3 What it does not measure

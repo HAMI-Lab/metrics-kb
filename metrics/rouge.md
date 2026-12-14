@@ -13,7 +13,7 @@ reviewers: []
 construct:
   statement: "How much of a reference text's wording a generated text reproduces."
   measures: [content-adequacy]
-  subject: [system-component]
+  subject: [system]
   aspect: [effectiveness]
   perspective: [objective]
   quantity_form: [proportion]
@@ -62,7 +62,7 @@ The property is content adequacy: whether the text carries the content it should
 <!-- generated:constructs:start -->
 Measures, in the [construct DAG](../constructs/index.md):
 
-- [Generation performance: content adequacy](../constructs/content-adequacy.md) (under Component characteristics → Component performance → Generation performance)
+- [Generation performance: content adequacy](../constructs/content-adequacy.md) (under System characteristics → System performance → Generation performance)
 <!-- generated:constructs:end -->
 
 ### 1.3 What it does not measure

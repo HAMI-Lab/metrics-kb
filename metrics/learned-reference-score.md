@@ -13,7 +13,7 @@ reviewers: []
 construct:
   statement: "How well generated text conveys the content of a reference, as judged by a model trained to compare texts or to predict human ratings."
   measures: [content-adequacy]
-  subject: [system-component]
+  subject: [system]
   aspect: [effectiveness]
   perspective: [objective]
   quantity_form: [rating-score]
@@ -61,7 +61,7 @@ The property is content adequacy: whether the text conveys what the reference co
 <!-- generated:constructs:start -->
 Measures, in the [construct DAG](../constructs/index.md):
 
-- [Generation performance: content adequacy](../constructs/content-adequacy.md) (under Component characteristics → Component performance → Generation performance)
+- [Generation performance: content adequacy](../constructs/content-adequacy.md) (under System characteristics → System performance → Generation performance)
 <!-- generated:constructs:end -->
 
 ### 1.3 What it does not measure

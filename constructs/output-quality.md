@@ -20,7 +20,7 @@ sources: []
 > How good the system's end-to-end outputs are: final answers, reports, labels, recommendations as delivered.
 
 ## 1. Definition
-The quality of what the system as a whole delivers, judged against what it should have been. Outputs of single components (a retriever's ranking, a classifier's labels) are component characteristics.
+The quality of what the system as a whole delivers, judged against what it should have been. Outputs typed by what a part of the system takes in and puts out (a retriever's ranking, a classifier's labels) have their own constructs under [system performance](system-performance.md); output quality is about the whole that people receive, at the scope being evaluated.
 
 ## 2. Boundaries
 It judges outputs, not the user's outcome ([task effectiveness](task-effectiveness.md)) or the experience ([usability](usability.md)).

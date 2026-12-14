@@ -6,7 +6,7 @@ page_type: construct
 template_version: "0.2"
 fields: [agents, human-ai-interaction]
 
-broader: [component-performance]
+broader: [system-performance]
 
 status: ai-draft
 last_reviewed: null
@@ -17,7 +17,7 @@ sources: [cheng2024]
 
 # Grounding performance
 
-> How well a component finds the place in an image or interface that an instruction refers to.
+> How well a model or system finds the place in an image or interface that an instruction refers to.
 
 ## 1. Definition
 Output type (D23): the input is an image or screen plus an instruction, and the output is a location, such as a point or a box [cheng2024].

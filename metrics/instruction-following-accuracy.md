@@ -13,7 +13,7 @@ reviewers: []
 construct:
   statement: "Of the instructions or prompts given to a model, the share whose checkable instructions the output satisfies."
   measures: [instruction-following]
-  subject: [system-component]
+  subject: [system]
   aspect: [effectiveness]
   perspective: [objective]
   quantity_form: [proportion]
@@ -55,12 +55,12 @@ sources: [zhou2023]
 Each prompt carries one or more instructions that a program can check, such as "answer in fewer than 100 words", "use no commas" or "include the keyword X at least twice". A program checks each instruction on the output. Instruction-Following Accuracy is the share of prompts whose instructions are all satisfied, or the share of individual instructions satisfied [zhou2023].
 
 ### 1.2 Construct: property of subject in context
-The property is following the instructions stated in the input. The subject is a model, here a component judged per call (D28). The context is a set of prompts with checkable instructions.
+The property is following the instructions stated in the input. The subject is a model, judged per call, whether it is a step inside an app or the app itself (D36). The context is a set of prompts with checkable instructions.
 
 <!-- generated:constructs:start -->
 Measures, in the [construct DAG](../constructs/index.md):
 
-- [Generation performance: instruction following](../constructs/instruction-following.md) (under Component characteristics → Component performance → Generation performance)
+- [Generation performance: instruction following](../constructs/instruction-following.md) (under System characteristics → System performance → Generation performance)
 <!-- generated:constructs:end -->
 
 ### 1.3 What it does not measure

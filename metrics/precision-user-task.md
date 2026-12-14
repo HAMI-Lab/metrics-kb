@@ -38,7 +38,7 @@ cost:
   automatable: false
 
 related:
-  - {metric: precision-benchmark, kind: operational, note: "Same computation at the component level, on fixed queries and assessor judgments."}
+  - {metric: precision-benchmark, kind: operational, note: "Same computation at the system level, on fixed queries and assessor judgments."}
   - {metric: precision-benchmark, kind: empirical, note: "Higher benchmark precision does not reliably give higher precision for users on their own tasks."}
   - {metric: task-completion-time, kind: conceptual, note: "Effectiveness and efficiency of the same task."}
   - {metric: perceived-usability-score, kind: empirical, note: "Result quality is expected to feed perceived usability; not measured here."}
@@ -118,7 +118,7 @@ Treating clicks as judgments rewards attractive snippets rather than useful item
 ## 5. Related metrics
 
 ### 5.1 Operationally related metrics
-[Precision (benchmark)](precision-benchmark.md) is the same computation at the component level, on fixed queries and assessor judgments.
+[Precision (benchmark)](precision-benchmark.md) is the same computation at the system level, on fixed queries and assessor judgments.
 
 ### 5.2 Conceptually related metrics
 [Task Completion Time](task-completion-time.md) measures the efficiency of the same task; task success measures its outcome. [SUS](perceived-usability-score.md) measures how usable the system felt.

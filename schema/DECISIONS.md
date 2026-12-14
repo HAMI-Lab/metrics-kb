@@ -4,7 +4,14 @@ A record of decisions about the wiki's structure, why they were made, and what w
 
 ---
 
-## 2026-12-14 (business objectives belong to the app)
+## 2026-12-14 (business objectives belong to the app; one root for systems)
+
+### D36. Component and system characteristics merge into one root, System characteristics (replaces D28; revises D12-D15)
+- **Decision.** The component root is removed. Its constructs move under [System characteristics](../constructs/system-characteristics.md): the constructs typed by input and output (D23: classification, closed answers, retrieval, recommendation, generation, image generation, transcription, grounding, visual attention prediction, tool use, explanation) now sit under [system performance](../constructs/system-performance.md), beside the qualities of what is delivered (output quality, responsiveness, robustness, consistency across runs). The pages "Component characteristics" and "Component performance" are deleted; their names are aliases of the system pages. The `subject` facet value `system-component` is merged into `system`, described as "the system under evaluation, at whatever scope". The wiki now has three roots: system, task and user characteristics.
+- **Why.** The line between component and system is relative, not a property of the thing: a retriever is a system to the team that builds it and a component of the app that uses it, and most systems are components of larger systems. D28 had to decide the root by the role a model plays, and the stress test showed the question recurring for judged LLM outputs. What the roots should separate is who sets the inputs, who judges, and who controls the variable (D20, D24), and that does not change between a module and a whole app.
+- **What is kept.** Scope still matters for what a number can show: errors accumulate between parts, and gains in a part may not reach the whole. That is now stated in the metric page's construct statement, in the evaluation plan, and as relations between constructs (D37), not by the root.
+- **Names considered.** System characteristics (chosen: plain and familiar), machine characteristics (pairs with user characteristics, but reads as hardware), technology characteristics (matches Task-Technology Fit's task, technology and individual characteristics, but reads as "the tech stack"), artifact characteristics (design-science term, unfamiliar to ML readers).
+- **Consequence for D20.** One page per computation per root now splits pages only across the system, task and user roots. No existing metric page was split only by component versus system, so no pages merged.
 
 ### D35. Business objectives are set per app; the two defaults become constructs (metric template 0.4, construct template 0.2)
 - **Decision.** The wiki no longer has an `objectives/` folder or fixed business objectives. Business objectives belong to a specific app: the team states them in the metric-chat interview, and the app's metric plan links its constructs and metrics to them. The two former objectives become constructs under [task characteristics](../constructs/task-characteristics.md):

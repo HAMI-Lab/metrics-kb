@@ -23,7 +23,7 @@ sources: [zhou2023]
 The extent to which a generated output meets the instructions stated in its input. Instructions can be checkable by a program ("answer in under 100 words", "use JSON", "mention X twice") or need judgment ("be formal", "focus on the risks") [zhou2023].
 
 ## 2. Boundaries
-Not [answer correctness](answer-correctness.md): an output can follow every instruction and still be wrong, or be right while ignoring the format asked for. Not [content adequacy](content-adequacy.md), which asks whether the right content is there. It applies to any output type; it sits under generation for now, and other parents can be added when a metric needs them (D23, D28).
+Not [answer correctness](answer-correctness.md): an output can follow every instruction and still be wrong, or be right while ignoring the format asked for. Not [content adequacy](content-adequacy.md), which asks whether the right content is there. It applies to any output type; it sits under generation for now, and other parents can be added when a metric needs them (D23).
 
 ## 3. Narrower constructs
 <!-- generated:narrower:start -->

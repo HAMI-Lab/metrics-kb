@@ -13,7 +13,7 @@ reviewers: []
 construct:
   statement: "How much a model's output drops when the input features an explanation ranks as most important are removed first."
   measures: [explanation-faithfulness]
-  subject: [system-component]
+  subject: [system]
   aspect: [effectiveness, trust]
   perspective: [objective]
   quantity_form: [proportion]
@@ -58,7 +58,7 @@ The property is faithfulness of explanations to the model. The subject is an exp
 <!-- generated:constructs:start -->
 Measures, in the [construct DAG](../constructs/index.md):
 
-- [Explanation performance: faithfulness](../constructs/explanation-faithfulness.md) (under Component characteristics → Component performance → Explanation performance)
+- [Explanation performance: faithfulness](../constructs/explanation-faithfulness.md) (under System characteristics → System performance → Explanation performance)
 <!-- generated:constructs:end -->
 
 ### 1.3 What it does not measure

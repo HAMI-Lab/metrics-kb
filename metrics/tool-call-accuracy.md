@@ -13,7 +13,7 @@ reviewers: []
 construct:
   statement: "Whether an agent called the tools, with the arguments, that the task required."
   measures: [tool-call-correctness]
-  subject: [system-component]
+  subject: [system]
   aspect: [effectiveness]
   perspective: [objective]
   quantity_form: [proportion]
@@ -59,7 +59,7 @@ The property is correctness of tool calls. The subject is the tool-using part of
 <!-- generated:constructs:start -->
 Measures, in the [construct DAG](../constructs/index.md):
 
-- [Tool-use performance: call correctness](../constructs/tool-call-correctness.md) (under Component characteristics → Component performance → Tool-use performance)
+- [Tool-use performance: call correctness](../constructs/tool-call-correctness.md) (under System characteristics → System performance → Tool-use performance)
 <!-- generated:constructs:end -->
 
 ### 1.3 What it does not measure

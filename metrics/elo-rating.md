@@ -54,7 +54,7 @@ sources: [elo1978, bradley1952, chiang2024, zheng2023]
 People, or a judge, compare responses from two systems and pick the better one. Over many comparisons across many systems, a statistical model assigns each system a rating; the difference between two ratings predicts the probability that one is preferred. The Elo system updates ratings after each comparison [elo1978]; the Bradley-Terry model fits all comparisons at once [bradley1952]. Chatbot Arena reports Bradley-Terry ratings on an Elo-like scale [chiang2024].
 
 ### 1.2 Construct: property of subject in context
-The property is the quality of systems' responses as preferred by the voters, relative to each other. The subject is the system used end to end (D28). The context is the population of voters and the prompts they choose.
+The property is the quality of systems' responses as preferred by the voters, relative to each other. The subject is the system used end to end. The context is the population of voters and the prompts they choose.
 
 <!-- generated:constructs:start -->
 Measures, in the [construct DAG](../constructs/index.md):
